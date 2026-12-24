@@ -1,0 +1,152 @@
+{
+ "symbol": "ANT",
+ "source": "Yahoo (yfinance)",
+ "pulled_at_vancouver": "2026-12-23 19:52",
+ "eps_estimate": [
+  {
+   "period": "0q",
+   "avg": -0.16927,
+   "low": -0.58,
+   "high": 0.31,
+   "numberOfAnalysts": 28,
+   "yearAgoEps": null,
+   "growth": null,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "+1q",
+   "avg": -0.29606,
+   "low": -0.75738,
+   "high": 0.34,
+   "numberOfAnalysts": 27,
+   "yearAgoEps": null,
+   "growth": null,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "0y",
+   "avg": 0.42956,
+   "low": 0.08,
+   "high": 1.26792,
+   "numberOfAnalysts": 24,
+   "yearAgoEps": null,
+   "growth": null,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "+1y",
+   "avg": -0.41695,
+   "low": -1.73709,
+   "high": 1.65,
+   "numberOfAnalysts": 37,
+   "yearAgoEps": 0.42956,
+   "growth": -1.9706,
+   "currency": "USD",
+   "methodology": "normalized"
+  }
+ ],
+ "revenue_estimate": [
+  {
+   "period": "0q",
+   "avg": 20440127380,
+   "low": 19062000000,
+   "high": 24289000000,
+   "numberOfAnalysts": 39,
+   "yearAgoRevenue": null,
+   "growth": null,
+   "currency": "USD"
+  },
+  {
+   "period": "+1q",
+   "avg": 24289521770,
+   "low": 20547900000,
+   "high": 28879000000,
+   "numberOfAnalysts": 35,
+   "yearAgoRevenue": null,
+   "growth": null,
+   "currency": "USD"
+  },
+  {
+   "period": "0y",
+   "avg": 53782913950,
+   "low": 50000000000,
+   "high": 57531000000,
+   "numberOfAnalysts": 49,
+   "yearAgoRevenue": null,
+   "growth": null,
+   "currency": "USD"
+  },
+  {
+   "period": "+1y",
+   "avg": 133587909179,
+   "low": 98900000000,
+   "high": 154600000000,
+   "numberOfAnalysts": 50,
+   "yearAgoRevenue": 53782913950.0,
+   "growth": 1.4838,
+   "currency": "USD"
+  }
+ ],
+ "eps_trend": [
+  {
+   "period": "0q",
+   "current": -0.16927,
+   "7daysAgo": 0.04778,
+   "30daysAgo": 0.028,
+   "60daysAgo": 0.0,
+   "90daysAgo": 0.0,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "+1q",
+   "current": -0.29606,
+   "7daysAgo": 0.03727,
+   "30daysAgo": -0.004,
+   "60daysAgo": 0.0,
+   "90daysAgo": 0.0,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "0y",
+   "current": 0.42956,
+   "7daysAgo": 0.57316,
+   "30daysAgo": 0.625,
+   "60daysAgo": 0.0,
+   "90daysAgo": 0.0,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "+1y",
+   "current": -0.41695,
+   "7daysAgo": 0.38486,
+   "30daysAgo": 0.14444,
+   "60daysAgo": 0.0,
+   "90daysAgo": 0.0,
+   "currency": "USD",
+   "methodology": "normalized"
+  }
+ ],
+ "earnings_history": [
+  {
+   "quarter": "2026-09-30T00:00:00.000",
+   "epsEstimate": 1.16,
+   "methodology": "normalized"
+  }
+ ],
+ "calendar": {
+  "Earnings Date": [],
+  "Is Earnings Date Estimate": null,
+  "Earnings High": 0.31,
+  "Earnings Low": -0.58,
+  "Earnings Average": -0.16927,
+  "Revenue High": 24289000000,
+  "Revenue Low": 19062000000,
+  "Revenue Average": 20440127380
+ }
+}

@@ -1,0 +1,2008 @@
+{
+ "scored_at_vancouver": "2026-12-23 19:52",
+ "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
+ "stocks": {
+  "NVDA": {
+   "headlines": 10,
+   "avg_score": 0.364,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T18:44:29Z",
+     "source": "Yahoo Finance Video",
+     "title": "First quarter red flags, cheap stocks winning out, Jensen Huang apology tour",
+     "score": 0.93,
+     "url": "https://finance.yahoo.com/video/first-quarter-red-flags-cheap-stocks-winning-out-jensen-huang-apology-tour-184429340.html"
+    },
+    {
+     "published": "2026-12-23T18:15:22Z",
+     "source": "Yahoo Finance Video",
+     "title": "Which cheap chip stocks are winning out",
+     "score": 0.637,
+     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
+    },
+    {
+     "published": "2026-12-23T17:57:03Z",
+     "source": "Yahoo Finance Video",
+     "title": "Why Jensen Huang's apology tour doesn't matter",
+     "score": 0.914,
+     "url": "https://finance.yahoo.com/video/why-jensen-huangs-apology-tour-doesnt-matter-175703591.html"
+    },
+    {
+     "published": "2026-12-23T15:07:33Z",
+     "source": "Yahoo Finance Video",
+     "title": "Markets outlook, Bitcoin security threats, S&P's credit rating cut of Nvidia",
+     "score": -0.103,
+     "url": "https://finance.yahoo.com/video/markets-outlook-bitcoin-security-threats-sps-credit-rating-cut-of-nvidia-150733105.html"
+    },
+    {
+     "published": "2026-12-23T14:53:16Z",
+     "source": "Yahoo Finance Video",
+     "title": "S&P's credit downgrade of Nvidia should not be ignored",
+     "score": 0.241,
+     "url": "https://finance.yahoo.com/video/sps-credit-downgrade-of-nvidia-should-not-be-ignored-145316753.html"
+    },
+    {
+     "published": "2026-12-23T14:13:29Z",
+     "source": "Yahoo Finance Video",
+     "title": "The US-China battle for AI dominance - beyond the chips",
+     "score": 0.052,
+     "url": "https://finance.yahoo.com/video/the-us-china-battle-for-ai-dominance---beyond-the-chips-141329088.html"
+    },
+    {
+     "published": "2026-12-24T02:37:00Z",
+     "source": "TheStreet",
+     "title": "Nvidia stumbled in China; now Intel wants its spot",
+     "score": 0.318,
+     "url": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot"
+    },
+    {
+     "published": "2026-12-24T02:35:01Z",
+     "source": "Motley Fool",
+     "title": "Here's Where Nvidia Will Be by 2030",
+     "score": 0.0,
+     "url": "https://www.fool.com/investing/2026/12/23/heres-where-nvidia-will-be-by-2030/"
+    },
+    {
+     "published": "2026-12-24T02:25:58Z",
+     "source": "Motley Fool",
+     "title": "Why United States Antimony Stock Wilted on Wedensday",
+     "score": 0.421,
+     "url": "https://www.fool.com/investing/2026/12/23/why-united-states-antimony-stock-wilted-on-wedensday/"
+    },
+    {
+     "published": "2026-12-24T02:13:02Z",
+     "source": "Motley Fool",
+     "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
+     "score": 0.226,
+     "url": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/"
+    }
+   ]
+  },
+  "ANT": {
+   "headlines": 10,
+   "avg_score": -0.108,
+   "label": "mixed/neutral",
+   "items": [
+    {
+     "published": "2026-12-23T09:06:42Z",
+     "source": "Yahoo Finance",
+     "title": "Stock market today: Dow, S&P 500, Nasdaq gain as tech rebounds, Anthropic stock surges",
+     "score": 0.637,
+     "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+    },
+    {
+     "published": "2026-12-23T17:30:41Z",
+     "source": "Yahoo Finance",
+     "title": "Anthropic was 2026's biggest market mover \u2014 and it didn't have a ticker for 10 months: Chart of the Day",
+     "score": -0.402,
+     "url": "https://finance.yahoo.com/markets/article/anthropic-was-2026s-biggest-market-mover--and-it-didnt-have-a-ticker-for-10-months-chart-of-the-day-173041075.html"
+    },
+    {
+     "published": "2026-12-23T17:13:44Z",
+     "source": "Yahoo Finance",
+     "title": "Two lawmakers \u2014 one Republican and one Democrat \u2014 disclose purchases of Anthropic stock",
+     "score": -0.557,
+     "url": "https://finance.yahoo.com/markets/article/two-lawmakers--one-republican-and-one-democrat--disclose-purchases-of-anthropic-stock-171344035.html"
+    },
+    {
+     "published": "2026-12-23T16:19:54Z",
+     "source": "Yahoo Finance Video",
+     "title": "Claude finds no break in bitcoin\u2019s quantum backup",
+     "score": -0.586,
+     "url": "https://finance.yahoo.com/video/claude-finds-no-break-in-bitcoins-quantum-backup-161954669.html"
+    },
+    {
+     "published": "2026-12-23T13:09:48Z",
+     "source": "Yahoo Finance",
+     "title": "Dan Ives sees Anthropic stock hitting $200, but there's a catch",
+     "score": 0.0,
+     "url": "https://finance.yahoo.com/technology/article/dan-ives-sees-anthropic-stock-hitting-200-but-theres-a-catch-130948764.html"
+    },
+    {
+     "published": "2026-12-24T00:03:19Z",
+     "source": "Stocktwits",
+     "title": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
+     "score": -0.572,
+     "url": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73"
+    },
+    {
+     "published": "2026-12-24T00:00:00Z",
+     "source": "TheStreet",
+     "title": "Two-thirds of crypto ETFs earn less than it costs to run them",
+     "score": -0.542,
+     "url": "https://www.thestreet.com/crypto/investing/two-thirds-of-crypto-etfs-earn-less-than-it-costs-to-run-them"
+    },
+    {
+     "published": "2026-12-23T22:32:01Z",
+     "source": "Motley Fool",
+     "title": "Why Anthropic Stock Surged Today",
+     "score": 0.34,
+     "url": "https://www.fool.com/investing/2026/12/23/why-anthropic-stock-surged-today/"
+    },
+    {
+     "published": "2026-12-23T22:26:40Z",
+     "source": "Motley Fool",
+     "title": "Stock Market Today, Dec. 23: Anthropic Rises on Bullish Sentiment from Wall Street Analysts",
+     "score": 0.599,
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
+    },
+    {
+     "published": "2026-12-23T22:11:01Z",
+     "source": "Motley Fool",
+     "title": "These 9 Words From Anthropic Just Made Zcash Fly 18% in 1 Hour. Should You Buy It Right Now?",
+     "score": 0.0,
+     "url": "https://www.fool.com/investing/2026/12/23/these-nine-words-from-anthropic-just-made-zcash-fly-18-in-1-hour-should-you-buy-it-right-now/"
+    }
+   ]
+  },
+  "NBIS": {
+   "headlines": 10,
+   "avg_score": -0.128,
+   "label": "mixed/neutral",
+   "items": [
+    {
+     "published": "2026-12-23T21:17:09Z",
+     "source": "GuruFocus.com",
+     "title": "Nvidia's $70 Billion AI Investment Spree Faces a New Test",
+     "score": 0.0,
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-70-billion-ai-investment-211709563.html"
+    },
+    {
+     "published": "2026-12-23T20:09:31Z",
+     "source": "TIKR",
+     "title": "CoreWeave Soars 7% as Altimeter\u2019s Brad Gerstner Buys Back In: \u201cToo Cheap to Ignore\u201d",
+     "score": -0.361,
+     "url": "https://www.tikr.com/blog/coreweave-soars-7-as-altimeters-brad-gerstner-buys-back-in-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-w6hjmffw"
+    },
+    {
+     "published": "2026-12-23T20:07:00Z",
+     "source": "TipRanks",
+     "title": "Nebius Stock (NBIS) Is a Buy for the Billions It May Never Have to Borrow",
+     "score": 0.052,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-stock-nbis-buy-billions-200700083.html"
+    },
+    {
+     "published": "2026-12-23T18:53:10Z",
+     "source": "24/7 Wall St.",
+     "title": "Cathie Wood\u2019s ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck\u2019s Matthew Sigel Ties It to a $5.2 Billion Data Center Lease",
+     "score": 0.0,
+     "url": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-holds-anthropic-in-four-funds-today-ant-is-jumping-10-as-vanecks-matthew-sigel-ties-it-to-a-5-2-billion-data-center-lease/"
+    },
+    {
+     "published": "2026-12-23T17:51:54Z",
+     "source": "24/7 Wall St.",
+     "title": "\u2018Oracle Could Fail, Yes,\u2019 Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something \u2018Catastrophically Stupid\u2019",
+     "score": -0.79,
+     "url": "https://247wallst.com/investing/2026/12/23/oracle-could-fail-yes-says-michael-burry-oracle-stock-is-down-39-this-year-and-he-says-it-did-something-catastrophically-stupid/"
+    },
+    {
+     "published": "2026-12-23T15:40:42Z",
+     "source": "24/7 Wall St.",
+     "title": "IREN Has Ugly Balance-Sheet Headlines and Loud Critics\u2014I\u2019m Buying Anyway",
+     "score": -0.34,
+     "url": "https://247wallst.com/investing/2026/12/23/iren-has-ugly-balance-sheet-headlines-and-loud-critics-im-buying-anyway/"
+    },
+    {
+     "published": "2026-12-23T15:23:09Z",
+     "source": "TIKR",
+     "title": "S&P Cuts Nvidia\u2019s Credit Rating Over Its Leadership. That\u2019s Bad Timing for Nvidia\u2019s Plan to Own and Rent Its GPUs",
+     "score": -0.382,
+     "url": "https://www.tikr.com/blog/sp-cuts-nvidias-credit-rating-over-its-leadership-thats-bad-timing-for-nvidias-plan-to-own-and-rent-its-gpus?ref=yahoofinance&tlnk=yf-261223-xr29xv4p"
+    },
+    {
+     "published": "2026-12-23T14:25:00Z",
+     "source": "Zacks",
+     "title": "Nebius vs. Oracle: Which AI Cloud Stock Is the Better Buy?",
+     "score": 0.927,
+     "url": "https://finance.yahoo.com/technology/ai/articles/nebius-vs-oracle-ai-cloud-142500883.html"
+    },
+    {
+     "published": "2026-12-23T12:46:48Z",
+     "source": "Barchart",
+     "title": "Why 1 Veteran Analyst Downgraded Nebius Stock and Slashed Its Price Target for 2027",
+     "score": 0.382,
+     "url": "https://www.barchart.com/story/news/9410486/why-1-veteran-analyst-downgraded-nebius-stock-and-slashed-its-price-target-for-2027"
+    },
+    {
+     "published": "2026-12-23T11:18:32Z",
+     "source": "GuruFocus.com",
+     "title": "Cantor Fitzgerald Sounds Alarm on Nebius Stock for 2027",
+     "score": -0.772,
+     "url": "https://finance.yahoo.com/technology/ai/articles/cantor-fitzgerald-sounds-alarm-nebius-111832403.html"
+    }
+   ]
+  },
+  "IREN": {
+   "headlines": 10,
+   "avg_score": 0.242,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T23:15:36Z",
+     "source": "Simply Wall St.",
+     "title": "Is First AI Cloud Launch Altering The Investment Case For IREN (IREN)?",
+     "score": 0.421,
+     "url": "https://finance.yahoo.com/technology/ai/articles/first-ai-cloud-launch-altering-231536254.html"
+    },
+    {
+     "published": "2026-12-23T22:09:38Z",
+     "source": "Simply Wall St.",
+     "title": "IREN (IREN) Dropped, What Is Behind Its Latest Update?",
+     "score": 0.637,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/iren-iren-dropped-behind-latest-220938098.html"
+    },
+    {
+     "published": "2026-12-23T20:38:53Z",
+     "source": "GuruFocus.com",
+     "title": "Wall Street Sees 339% Upside for IREN Despite Funding Risks",
+     "score": 0.206,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-sees-339-upside-203853657.html"
+    },
+    {
+     "published": "2026-12-23T16:16:36Z",
+     "source": "Barchart",
+     "title": "An IREN Stock Plunge Is Taking Shares Near 52-Week Lows: How to Play IREN Here",
+     "score": 0.586,
+     "url": "https://www.barchart.com/story/news/9414845/an-iren-stock-plunge-is-taking-shares-near-52-week-lows-how-to-play-iren-here"
+    },
+    {
+     "published": "2026-12-23T15:40:42Z",
+     "source": "24/7 Wall St.",
+     "title": "IREN Has Ugly Balance-Sheet Headlines and Loud Critics\u2014I\u2019m Buying Anyway",
+     "score": -0.34,
+     "url": "https://247wallst.com/investing/2026/12/23/iren-has-ugly-balance-sheet-headlines-and-loud-critics-im-buying-anyway/"
+    },
+    {
+     "published": "2026-12-23T15:23:09Z",
+     "source": "TIKR",
+     "title": "S&P Cuts Nvidia\u2019s Credit Rating Over Its Leadership. That\u2019s Bad Timing for Nvidia\u2019s Plan to Own and Rent Its GPUs",
+     "score": -0.382,
+     "url": "https://www.tikr.com/blog/sp-cuts-nvidias-credit-rating-over-its-leadership-thats-bad-timing-for-nvidias-plan-to-own-and-rent-its-gpus?ref=yahoofinance&tlnk=yf-261223-xr29xv4p"
+    },
+    {
+     "published": "2026-12-23T14:58:01Z",
+     "source": "Motley Fool",
+     "title": "Iren Is Down Over 80% From Its High. Here's What Has to Happen for the Stock to Double in 2027.",
+     "score": 0.153,
+     "url": "https://www.fool.com/investing/2026/12/23/iren-is-down-over-80-from-its-high-heres-what-has-to-happen-for-the-stock-to-double-in-2027/"
+    },
+    {
+     "published": "2026-12-22T17:57:25Z",
+     "source": "24/7 Wall St.",
+     "title": "Nebius Falls 7% Despite Landing a $778 Million AI Computing Deal With Israel as Chip Curbs Rattle AI Infrastructure Stocks",
+     "score": 0.273,
+     "url": "https://247wallst.com/investing/2026/12/22/nebius-falls-7-despite-landing-a-778-million-ai-computing-deal-with-israel-as-chip-curbs-rattle-ai-infrastructure-stocks/"
+    },
+    {
+     "published": "2026-12-22T17:48:35Z",
+     "source": "TIKR",
+     "title": "IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is \u201cHurting Itself\u201d",
+     "score": -0.061,
+     "url": "https://www.tikr.com/blog/iren-sinks-10-as-chip-bill-targets-gpu-rentals-china-warns-u-s-is-hurting-itself?ref=yahoofinance&tlnk=yf-261222-276vg8w6"
+    },
+    {
+     "published": "2026-12-22T16:45:37Z",
+     "source": "Barchart",
+     "title": "How to Play IREN Stock on Its Managed-Services Win",
+     "score": 0.929,
+     "url": "https://www.barchart.com/story/news/9398034/how-to-play-iren-stock-on-its-managed-services-win"
+    }
+   ]
+  },
+  "BE": {
+   "headlines": 10,
+   "avg_score": 0.594,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-24T02:35:01Z",
+     "source": "Motley Fool",
+     "title": "Bloom Energy vs. Plug Power: Which Fuel Cell Stock Is the Better Buy for 2027?",
+     "score": 0.361,
+     "url": "https://www.fool.com/investing/2026/12/23/bloom-energy-vs-plug-power-which-fuel-cell-stock-is-the-better-buy-for-2027/"
+    },
+    {
+     "published": "2026-12-24T00:14:27Z",
+     "source": "Simply Wall St.",
+     "title": "Bloom Energy (BE) Stock Could Trade At A Discount To Fair Value",
+     "score": 0.925,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-could-trade-001427381.html"
+    },
+    {
+     "published": "2026-12-23T23:51:20Z",
+     "source": "TIKR",
+     "title": "SpaceX\u2019s $50 Billion Arizona Supercomputer Will Use \u201cNo Temporary Turbines or On-Site Power Plants.\u201d Is Bloom Energy Shut Out?",
+     "score": -0.026,
+     "url": "https://www.tikr.com/blog/spacexs-50-billion-arizona-supercomputer-will-use-no-temporary-turbines-or-on-site-power-plants-is-bloom-energy-shut-out?ref=yahoofinance&tlnk=yf-261223-7qq47mwr"
+    },
+    {
+     "published": "2026-12-23T23:34:01Z",
+     "source": "Motley Fool",
+     "title": "This AI Power Stock Could Be Your Ticket to Millionaire Status",
+     "score": 0.649,
+     "url": "https://www.fool.com/investing/2026/12/23/this-ai-power-stock-could-be-your-ticket-to-millionaire-status/"
+    },
+    {
+     "published": "2026-12-23T22:00:56Z",
+     "source": "Trefis",
+     "title": "What Needs To Be True To Buy Bloom Energy Stock?",
+     "score": 0.893,
+     "url": "https://www.trefis.com/stock/be/articles/637912/what-needs-to-be-true-to-buy-bloom-energy-stock/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T21:08:10Z",
+     "source": "Insider Monkey",
+     "title": "Bloom Energy (BE) Racks Up Massive 150% Gain So Far This Year",
+     "score": 0.944,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-racks-massive-150-210810422.html"
+    },
+    {
+     "published": "2026-12-23T19:50:02Z",
+     "source": "Motley Fool",
+     "title": "Should You Ignore the AI Power Hype? Why Brookfield Renewable May Be the Better Way to Play It.",
+     "score": 0.758,
+     "url": "https://www.fool.com/investing/2026/12/23/should-you-ignore-the-ai-power-hype-why-brookfield-renewable-may-be-the-better-way-to-play-it/"
+    },
+    {
+     "published": "2026-12-23T14:40:00Z",
+     "source": "Zacks",
+     "title": "Renewable Energy & Storage Stocks to Buy Ahead of a Record '27 AI-Driven Surge",
+     "score": 0.832,
+     "url": "https://finance.yahoo.com/energy/articles/renewable-energy-storage-stocks-buy-144000045.html"
+    },
+    {
+     "published": "2026-12-23T13:38:47Z",
+     "source": "24/7 Wall St.",
+     "title": "Solar Stocks Are Surging Again. The Last Clean Energy Mania Offers a Lesson.",
+     "score": 0.527,
+     "url": "https://247wallst.com/investing/2026/12/23/solar-stocks-are-surging-again-the-last-clean-energy-mania-offers-a-lesson/"
+    },
+    {
+     "published": "2026-12-23T06:17:25Z",
+     "source": "Stocktwits",
+     "title": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
+     "score": 0.077,
+     "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-2027-ai-trade-micron-beats-san-disk-neoclouds-remain-risky/cNdKQi5RaIx"
+    }
+   ]
+  },
+  "EOSE": {
+   "headlines": 10,
+   "avg_score": 0.362,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T22:00:56Z",
+     "source": "Trefis",
+     "title": "What Needs To Be True To Buy Bloom Energy Stock?",
+     "score": 0.893,
+     "url": "https://www.trefis.com/stock/be/articles/637912/what-needs-to-be-true-to-buy-bloom-energy-stock/2026-12-23"
+    },
+    {
+     "published": "2026-12-19T15:36:31Z",
+     "source": "TIKR",
+     "title": "Tesla Built Its 30,000th Megapack 2 XL, Over 117 GWh in 4 Years. Can Energy Carry Tesla While Cars Stall?",
+     "score": 0.593,
+     "url": "https://www.tikr.com/blog/tesla-built-its-30000th-megapack-2-xl-over-117-gwh-in-4-years-can-energy-carry-tesla-while-cars-stall?ref=yahoofinance&tlnk=yf-261219-hr82976r"
+    },
+    {
+     "published": "2026-12-17T16:55:00Z",
+     "source": "MarketBeat",
+     "title": "Eos Energy Is Down Nearly 90%\u2014Can Its Battery Business Power a Recovery in 2027?",
+     "score": -0.855,
+     "url": "https://www.marketbeat.com/articles/eos-energy-is-down-nearly-90can-its-battery-business-power-a-recovery-in-2027/?utm_source=yahoofinance&utm_medium=yahoofinance"
+    },
+    {
+     "published": "2026-12-14T11:12:47Z",
+     "source": "TIKR",
+     "title": "Trade Officials Probe Battery Imports. Tesla\u2019s Megapack Business Has a Big Problem",
+     "score": -0.077,
+     "url": "https://www.tikr.com/blog/trade-officials-probe-battery-imports-teslas-megapack-business-has-a-big-problem?ref=yahoofinance&tlnk=yf-261214-62cc6hg4"
+    },
+    {
+     "published": "2026-12-08T20:21:30Z",
+     "source": "TIKR",
+     "title": "Tesla Builds \u201c200 Megapack 3s/Week.\u201d Its 2027 Megapack Supply Is Already Nearly Sold Out",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/tesla-builds-200-megapack-3s-week-its-2027-megapack-supply-is-already-nearly-sold-out?ref=yahoofinance&tlnk=yf-261209-5c3r2g5v"
+    },
+    {
+     "published": "2026-12-03T00:04:58Z",
+     "source": "Insider Monkey",
+     "title": "5 Best Battery Stocks to Buy According to Billionaires",
+     "score": 0.775,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-battery-stocks-buy-000702534.html"
+    },
+    {
+     "published": "2026-12-01T16:40:02Z",
+     "source": "Motley Fool",
+     "title": "Eos Energy Enterprises vs. Plug Power: Which Energy Storage Stock Is a Better Buy for 2027?",
+     "score": 0.599,
+     "url": "https://www.fool.com/coverage/better-buy/2026/12/01/eos-energy-enterprises-vs-plug-power-which-energy-storage-stock-is-a-better-buy-for-2027/"
+    },
+    {
+     "published": "2026-12-01T14:59:40Z",
+     "source": "Insider Monkey",
+     "title": "10 Best Battery and EV Stocks to Buy in 2027",
+     "score": 0.649,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/10-best-battery-ev-stocks-145940779.html"
+    },
+    {
+     "published": "2026-11-06T13:18:08Z",
+     "source": "Simply Wall St.",
+     "title": "Eos Energy Enterprises (EOSE) Stock Looks Fully Priced After Revenue Jump",
+     "score": 0.878,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/eos-energy-enterprises-eose-stock-131808170.html"
+    },
+    {
+     "published": "2026-11-06T07:11:28Z",
+     "source": "GuruFocus.com",
+     "title": "Eos Energy Enterprises Inc (EOSE) Q3 2026 Earnings Call Highlights: Record Revenue and Margin ...",
+     "score": 0.166,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/eos-energy-enterprises-inc-eose-071128915.html"
+    }
+   ]
+  },
+  "AMD": {
+   "headlines": 10,
+   "avg_score": 0.186,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T18:15:22Z",
+     "source": "Yahoo Finance Video",
+     "title": "Which cheap chip stocks are winning out",
+     "score": 0.637,
+     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
+    },
+    {
+     "published": "2026-12-23T23:10:10Z",
+     "source": "Motley Fool",
+     "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+     "score": 0.296,
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+    },
+    {
+     "published": "2026-12-23T21:18:14Z",
+     "source": "GuruFocus.com",
+     "title": "SpaceX Eyes $250 Billion Nvidia Chip Purchase in 2027",
+     "score": 0.0,
+     "url": "https://finance.yahoo.com/technology/ai/articles/spacex-eyes-250-billion-nvidia-211814304.html"
+    },
+    {
+     "published": "2026-12-23T21:15:59Z",
+     "source": "GuruFocus.com",
+     "title": "Trump Warns Chip Export Bill Could Trigger Major Trade War",
+     "score": -0.689,
+     "url": "https://finance.yahoo.com/economy/policy/articles/trump-warns-chip-export-bill-211559057.html"
+    },
+    {
+     "published": "2026-12-23T21:09:01Z",
+     "source": "GuruFocus.com",
+     "title": "Elon Musk Powers Stunning $250 Billion SpaceX Bet on Nvidia Chips",
+     "score": 0.743,
+     "url": "https://finance.yahoo.com/technology/articles/elon-musk-powers-stunning-250-210901716.html"
+    },
+    {
+     "published": "2026-12-23T20:03:47Z",
+     "source": "GuruFocus.com",
+     "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
+     "score": 0.502,
+     "url": "https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html"
+    },
+    {
+     "published": "2026-12-23T19:58:12Z",
+     "source": "GuruFocus.com",
+     "title": "Oppenheimer Warns Chip Investors Are Overlooking Big Risk",
+     "score": -0.459,
+     "url": "https://finance.yahoo.com/technology/articles/oppenheimer-warns-chip-investors-overlooking-195812044.html"
+    },
+    {
+     "published": "2026-12-23T19:57:13Z",
+     "source": "24/7 Wall St.",
+     "title": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
+     "score": 0.832,
+     "url": "https://247wallst.com/investing/2026/12/23/super-micro-computer-has-surged-29-in-a-week-including-5-today-what-will-it-take-to-get-smci-stock-back-to-43/"
+    },
+    {
+     "published": "2026-12-23T18:54:47Z",
+     "source": "24/7 Wall St.",
+     "title": "\u2018I Remain Long-Term Bearish on the Company\u2019s Earnings,\u2019 Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside",
+     "score": -0.34,
+     "url": "https://247wallst.com/investing/2026/12/23/i-remain-long-term-bearish-on-the-companys-earnings-says-michael-burry-nvidia-just-rose-3-as-tigress-still-sees-160-upside/"
+    },
+    {
+     "published": "2026-12-23T18:39:51Z",
+     "source": "Stocktwits",
+     "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+     "score": 0.34,
+     "url": "https://stocktwits.com/news-articles/markets/equity/asml-reportedly-lobbying-congress-to-soften-match-act-enforcement-after-chip-bill-passes/cNdKv7SRa7G"
+    }
+   ]
+  },
+  "MU": {
+   "headlines": 10,
+   "avg_score": 0.231,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T18:15:22Z",
+     "source": "Yahoo Finance Video",
+     "title": "Which cheap chip stocks are winning out",
+     "score": 0.637,
+     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
+    },
+    {
+     "published": "2026-12-24T01:03:00Z",
+     "source": "TheStreet",
+     "title": "Jeep-maker price hike sends big signal to Micron, SanDisk stocks",
+     "score": 0.026,
+     "url": "https://www.thestreet.com/investing/stocks/jeep-maker-price-hike-sends-big-signal-to-micron-sandisk-stocks"
+    },
+    {
+     "published": "2026-12-24T00:43:02Z",
+     "source": "Motley Fool",
+     "title": "Prediction: Here's the Micron Stock Price I Expect at the End of 2028",
+     "score": -0.511,
+     "url": "https://www.fool.com/investing/2026/12/23/prediction-here-s-the-micron-stock-price-i-expect-at-the-end-of-2028/"
+    },
+    {
+     "published": "2026-12-23T23:40:02Z",
+     "source": "Motley Fool",
+     "title": "SK Hynix, Micron, or Sandisk: Which Is the Cheapest Memory Stock?",
+     "score": 0.0,
+     "url": "https://www.fool.com/investing/2026/12/23/sk-hynix-micron-or-sandisk-which-is-the-cheapest-memory-stock/"
+    },
+    {
+     "published": "2026-12-23T23:10:43Z",
+     "source": "Investing.com",
+     "title": "Wolfspeed shares tick up after Micron formalizes 9.6% stake via SEC filing",
+     "score": 0.91,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wolfspeed-shares-tick-micron-formalizes-231043897.html"
+    },
+    {
+     "published": "2026-12-23T22:10:59Z",
+     "source": "Simply Wall St.",
+     "title": "3 Stocks Investors Are Watching As Rare Earth Export Risks Hit Tech Supply Chains",
+     "score": -0.772,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-investors-watching-rare-221059801.html"
+    },
+    {
+     "published": "2026-12-23T21:23:58Z",
+     "source": "Insider Monkey",
+     "title": "2026 Outperformer: Micron Technology (MU) Rockets 170% YTD",
+     "score": 0.625,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/2026-outperformer-micron-technology-mu-212358618.html"
+    },
+    {
+     "published": "2026-12-23T21:07:02Z",
+     "source": "TIKR",
+     "title": "Micron Is \u201cSold Out Until the End of 2028,\u201d per Stephanie Link. Even Micron\u2019s CEO Doesn\u2019t Claim That Much",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/micron-is-sold-out-until-the-end-of-2028-per-stephanie-link-even-microns-ceo-doesnt-claim-that-much?ref=yahoofinance&tlnk=yf-261223-qrrv53jm"
+    },
+    {
+     "published": "2026-12-23T20:35:02Z",
+     "source": "Motley Fool",
+     "title": "Prediction: This Is What a $1,000 Investment in Micron Stock Will Be Worth by 2028",
+     "score": 0.599,
+     "url": "https://www.fool.com/investing/2026/12/23/prediction-this-is-what-a-usd1-000-investment-in-micron-stock-will-be-worth-by-2028/"
+    },
+    {
+     "published": "2026-12-23T20:06:07Z",
+     "source": "Simply Wall St.",
+     "title": "Micron Technology (MU) Rebounds As The Market Weighs Its Undervalued AI Memory Story",
+     "score": 0.791,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-rebounds-market-200607727.html"
+    }
+   ]
+  },
+  "SNDK": {
+   "headlines": 10,
+   "avg_score": 0.459,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T18:15:22Z",
+     "source": "Yahoo Finance Video",
+     "title": "Which cheap chip stocks are winning out",
+     "score": 0.637,
+     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
+    },
+    {
+     "published": "2026-12-24T01:03:00Z",
+     "source": "TheStreet",
+     "title": "Jeep-maker price hike sends big signal to Micron, SanDisk stocks",
+     "score": 0.026,
+     "url": "https://www.thestreet.com/investing/stocks/jeep-maker-price-hike-sends-big-signal-to-micron-sandisk-stocks"
+    },
+    {
+     "published": "2026-12-23T23:40:02Z",
+     "source": "Motley Fool",
+     "title": "SK Hynix, Micron, or Sandisk: Which Is the Cheapest Memory Stock?",
+     "score": 0.0,
+     "url": "https://www.fool.com/investing/2026/12/23/sk-hynix-micron-or-sandisk-which-is-the-cheapest-memory-stock/"
+    },
+    {
+     "published": "2026-12-23T21:31:46Z",
+     "source": "Insider Monkey",
+     "title": "SanDisk (SNDK) Gets Remarkable 194% YTD Jump",
+     "score": 0.94,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-gets-remarkable-194-213146359.html"
+    },
+    {
+     "published": "2026-12-23T21:23:58Z",
+     "source": "Insider Monkey",
+     "title": "2026 Outperformer: Micron Technology (MU) Rockets 170% YTD",
+     "score": 0.625,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/2026-outperformer-micron-technology-mu-212358618.html"
+    },
+    {
+     "published": "2026-12-23T18:54:10Z",
+     "source": "TipRanks",
+     "title": "Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off \u2014 Here\u2019s Why",
+     "score": 0.872,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-sk-hynix-rebounding-185410378.html"
+    },
+    {
+     "published": "2026-12-23T17:38:58Z",
+     "source": "International Business Times",
+     "title": "AI Stocks Dominated Wall Street In 2026. But Moderna's 730% Surge Is Set To Make It The S&P 500's Biggest Winner.",
+     "score": 0.778,
+     "url": "https://www.ibtimes.com/moderna-stock-surge-cancer-vaccine-fda-review-3811240"
+    },
+    {
+     "published": "2026-12-23T17:21:28Z",
+     "source": "24/7 Wall St.",
+     "title": "Memory Bears Think the Party\u2019s Over. I Can\u2019t Stop Buying SanDisk Anyway",
+     "score": 0.0,
+     "url": "https://247wallst.com/investing/2026/12/23/memory-bears-think-the-partys-over-i-cant-stop-buying-sandisk-anyway/"
+    },
+    {
+     "published": "2026-12-23T17:15:00Z",
+     "source": "MarketBeat",
+     "title": "Meta and SpaceX Just Scored Big Wins Against One of AI's Biggest Headwinds",
+     "score": 0.907,
+     "url": "https://www.marketbeat.com/articles/meta-and-spacex-just-scored-big-wins-against-one-of-ais-biggest-headwinds/?utm_source=yahoofinance&utm_medium=yahoofinance"
+    },
+    {
+     "published": "2026-12-23T15:43:00Z",
+     "source": "Zacks",
+     "title": "Sandisk Jumps 191% Year to Date: Time to Buy, Sell or Hold the Stock?",
+     "score": -0.19,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-jumps-191-date-time-154300734.html"
+    }
+   ]
+  },
+  "TSLA": {
+   "headlines": 10,
+   "avg_score": 0.155,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T21:47:17Z",
+     "source": "Yahoo Finance Video",
+     "title": "Tesla delivers its first Cybercab to a private owner",
+     "score": 0.0,
+     "url": "https://finance.yahoo.com/video/tesla-delivers-its-first-cybercab-to-a-private-owner-214717308.html"
+    },
+    {
+     "published": "2026-12-23T18:05:21Z",
+     "source": "Yahoo Finance",
+     "title": "Tesla delivers first Cybercab to private individual",
+     "score": 0.0,
+     "url": "https://finance.yahoo.com/markets/article/tesla-delivers-first-cybercab-to-private-individual-180521479.html"
+    },
+    {
+     "published": "2026-12-23T23:39:20Z",
+     "source": "Stocktwits",
+     "title": "ARK Sees Tesla Robotaxis Boosting Demand For Musk\u2019s Boring Company Tunnels: Says Traffic Will Worsen Before Improving",
+     "score": -0.226,
+     "url": "https://stocktwits.com/news-articles/markets/equity/ark-sees-tesla-robotaxis-boosting-demand-for-musk-s-boring-company-tunnels-says-traffic-will-worsen-before-improving/cNd1c70Ra7P"
+    },
+    {
+     "published": "2026-12-23T23:21:20Z",
+     "source": "Insider Monkey",
+     "title": "5 Stocks More Popular Than Tesla Among Hedge Funds Heading Into 2027",
+     "score": 0.734,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-more-popular-tesla-232120132.html"
+    },
+    {
+     "published": "2026-12-23T23:17:00Z",
+     "source": "TheStreet",
+     "title": "Tesla buyers face surprising shift in year-end deals",
+     "score": 0.44,
+     "url": "https://www.thestreet.com/automotive/tesla-buyers-face-surprising-shift-in-year-end-deals"
+    },
+    {
+     "published": "2026-12-23T22:39:03Z",
+     "source": "24/7 Wall St.",
+     "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
+     "score": -0.382,
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/"
+    },
+    {
+     "published": "2026-12-23T22:35:33Z",
+     "source": "Yahoo Finance",
+     "title": "Robinhood just handed CEO Vlad Tenev an improbable Elon Musk-style pay package",
+     "score": 0.784,
+     "url": "https://finance.yahoo.com/markets/article/robinhood-just-handed-ceo-vlad-tenev-an-improbable-elon-musk-style-pay-package-223533104.html"
+    },
+    {
+     "published": "2026-12-23T22:03:04Z",
+     "source": "24/7 Wall St.",
+     "title": "He Trusts His EV\u2019s Self-Driving at 66, and After the Fatal Accident a Jury Adds $8 Million to Punish the Carmaker. That Money Goes to His Estate, and the IRS Treats It as Income at the Top Tax Rate",
+     "score": -0.939,
+     "url": "https://247wallst.com/personal-finance/2026/12/23/he-trusts-his-evs-self-driving-at-66-and-after-the-fatal-accident-a-jury-adds-8-million-to-punish-the-carmaker-that-money-goes-to-his-estate-and-the-irs-treats-it-as-income-at-the-top-tax-rate/"
+    },
+    {
+     "published": "2026-12-23T21:30:04Z",
+     "source": "Benzinga",
+     "title": "Tom Lee Calls Tesla a \u2018Granny Shot\u2019 After Elon Musk Predicts Used Model S, X Could Outprice New Ones",
+     "score": 0.374,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tom-lee-calls-tesla-granny-213004583.html"
+    },
+    {
+     "published": "2026-12-23T21:13:18Z",
+     "source": "Simply Wall St.",
+     "title": "Tesla (TSLA), Why Is It Back In The Spotlight?",
+     "score": 0.767,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-why-back-spotlight-211318680.html"
+    }
+   ]
+  },
+  "SPCX": {
+   "headlines": 10,
+   "avg_score": 0.274,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-22T15:58:14Z",
+     "source": "Yahoo Finance",
+     "title": "SpaceX stock donations sparked 2.3 million Trump Account sign-ups. There's still time to claim yours.",
+     "score": 0.904,
+     "url": "https://finance.yahoo.com/technology/article/spacex-stock-donations-sparked-23-million-trump-account-sign-ups-theres-still-time-to-claim-yours-202344377.html"
+    },
+    {
+     "published": "2026-12-21T22:03:45Z",
+     "source": "Yahoo Finance",
+     "title": "SpaceX stock pops after unprecedented Starship 'double catch,' reported Nvidia chip plan",
+     "score": 0.103,
+     "url": "https://finance.yahoo.com/markets/stocks/article/spacex-stock-pops-after-unprecedented-starship-double-catch-reported-nvidia-chip-plan-172203851.html"
+    },
+    {
+     "published": "2026-12-23T17:13:44Z",
+     "source": "Yahoo Finance",
+     "title": "Two lawmakers \u2014 one Republican and one Democrat \u2014 disclose purchases of Anthropic stock",
+     "score": -0.557,
+     "url": "https://finance.yahoo.com/markets/article/two-lawmakers--one-republican-and-one-democrat--disclose-purchases-of-anthropic-stock-171344035.html"
+    },
+    {
+     "published": "2026-12-24T02:13:02Z",
+     "source": "Motley Fool",
+     "title": "SpaceX Just Recovered an Entire Starship for the First Time. Here's What I Think It's Worth to the Stock.",
+     "score": 0.226,
+     "url": "https://www.fool.com/investing/2026/12/23/spacex-just-recovered-an-entire-starship-for-the-first-time-here-s-what-i-think-it-s-worth-to-the-stock/"
+    },
+    {
+     "published": "2026-12-23T23:55:38Z",
+     "source": "Stocktwits",
+     "title": "SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B",
+     "score": 0.44,
+     "url": "https://stocktwits.com/news-articles/markets/equity/space-x-shorts-lose-700-m-after-dual-starship-catch-and-report-of-250-b-nvidia-chip-buy-says-s3-partners-longs-gain-1-9-b/cNd1cFlRa75"
+    },
+    {
+     "published": "2026-12-23T23:51:20Z",
+     "source": "TIKR",
+     "title": "SpaceX\u2019s $50 Billion Arizona Supercomputer Will Use \u201cNo Temporary Turbines or On-Site Power Plants.\u201d Is Bloom Energy Shut Out?",
+     "score": -0.026,
+     "url": "https://www.tikr.com/blog/spacexs-50-billion-arizona-supercomputer-will-use-no-temporary-turbines-or-on-site-power-plants-is-bloom-energy-shut-out?ref=yahoofinance&tlnk=yf-261223-7qq47mwr"
+    },
+    {
+     "published": "2026-12-23T23:10:10Z",
+     "source": "Motley Fool",
+     "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+     "score": 0.296,
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+    },
+    {
+     "published": "2026-12-23T22:29:00Z",
+     "source": "Motley Fool",
+     "title": "Stock Market Today, Dec. 23: Space Exploration Technologies Rises on Reported Nvidia Chip Deal Talks",
+     "score": 0.66,
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-space-exploration-technologies-rises-on-reported-nvidia-chip-deal-talks/"
+    },
+    {
+     "published": "2026-12-23T22:09:46Z",
+     "source": "Simply Wall St.",
+     "title": "Nvidia (NVDA) Has A Reported $250 Billion Order From A Major Customer",
+     "score": 0.691,
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html"
+    },
+    {
+     "published": "2026-12-23T21:50:18Z",
+     "source": "TIKR",
+     "title": "Musk Said Colossus 2 Would Double \u201cWithin ~30 Days.\u201d The Deadline Is Jan. 5, and Power Is the Catch",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/musk-said-colossus-2-would-double-within-30-days-the-deadline-is-jan-5-and-power-is-the-catch?ref=yahoofinance&tlnk=yf-261223-m4x44mq3"
+    }
+   ]
+  },
+  "PLTR": {
+   "headlines": 10,
+   "avg_score": 0.245,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T20:55:03Z",
+     "source": "Trefis",
+     "title": "Is Buying Commvault Stock Near A High A Mistake?",
+     "score": -0.557,
+     "url": "https://www.trefis.com/stock/cvlt/articles/638019/is-buying-commvault-stock-near-a-high-a-mistake/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T20:48:42Z",
+     "source": "Schaeffer's Investment Research",
+     "title": "Palantir Stock Flashing Can't-Miss Signal To Start 2027",
+     "score": 0.318,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-flashing-cant-miss-204842390.html"
+    },
+    {
+     "published": "2026-12-23T20:42:42Z",
+     "source": "TipRanks",
+     "title": "Cathie Wood\u2019s ARK Buys Archer Aviation Again, Cuts Palantir Stake",
+     "score": 0.823,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-ark-buys-archer-204242437.html"
+    },
+    {
+     "published": "2026-12-23T20:40:05Z",
+     "source": "Trefis",
+     "title": "Is The GARP ETF Riskier Than The S&P 500?",
+     "score": 0.681,
+     "url": "https://www.trefis.com/stock/garp/articles/638110/is-the-ishares-garp-etf-riskier-than-the-s-p-500/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T18:34:54Z",
+     "source": "GuruFocus.com",
+     "title": "Palantir Stock Nears a Record High. Its Next Earnings Report Could Be Crucial",
+     "score": 0.0,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nears-record-high-183454993.html"
+    },
+    {
+     "published": "2026-12-23T15:20:02Z",
+     "source": "Motley Fool",
+     "title": "Not Nvidia. Not Palantir. The Hottest Big Stock of 2026 Is a Vaccine Maker -- Recently Up 720%!",
+     "score": 0.757,
+     "url": "https://www.fool.com/investing/2026/12/23/not-nvidia-not-palantir-hottest-big-stock-2026-is-vaccine-maker-recently-up-720/"
+    },
+    {
+     "published": "2026-12-23T15:03:07Z",
+     "source": "24/7 Wall St.",
+     "title": "This Stock Could Be One of the Biggest AI Winners of the Next 5 Years",
+     "score": 0.624,
+     "url": "https://247wallst.com/investing/2026/12/23/this-stock-could-be-one-of-the-biggest-ai-winners-of-the-next-5-years/"
+    },
+    {
+     "published": "2026-12-23T14:17:55Z",
+     "source": "GuruFocus.com",
+     "title": "Cathie Wood Just Dropped $2.8 Million on This Flying Taxi Stock",
+     "score": 0.128,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-dropped-2-141755391.html"
+    },
+    {
+     "published": "2026-12-23T13:45:00Z",
+     "source": "MarketBeat",
+     "title": "Rackspace\u2019s $440 Million AI Bet Could Be Its Ticket to a Comeback",
+     "score": -0.696,
+     "url": "https://www.marketbeat.com/articles/rackspaces-440-million-ai-bet-could-be-its-ticket-to-a-comeback/?utm_source=yahoofinance&utm_medium=yahoofinance"
+    },
+    {
+     "published": "2026-12-23T13:41:07Z",
+     "source": "GuruFocus.com",
+     "title": "Cathie Wood Dumps Nearly 8,000 More Palantir Shares",
+     "score": 0.377,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-dumps-nearly-8-134107496.html"
+    }
+   ]
+  },
+  "CRWV": {
+   "headlines": 10,
+   "avg_score": -0.024,
+   "label": "mixed/neutral",
+   "items": [
+    {
+     "published": "2026-12-24T00:03:19Z",
+     "source": "Stocktwits",
+     "title": "Altimeter\u2019s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says \u2018Too Cheap To Ignore\u2019",
+     "score": -0.572,
+     "url": "https://stocktwits.com/news-articles/markets/equity/altimeter-s-brad-gerstner-scoops-up-nvidia-and-core-weave-after-steep-selloff-says-too-cheap-to-ignore/cNdk9NqRa73"
+    },
+    {
+     "published": "2026-12-23T22:14:19Z",
+     "source": "TIKR",
+     "title": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: \u201cToo Cheap to Ignore\u201d",
+     "score": 0.784,
+     "url": "https://www.tikr.com/blog/applied-digital-soars-8-as-gerstner-buys-back-into-coreweave-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-39vjp9rw"
+    },
+    {
+     "published": "2026-12-23T21:17:09Z",
+     "source": "GuruFocus.com",
+     "title": "Nvidia's $70 Billion AI Investment Spree Faces a New Test",
+     "score": 0.0,
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-70-billion-ai-investment-211709563.html"
+    },
+    {
+     "published": "2026-12-23T20:09:31Z",
+     "source": "TIKR",
+     "title": "CoreWeave Soars 7% as Altimeter\u2019s Brad Gerstner Buys Back In: \u201cToo Cheap to Ignore\u201d",
+     "score": -0.361,
+     "url": "https://www.tikr.com/blog/coreweave-soars-7-as-altimeters-brad-gerstner-buys-back-in-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-w6hjmffw"
+    },
+    {
+     "published": "2026-12-23T20:07:00Z",
+     "source": "TipRanks",
+     "title": "Nebius Stock (NBIS) Is a Buy for the Billions It May Never Have to Borrow",
+     "score": 0.052,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nebius-stock-nbis-buy-billions-200700083.html"
+    },
+    {
+     "published": "2026-12-23T19:57:13Z",
+     "source": "24/7 Wall St.",
+     "title": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
+     "score": 0.832,
+     "url": "https://247wallst.com/investing/2026/12/23/super-micro-computer-has-surged-29-in-a-week-including-5-today-what-will-it-take-to-get-smci-stock-back-to-43/"
+    },
+    {
+     "published": "2026-12-23T18:53:10Z",
+     "source": "24/7 Wall St.",
+     "title": "Cathie Wood\u2019s ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck\u2019s Matthew Sigel Ties It to a $5.2 Billion Data Center Lease",
+     "score": 0.0,
+     "url": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-holds-anthropic-in-four-funds-today-ant-is-jumping-10-as-vanecks-matthew-sigel-ties-it-to-a-5-2-billion-data-center-lease/"
+    },
+    {
+     "published": "2026-12-23T17:51:54Z",
+     "source": "24/7 Wall St.",
+     "title": "\u2018Oracle Could Fail, Yes,\u2019 Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something \u2018Catastrophically Stupid\u2019",
+     "score": -0.79,
+     "url": "https://247wallst.com/investing/2026/12/23/oracle-could-fail-yes-says-michael-burry-oracle-stock-is-down-39-this-year-and-he-says-it-did-something-catastrophically-stupid/"
+    },
+    {
+     "published": "2026-12-23T17:37:20Z",
+     "source": "TIKR",
+     "title": "David Tepper and Other Big Funds Piled Into Software Stocks. Core Scientific Is Down 32% Since. Time to Buy?",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/david-tepper-and-other-big-funds-piled-into-software-stocks-core-scientific-is-down-29-since-time-to-buy?ref=yahoofinance&tlnk=yf-261223-4cprhwh3"
+    },
+    {
+     "published": "2026-12-23T17:30:05Z",
+     "source": "Trefis",
+     "title": "Is It Too Early To Buy CoreWeave Stock?",
+     "score": -0.187,
+     "url": "https://www.trefis.com/stock/crwv/articles/637999/is-it-too-early-to-buy-coreweave-stock/2026-12-23"
+    }
+   ]
+  },
+  "MSTR": {
+   "headlines": 10,
+   "avg_score": 0.038,
+   "label": "mixed/neutral",
+   "items": [
+    {
+     "published": "2026-12-24T02:23:11Z",
+     "source": "24/7 Wall St.",
+     "title": "How Rare Could Owning One Whole Bitcoin Eventually Become?",
+     "score": 0.0,
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/how-rare-could-owning-one-whole-bitcoin-eventually-become/"
+    },
+    {
+     "published": "2026-12-23T22:39:03Z",
+     "source": "24/7 Wall St.",
+     "title": "Did Tesla Really Sell 75% of Its Bitcoin?",
+     "score": -0.382,
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/did-tesla-really-sell-75-of-its-bitcoin/"
+    },
+    {
+     "published": "2026-12-23T21:50:00Z",
+     "source": "TheStreet",
+     "title": "Peter Schiff warns Saylor\u2019s company of bankruptcy",
+     "score": -0.103,
+     "url": "https://www.thestreet.com/crypto/markets/peter-schiff-warns-saylors-company-of-bankruptcy"
+    },
+    {
+     "published": "2026-12-23T19:42:24Z",
+     "source": "CoinDesk",
+     "title": "Why Ether Beats Hyperliquid in 2027",
+     "score": -0.802,
+     "url": "http://videos.coindesk.com/previews/dS0r4N2D"
+    },
+    {
+     "published": "2026-12-23T17:28:43Z",
+     "source": "Insider Monkey",
+     "title": "Strategy Eliminated eBay (EBAY) Position as Stock Reaches Valuation Targets",
+     "score": 0.886,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-eliminated-ebay-ebay-position-172843886.html"
+    },
+    {
+     "published": "2026-12-23T14:18:07Z",
+     "source": "GuruFocus.com",
+     "title": "Crypto Stock Jumps as Anthropic AI Research Triggers Fresh Bitcoin Buying",
+     "score": 0.572,
+     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-stock-jumps-anthropic-ai-141807936.html"
+    },
+    {
+     "published": "2026-12-23T13:10:42Z",
+     "source": "Simply Wall St.",
+     "title": "US Stock Market Today: S&P 500 Futures Edge Higher On Core PCE Inflation Test",
+     "score": -0.477,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-market-today-p-131042716.html"
+    },
+    {
+     "published": "2026-12-23T13:00:05Z",
+     "source": "Zacks",
+     "title": "Strategy Inc (MSTR) is Attracting Investor Attention: Here is What You Should Know",
+     "score": 0.735,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/strategy-inc-mstr-attracting-investor-130005096.html"
+    },
+    {
+     "published": "2026-12-23T11:35:39Z",
+     "source": "MT Newswires",
+     "title": "Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Xerox, SpaceX to Open Higher",
+     "score": 0.0,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/social-buzz-wallstreetbets-stocks-mixed-113539674.html"
+    },
+    {
+     "published": "2026-12-23T11:20:02Z",
+     "source": "Motley Fool",
+     "title": "Why Strategy's Lower Bitcoin Floor Isn't Good News for Stockholders",
+     "score": -0.052,
+     "url": "https://www.fool.com/investing/2026/12/23/why-strategy-s-lower-bitcoin-floor-isn-t-good-news-for-stockholders/"
+    }
+   ]
+  },
+  "AVGO": {
+   "headlines": 10,
+   "avg_score": 0.345,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T18:15:22Z",
+     "source": "Yahoo Finance Video",
+     "title": "Which cheap chip stocks are winning out",
+     "score": 0.637,
+     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
+    },
+    {
+     "published": "2026-12-23T23:35:27Z",
+     "source": "Insider Monkey",
+     "title": "5 Stocks Where Reinvesting Dividends Added Over $15,000 to a $10,000 Investment",
+     "score": 0.827,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-where-reinvesting-dividends-233527394.html"
+    },
+    {
+     "published": "2026-12-23T23:10:10Z",
+     "source": "Motley Fool",
+     "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order",
+     "score": 0.296,
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/"
+    },
+    {
+     "published": "2026-12-23T22:45:00Z",
+     "source": "Trefis",
+     "title": "Sell iShares Tech ETF (IGM) 15% Below Its High?",
+     "score": -0.292,
+     "url": "https://www.trefis.com/stock/igm/articles/638058/ishares-tech-etf-igm-15-below-its-high-sell-now/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T21:51:38Z",
+     "source": "Stocktwits",
+     "title": "Michael Burry Goes Long AVGO After Quick NVDA Exit: Says Broadcom Is \u2018A Natural Winner\u2019 As Nvidia Reign Fades",
+     "score": 0.625,
+     "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-michael-burry-goes-long-avgo-after-quick-nvda-exit-says-broadcom-is-a-natural-winner-as-nvidia-reign-fades/cNdK6QjRa7c"
+    },
+    {
+     "published": "2026-12-23T21:30:01Z",
+     "source": "Reuters",
+     "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+     "score": 0.477,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-inflation-105125903.html"
+    },
+    {
+     "published": "2026-12-23T20:32:22Z",
+     "source": "24/7 Wall St.",
+     "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
+     "score": -0.572,
+     "url": "https://247wallst.com/investing/2026/12/23/chip-stocks-have-swung-5-or-more-in-a-day-33-times-in-2026-in-2008-it-happened-23-times/"
+    },
+    {
+     "published": "2026-12-23T20:22:53Z",
+     "source": "GuruFocus.com",
+     "title": "Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast",
+     "score": 0.44,
+     "url": "https://finance.yahoo.com/technology/ai/articles/erste-upgrades-broadcom-stock-buy-202253067.html"
+    },
+    {
+     "published": "2026-12-23T20:03:47Z",
+     "source": "GuruFocus.com",
+     "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
+     "score": 0.502,
+     "url": "https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html"
+    },
+    {
+     "published": "2026-12-23T19:47:00Z",
+     "source": "TheStreet",
+     "title": "Morgan Stanley sends strong signal to Broadcom stock investors",
+     "score": 0.511,
+     "url": "https://www.thestreet.com/investing/stocks/morgan-stanley-top-semiconductor-pick-broadcom-stock-investors-jalapeno"
+    }
+   ]
+  },
+  "TSM": {
+   "headlines": 10,
+   "avg_score": 0.014,
+   "label": "mixed/neutral",
+   "items": [
+    {
+     "published": "2026-12-23T18:15:22Z",
+     "source": "Yahoo Finance Video",
+     "title": "Which cheap chip stocks are winning out",
+     "score": 0.637,
+     "url": "https://finance.yahoo.com/video/which-cheap-chip-stocks-are-winning-out-181522934.html"
+    },
+    {
+     "published": "2026-12-24T00:31:33Z",
+     "source": "BeInCrypto",
+     "title": "Taiwan\u2019s Worst December in 26 Years Could Signal Trouble for Nvidia",
+     "score": -0.893,
+     "url": "https://beincrypto.com/nvidia-stock-taiwan-market-sell-off-2027/?utm_source=yahoo&utm_medium=syndication"
+    },
+    {
+     "published": "2026-12-23T20:51:26Z",
+     "source": "IntelliNews",
+     "title": "Taiwan's TSMC to sell TWD6.9bn in green bonds",
+     "score": -0.103,
+     "url": "http://www.intellinews.com/taiwans-tsmc-to-sell-twd6-9bn-in-green-bonds/"
+    },
+    {
+     "published": "2026-12-23T20:33:54Z",
+     "source": "GuruFocus.com",
+     "title": "TSMC Needs About $17 Billion in December to Reach Its Forecast Midpoint",
+     "score": 0.026,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-needs-17-billion-december-203354970.html"
+    },
+    {
+     "published": "2026-12-23T20:32:22Z",
+     "source": "24/7 Wall St.",
+     "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
+     "score": -0.572,
+     "url": "https://247wallst.com/investing/2026/12/23/chip-stocks-have-swung-5-or-more-in-a-day-33-times-in-2026-in-2008-it-happened-23-times/"
+    },
+    {
+     "published": "2026-12-23T20:03:47Z",
+     "source": "GuruFocus.com",
+     "title": "Mizuho Picks AMD Stock Over Nvidia, but Shares Trade 41% Above GF Value",
+     "score": 0.502,
+     "url": "https://finance.yahoo.com/technology/articles/mizuho-picks-amd-stock-over-200347622.html"
+    },
+    {
+     "published": "2026-12-23T18:54:47Z",
+     "source": "24/7 Wall St.",
+     "title": "\u2018I Remain Long-Term Bearish on the Company\u2019s Earnings,\u2019 Says Michael Burry. NVIDIA Just Rose 3% as Tigress Still Sees 160% Upside",
+     "score": -0.34,
+     "url": "https://247wallst.com/investing/2026/12/23/i-remain-long-term-bearish-on-the-companys-earnings-says-michael-burry-nvidia-just-rose-3-as-tigress-still-sees-160-upside/"
+    },
+    {
+     "published": "2026-12-23T17:50:12Z",
+     "source": "24/7 Wall St.",
+     "title": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year",
+     "score": -0.527,
+     "url": "https://247wallst.com/investing/2026/12/23/amd-ceo-lisa-su-sold-16-million-of-stock-last-week-shares-have-climbed-14-in-a-week-and-are-up-121-this-year/"
+    },
+    {
+     "published": "2026-12-23T17:39:27Z",
+     "source": "Insider Monkey",
+     "title": "Taiwan Semiconductor Manufacturing Company (TSM) Controls More Than Half the Foundry Market as AI Demand Grows",
+     "score": 0.765,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-semiconductor-manufacturing-company-tsm-173927798.html"
+    },
+    {
+     "published": "2026-12-23T16:33:45Z",
+     "source": "24/7 Wall St.",
+     "title": "The Best ETF for Retirees Who Own Too Much SPY: VXUS Holds 8,986 Stocks Outside the U.S. and Yields 2.77%",
+     "score": 0.643,
+     "url": "https://247wallst.com/investing/etf/2026/12/23/the-best-etf-for-retirees-who-own-too-much-spy-vxus-holds-8986-stocks-outside-the-u-s-and-yields-2-77/"
+    }
+   ]
+  },
+  "MRVL": {
+   "headlines": 10,
+   "avg_score": 0.269,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T18:40:08Z",
+     "source": "Trefis",
+     "title": "What Is Driving Cerebras Stock?",
+     "score": 0.077,
+     "url": "https://www.trefis.com/stock/cbrs/articles/638070/what-is-driving-cerebras-stock/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T18:10:04Z",
+     "source": "Trefis",
+     "title": "Why Did Marvell Stock Fall On Tuesday?",
+     "score": -0.016,
+     "url": "https://www.trefis.com/stock/mrvl/articles/638039/why-did-marvell-stock-fall-on-tuesday/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T16:55:09Z",
+     "source": "24/7 Wall St.",
+     "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700?",
+     "score": 0.823,
+     "url": "https://247wallst.com/investing/2026/12/23/lumentum-is-up-71-this-year-but-a-china-review-clouds-its-pending-takeover-what-will-it-take-to-get-lite-stock-to-700/"
+    },
+    {
+     "published": "2026-12-23T16:08:11Z",
+     "source": "Simply Wall St.",
+     "title": "Marvell Technology (MRVL) Receives NIST Certification For Post Quantum Security",
+     "score": 0.784,
+     "url": "https://finance.yahoo.com/technology/ai/articles/marvell-technology-mrvl-receives-nist-160811660.html"
+    },
+    {
+     "published": "2026-12-23T15:02:01Z",
+     "source": "24/7 Wall St.",
+     "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading",
+     "score": -0.402,
+     "url": "https://247wallst.com/investing/2026/12/23/stock-market-today-dow-sp-500-and-nasdaq-in-focus-in-morning-trading-2/"
+    },
+    {
+     "published": "2026-12-23T14:10:26Z",
+     "source": "Stocktwits",
+     "title": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt \u2014 Flags COHR As Most Exposed To Optical Supply Curbs",
+     "score": -0.743,
+     "url": "https://stocktwits.com/news-articles/markets/equity/china-risk-hangs-over-mrvl-lite-deal-says-rosenblatt-flags-cohr-as-most-exposed-to-optical-supply-curbs/cNdKocERaeN"
+    },
+    {
+     "published": "2026-12-23T13:55:02Z",
+     "source": "Zacks",
+     "title": "Wall Street Analysts See a 53.09% Upside in Marvell (MRVL): Can the Stock Really Move This High?",
+     "score": 0.34,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-see-53-135502873.html"
+    },
+    {
+     "published": "2026-12-23T13:50:12Z",
+     "source": "Trefis",
+     "title": "Why Is AMD Stock Falling?",
+     "score": 0.494,
+     "url": "https://www.trefis.com/stock/amd/articles/638089/why-is-amd-stock-falling/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T13:30:03Z",
+     "source": "Zacks",
+     "title": "Wall Street Analysts Think Marvell (MRVL) Is a Good Investment: Is It?",
+     "score": 0.861,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-think-marvell-133003455.html"
+    },
+    {
+     "published": "2026-12-23T13:05:59Z",
+     "source": "TIKR",
+     "title": "Coherent Is Up 34% in a Year, and Its CEO Expects Revenue Growth to \u201cExceed 60%.\u201d Time to Buy?",
+     "score": 0.477,
+     "url": "https://www.tikr.com/blog/coherent-is-up-34-in-a-year-and-its-ceo-expects-revenue-growth-to-exceed-60-time-to-buy?ref=yahoofinance&tlnk=yf-261223-3wc52mv4"
+    }
+   ]
+  },
+  "SKHY": {
+   "headlines": 10,
+   "avg_score": 0.289,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-24T02:12:56Z",
+     "source": "AFP",
+     "title": "South Korea's top court orders SK chief Chey to pay $706 mn in divorce settlement",
+     "score": 0.765,
+     "url": "https://finance.yahoo.com/technology/articles/south-koreas-top-court-orders-021256414.html"
+    },
+    {
+     "published": "2026-12-24T02:05:57Z",
+     "source": "Stocktwits",
+     "title": "SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline",
+     "score": 0.0,
+     "url": "https://stocktwits.com/news-articles/markets/equity/sk-hynix-lines-up-10b-for-ai-and-chips-push/cNdkXw3Ra74"
+    },
+    {
+     "published": "2026-12-24T00:28:20Z",
+     "source": "Investing.com",
+     "title": "SK Hynix to invest $10 billion in AI, semiconductor fund",
+     "score": 0.856,
+     "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-invest-10-billion-002820602.html"
+    },
+    {
+     "published": "2026-12-23T23:40:02Z",
+     "source": "Motley Fool",
+     "title": "SK Hynix, Micron, or Sandisk: Which Is the Cheapest Memory Stock?",
+     "score": 0.0,
+     "url": "https://www.fool.com/investing/2026/12/23/sk-hynix-micron-or-sandisk-which-is-the-cheapest-memory-stock/"
+    },
+    {
+     "published": "2026-12-23T23:34:01Z",
+     "source": "Motley Fool",
+     "title": "SK Hynix Says Its AI Memory Is Sold Out for 3 Years. Here's How U.S. Investors Can Actually Buy the Stock.",
+     "score": 0.0,
+     "url": "https://www.fool.com/investing/2026/12/23/sk-hynix-says-its-ai-memory-is-sold-out-for-3-years-here-s-how-u-s-investors-can-actually-buy-the-stock/"
+    },
+    {
+     "published": "2026-12-23T22:49:54Z",
+     "source": "Reuters",
+     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+     "score": 0.477,
+     "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-says-invest-10-224954588.html"
+    },
+    {
+     "published": "2026-12-23T20:29:52Z",
+     "source": "GuruFocus.com",
+     "title": "SK Hynix Stock Trades Near 4.5 Times Earnings After an 80% Margin Quarter",
+     "score": 0.859,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-trades-near-202952473.html"
+    },
+    {
+     "published": "2026-12-23T18:54:10Z",
+     "source": "TipRanks",
+     "title": "Micron, SanDisk, and SK hynix Are Rebounding in Pre-Market After Export-Bill Sell-Off \u2014 Here\u2019s Why",
+     "score": 0.872,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/micron-sandisk-sk-hynix-rebounding-185410378.html"
+    },
+    {
+     "published": "2026-12-23T13:44:42Z",
+     "source": "TIKR",
+     "title": "Phillip Securities\u2019 $1,800 Target Says Micron\u2019s Selloff Went Too Far",
+     "score": 0.026,
+     "url": "https://www.tikr.com/blog/phillip-securities-1800-target-says-microns-selloff-went-too-far?ref=yahoofinance&tlnk=yf-261223-77hv9phg"
+    },
+    {
+     "published": "2026-12-23T10:59:53Z",
+     "source": "Reuters",
+     "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+     "score": -0.967,
+     "url": "https://finance.yahoo.com/news/analysis-us-chip-bill-threatens-230400247.html"
+    }
+   ]
+  },
+  "ORCL": {
+   "headlines": 10,
+   "avg_score": -0.003,
+   "label": "mixed/neutral",
+   "items": [
+    {
+     "published": "2026-12-23T21:32:33Z",
+     "source": "Trefis",
+     "title": "What Does HPE Stock's Record Sales Growth Really Show?",
+     "score": 0.791,
+     "url": "https://www.trefis.com/stock/hpe/articles/638001/what-does-hpe-stock-s-record-sales-growth-really-show/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T21:08:10Z",
+     "source": "Insider Monkey",
+     "title": "Bloom Energy (BE) Racks Up Massive 150% Gain So Far This Year",
+     "score": 0.944,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-racks-massive-150-210810422.html"
+    },
+    {
+     "published": "2026-12-23T20:13:00Z",
+     "source": "TheStreet",
+     "title": "Jim Cramer sends blunt warning to Oracle stock bears",
+     "score": -0.612,
+     "url": "https://www.thestreet.com/investing/stocks/jim-cramer-blunt-warning-oracle-stock-bears"
+    },
+    {
+     "published": "2026-12-23T18:53:10Z",
+     "source": "24/7 Wall St.",
+     "title": "Cathie Wood\u2019s ARK Holds Anthropic in Four Funds. Today ANT Is Jumping 10% as VanEck\u2019s Matthew Sigel Ties It to a $5.2 Billion Data Center Lease",
+     "score": 0.0,
+     "url": "https://247wallst.com/investing/2026/12/23/cathie-woods-ark-holds-anthropic-in-four-funds-today-ant-is-jumping-10-as-vanecks-matthew-sigel-ties-it-to-a-5-2-billion-data-center-lease/"
+    },
+    {
+     "published": "2026-12-23T18:34:09Z",
+     "source": " TheStreet",
+     "title": "Why Alphabet And Meta\u2019s Cash Matters In AI Spending",
+     "score": -0.679,
+     "url": "https://finance.yahoo.com/video/why-alphabet-meta-cash-matters-183409360.html"
+    },
+    {
+     "published": "2026-12-23T17:51:54Z",
+     "source": "24/7 Wall St.",
+     "title": "\u2018Oracle Could Fail, Yes,\u2019 Says Michael Burry. Oracle Stock Is Down 39% This Year, and He Says It Did Something \u2018Catastrophically Stupid\u2019",
+     "score": -0.79,
+     "url": "https://247wallst.com/investing/2026/12/23/oracle-could-fail-yes-says-michael-burry-oracle-stock-is-down-39-this-year-and-he-says-it-did-something-catastrophically-stupid/"
+    },
+    {
+     "published": "2026-12-23T17:37:20Z",
+     "source": "TIKR",
+     "title": "David Tepper and Other Big Funds Piled Into Software Stocks. Core Scientific Is Down 32% Since. Time to Buy?",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/david-tepper-and-other-big-funds-piled-into-software-stocks-core-scientific-is-down-29-since-time-to-buy?ref=yahoofinance&tlnk=yf-261223-4cprhwh3"
+    },
+    {
+     "published": "2026-12-23T17:33:46Z",
+     "source": "24/7 Wall St.",
+     "title": "3 Stocks Where Analyst Targets Point to More Gains Ahead",
+     "score": 0.68,
+     "url": "https://247wallst.com/investing/2026/12/23/3-stocks-where-analyst-targets-point-to-more-gains-ahead/"
+    },
+    {
+     "published": "2026-12-23T17:20:09Z",
+     "source": "Trefis",
+     "title": "What Has Oracle Stopped Telling Its Shareholders?",
+     "score": -0.226,
+     "url": "https://www.trefis.com/stock/orcl/articles/637982/what-has-oracle-stopped-telling-its-shareholders/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T16:47:30Z",
+     "source": "Yahoo Finance",
+     "title": "Mohamed El-Erian lays out the 'biggest underappreciated tail risk' in markets for 2027",
+     "score": -0.141,
+     "url": "https://finance.yahoo.com/markets/article/mohamed-el-erian-lays-out-the-biggest-underappreciated-tail-risk-in-markets-for-2027-164730447.html"
+    }
+   ]
+  },
+  "LITE": {
+   "headlines": 10,
+   "avg_score": 0.173,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T16:55:09Z",
+     "source": "24/7 Wall St.",
+     "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700?",
+     "score": 0.823,
+     "url": "https://247wallst.com/investing/2026/12/23/lumentum-is-up-71-this-year-but-a-china-review-clouds-its-pending-takeover-what-will-it-take-to-get-lite-stock-to-700/"
+    },
+    {
+     "published": "2026-12-23T15:02:01Z",
+     "source": "24/7 Wall St.",
+     "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading",
+     "score": -0.402,
+     "url": "https://247wallst.com/investing/2026/12/23/stock-market-today-dow-sp-500-and-nasdaq-in-focus-in-morning-trading-2/"
+    },
+    {
+     "published": "2026-12-23T14:10:26Z",
+     "source": "Stocktwits",
+     "title": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt \u2014 Flags COHR As Most Exposed To Optical Supply Curbs",
+     "score": -0.743,
+     "url": "https://stocktwits.com/news-articles/markets/equity/china-risk-hangs-over-mrvl-lite-deal-says-rosenblatt-flags-cohr-as-most-exposed-to-optical-supply-curbs/cNdKocERaeN"
+    },
+    {
+     "published": "2026-12-23T13:30:36Z",
+     "source": "Trefis",
+     "title": "Why Did Coherent Stock Move On Tuesday?",
+     "score": 0.026,
+     "url": "https://www.trefis.com/stock/cohr/articles/638041/why-did-coherent-stock-move-on-tuesday/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T13:05:59Z",
+     "source": "TIKR",
+     "title": "Coherent Is Up 34% in a Year, and Its CEO Expects Revenue Growth to \u201cExceed 60%.\u201d Time to Buy?",
+     "score": 0.477,
+     "url": "https://www.tikr.com/blog/coherent-is-up-34-in-a-year-and-its-ceo-expects-revenue-growth-to-exceed-60-time-to-buy?ref=yahoofinance&tlnk=yf-261223-3wc52mv4"
+    },
+    {
+     "published": "2026-12-23T02:27:45Z",
+     "source": "Stocktwits",
+     "title": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry \u2014 Photonic Stocks COHR, AAOI Worst Hit",
+     "score": -0.869,
+     "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-says-new-chip-export-legislation-could-harm-us-industry-photonic-stocks-cohr-aaoi-worst-hit/cNdK4ahRaIk"
+    },
+    {
+     "published": "2026-12-23T00:20:43Z",
+     "source": "Insider Monkey",
+     "title": "How $100 a Month in Lumentum (LITE) Grew to Nearly $48,000 in Five Years",
+     "score": 0.743,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/100-month-lumentum-lite-grew-002043982.html"
+    },
+    {
+     "published": "2026-12-22T21:18:00Z",
+     "source": "TipRanks",
+     "title": "Marvell (MRVL) Is Growing Fast, but Investors Still Have Concerns",
+     "score": 0.761,
+     "url": "https://finance.yahoo.com/technology/ai/articles/marvell-mrvl-growing-fast-investors-211800829.html"
+    },
+    {
+     "published": "2026-12-22T20:07:30Z",
+     "source": "Simply Wall St.",
+     "title": "Lumentum Holdings (LITE) After The Marvell Deal Narrative Looks Undervalued",
+     "score": 0.915,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/lumentum-holdings-lite-marvell-deal-200730107.html"
+    },
+    {
+     "published": "2026-12-22T19:41:03Z",
+     "source": "TIKR",
+     "title": "Lumentum Sinks 8% With Marvell as Congress Sends Chip Export Curbs to Trump",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/lumentum-sinks-8-with-marvell-as-congress-sends-chip-export-curbs-to-trump?ref=yahoofinance&tlnk=yf-261222-2778vqjm"
+    }
+   ]
+  },
+  "COHR": {
+   "headlines": 10,
+   "avg_score": 0.117,
+   "label": "mixed/neutral",
+   "items": [
+    {
+     "published": "2026-12-23T23:10:25Z",
+     "source": "Insider Monkey",
+     "title": "Coherent (COHR) Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking",
+     "score": 0.795,
+     "url": "https://finance.yahoo.com/technology/ai/articles/coherent-cohr-could-major-ai-231025452.html"
+    },
+    {
+     "published": "2026-12-23T17:40:04Z",
+     "source": "Trefis",
+     "title": "Is Coherent Stock Safer Or Riskier Than A Year Ago?",
+     "score": 0.361,
+     "url": "https://www.trefis.com/stock/cohr/articles/637990/is-coherent-stock-safer-or-riskier-than-a-year-ago/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T16:55:09Z",
+     "source": "24/7 Wall St.",
+     "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700?",
+     "score": 0.823,
+     "url": "https://247wallst.com/investing/2026/12/23/lumentum-is-up-71-this-year-but-a-china-review-clouds-its-pending-takeover-what-will-it-take-to-get-lite-stock-to-700/"
+    },
+    {
+     "published": "2026-12-23T15:23:53Z",
+     "source": "24/7 Wall St.",
+     "title": "Cadence Stock Just Had Its Worst Day Since December 2008",
+     "score": -0.936,
+     "url": "https://247wallst.com/investing/2026/12/23/cadence-stock-just-had-its-worst-day-since-december-2008/"
+    },
+    {
+     "published": "2026-12-23T14:10:26Z",
+     "source": "Stocktwits",
+     "title": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt \u2014 Flags COHR As Most Exposed To Optical Supply Curbs",
+     "score": -0.743,
+     "url": "https://stocktwits.com/news-articles/markets/equity/china-risk-hangs-over-mrvl-lite-deal-says-rosenblatt-flags-cohr-as-most-exposed-to-optical-supply-curbs/cNdKocERaeN"
+    },
+    {
+     "published": "2026-12-23T13:45:00Z",
+     "source": "Zacks",
+     "title": "Will Rising Laser Demand Accelerate Semtech's Photonics Growth?",
+     "score": 0.551,
+     "url": "https://finance.yahoo.com/technology/articles/rising-laser-demand-accelerate-semtechs-134500184.html"
+    },
+    {
+     "published": "2026-12-23T13:30:36Z",
+     "source": "Trefis",
+     "title": "Why Did Coherent Stock Move On Tuesday?",
+     "score": 0.026,
+     "url": "https://www.trefis.com/stock/cohr/articles/638041/why-did-coherent-stock-move-on-tuesday/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T13:05:59Z",
+     "source": "TIKR",
+     "title": "Coherent Is Up 34% in a Year, and Its CEO Expects Revenue Growth to \u201cExceed 60%.\u201d Time to Buy?",
+     "score": 0.477,
+     "url": "https://www.tikr.com/blog/coherent-is-up-34-in-a-year-and-its-ceo-expects-revenue-growth-to-exceed-60-time-to-buy?ref=yahoofinance&tlnk=yf-261223-3wc52mv4"
+    },
+    {
+     "published": "2026-12-23T11:00:23Z",
+     "source": "Trefis",
+     "title": "Is AXTI Stock's Fall A Bargain Or A Warning?",
+     "score": 0.681,
+     "url": "https://www.trefis.com/stock/axti/articles/637892/is-axti-stock-s-fall-a-bargain-or-a-warning/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T02:27:45Z",
+     "source": "Stocktwits",
+     "title": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry \u2014 Photonic Stocks COHR, AAOI Worst Hit",
+     "score": -0.869,
+     "url": "https://stocktwits.com/news-articles/markets/equity/trump-reportedly-says-new-chip-export-legislation-could-harm-us-industry-photonic-stocks-cohr-aaoi-worst-hit/cNdK4ahRaIk"
+    }
+   ]
+  },
+  "GEV": {
+   "headlines": 10,
+   "avg_score": 0.363,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-24T02:10:45Z",
+     "source": "Simply Wall St.",
+     "title": "Is GE Vernova (GEV) Fully Priced After Its Dividend And Buyback Boost?",
+     "score": 0.92,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/ge-vernova-gev-fully-priced-021045998.html"
+    },
+    {
+     "published": "2026-12-23T23:51:20Z",
+     "source": "TIKR",
+     "title": "SpaceX\u2019s $50 Billion Arizona Supercomputer Will Use \u201cNo Temporary Turbines or On-Site Power Plants.\u201d Is Bloom Energy Shut Out?",
+     "score": -0.026,
+     "url": "https://www.tikr.com/blog/spacexs-50-billion-arizona-supercomputer-will-use-no-temporary-turbines-or-on-site-power-plants-is-bloom-energy-shut-out?ref=yahoofinance&tlnk=yf-261223-7qq47mwr"
+    },
+    {
+     "published": "2026-12-23T15:20:06Z",
+     "source": "Trefis",
+     "title": "Do You Really Understand GE Vernova Stock's Risk?",
+     "score": 0.202,
+     "url": "https://www.trefis.com/stock/gev/articles/637949/do-you-really-understand-ge-vernova-stock-s-risk/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T14:41:00Z",
+     "source": "Zacks",
+     "title": "Can GEV Gain From the Growing Demand for Sustainable Grid Technology?",
+     "score": 0.649,
+     "url": "https://finance.yahoo.com/energy/articles/gev-gain-growing-demand-sustainable-144100117.html"
+    },
+    {
+     "published": "2026-12-23T14:40:00Z",
+     "source": "Zacks",
+     "title": "Renewable Energy & Storage Stocks to Buy Ahead of a Record '27 AI-Driven Surge",
+     "score": 0.832,
+     "url": "https://finance.yahoo.com/energy/articles/renewable-energy-storage-stocks-buy-144000045.html"
+    },
+    {
+     "published": "2026-12-23T03:41:41Z",
+     "source": "TIKR",
+     "title": "Bloom Energy Is Up 16% in a Week, Even After Oracle\u2019s Jupiter Pipeline Slipped 3 Months. Time to Buy?",
+     "score": 0.25,
+     "url": "https://www.tikr.com/blog/bloom-energy-is-up-16-in-a-week-even-after-oracles-jupiter-pipeline-slipped-3-months-time-to-buy?ref=yahoofinance&tlnk=yf-261223-pgvh6m2x"
+    },
+    {
+     "published": "2026-12-23T03:35:02Z",
+     "source": "Motley Fool",
+     "title": "Forget Gas Turbines: This Stock Offers a Faster Path to AI Data Center Power",
+     "score": 0.65,
+     "url": "https://www.fool.com/investing/2026/12/22/forget-gas-turbines-this-stock-offers-a-faster-path-to-ai-data-center-power/"
+    },
+    {
+     "published": "2026-12-22T20:01:28Z",
+     "source": "TIKR",
+     "title": "Bloom Energy Falls 3%, Vertiv Down 7% as Chip Export Curbs Hit AI Infrastructure Stocks",
+     "score": 0.25,
+     "url": "https://www.tikr.com/blog/bloom-energy-falls-3-vertiv-down-7-as-chip-export-curbs-hit-ai-infrastructure-stocks?ref=yahoofinance&tlnk=yf-261222-wg9529g4"
+    },
+    {
+     "published": "2026-12-22T15:30:21Z",
+     "source": "Trefis",
+     "title": "Own GE Vernova? Its $46 Billion Prepaid Isn't Yours",
+     "score": 0.743,
+     "url": "https://www.trefis.com/stock/gev/articles/637510/own-ge-vernova-its-46-billion-prepaid-isn-t-yours/2026-12-22"
+    },
+    {
+     "published": "2026-12-22T13:24:15Z",
+     "source": "TIKR",
+     "title": "Collapse at Anthropic\u2019s $45B Site Adds to Caterpillar\u2019s 2 GW Generator Problem",
+     "score": -0.844,
+     "url": "https://www.tikr.com/blog/collapse-at-anthropics-45b-site-adds-to-caterpillars-2-gw-generator-problem?ref=yahoofinance&tlnk=yf-261222-qrv9v492"
+    }
+   ]
+  },
+  "CEG": {
+   "headlines": 10,
+   "avg_score": 0.248,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T16:45:49Z",
+     "source": "24/7 Wall St.",
+     "title": "America\u2019s Largest Power Grid Is Short the Equivalent of 16 Nuclear Reactors. Rolling Blackouts Could Begin in 2027.",
+     "score": -0.128,
+     "url": "https://247wallst.com/investing/2026/12/23/americas-largest-power-grid-is-short-the-equivalent-of-16-nuclear-reactors-rolling-blackouts-could-begin-in-2027/"
+    },
+    {
+     "published": "2026-12-23T16:21:21Z",
+     "source": "TIKR",
+     "title": "Constellation Energy Just Gained 15% in a Week: Take Profits, or Buy More?",
+     "score": 0.776,
+     "url": "https://www.tikr.com/blog/constellation-energy-just-gained-15-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261223-6vj5v9hw"
+    },
+    {
+     "published": "2026-12-23T13:37:19Z",
+     "source": "TIKR",
+     "title": "BMO Raises Its Vistra Target to $201. Is It Still Too Low?",
+     "score": 0.178,
+     "url": "https://www.tikr.com/blog/bmo-raises-its-vistra-target-to-201-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261223-ccm66fjp"
+    },
+    {
+     "published": "2026-12-23T13:00:03Z",
+     "source": "Zacks",
+     "title": "Constellation Energy Corporation (CEG) is Attracting Investor Attention: Here is What You Should Know",
+     "score": 0.856,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-corporation-ceg-attracting-130003096.html"
+    },
+    {
+     "published": "2026-12-23T12:25:01Z",
+     "source": "24/7 Wall St.",
+     "title": "Vistra is Down 8% in 2026: Bank of America Predicts 45% Returns in The Next Year",
+     "score": -0.361,
+     "url": "https://247wallst.com/investing/2026/12/23/vistra-is-down-8-in-2026-bank-of-america-predicts-45-returns-in-the-next-year/"
+    },
+    {
+     "published": "2026-12-22T20:00:04Z",
+     "source": "Trefis",
+     "title": "What Will Decide Vistra Stock Over The Next Six Months?",
+     "score": -0.19,
+     "url": "https://www.trefis.com/stock/vst/articles/637589/what-will-decide-vistra-stock-over-the-next-six-months/2026-12-22"
+    },
+    {
+     "published": "2026-12-22T17:47:57Z",
+     "source": "TIKR",
+     "title": "Oklo Sinks 6%, NuScale Down 7% as AI Selloff Hits \u201cThe Longest of the Long Term\u201d",
+     "score": -0.478,
+     "url": "https://www.tikr.com/blog/oklo-sinks-6-nuscale-down-7-as-ai-selloff-hits-the-longest-of-the-long-term?ref=yahoofinance&tlnk=yf-261222-jwfh4pm8"
+    },
+    {
+     "published": "2026-12-22T16:10:22Z",
+     "source": "Simply Wall St.",
+     "title": "Constellation Energy (CEG) Jumped, So What Is Behind The Move?",
+     "score": 0.818,
+     "url": "https://finance.yahoo.com/technology/ai/articles/constellation-energy-ceg-jumped-behind-161022488.html"
+    },
+    {
+     "published": "2026-12-22T14:27:00Z",
+     "source": "Zacks",
+     "title": "CEG vs. TLN: Which Power Stock Has the Edge as Power Demand Rises?",
+     "score": 0.412,
+     "url": "https://finance.yahoo.com/energy/articles/ceg-vs-tln-power-stock-142700785.html"
+    },
+    {
+     "published": "2026-12-22T13:01:00Z",
+     "source": "Zacks",
+     "title": "ENLT Plans to Expand Its European Portfolio Through EEF Acquisition",
+     "score": 0.599,
+     "url": "https://finance.yahoo.com/energy/articles/enlt-plans-expand-european-portfolio-130100568.html"
+    }
+   ]
+  },
+  "VST": {
+   "headlines": 10,
+   "avg_score": 0.396,
+   "label": "positive",
+   "items": [
+    {
+     "published": "2026-12-23T19:19:28Z",
+     "source": "Barchart",
+     "title": "Amazon Just Signed a 20-Year Nuclear Power Deal. Its Bet on 12 Mini Reactors Is Even More Interesting.",
+     "score": 0.695,
+     "url": "https://www.barchart.com/story/news/9417417/amazon-just-signed-a-20-year-nuclear-power-deal-its-bet-on-12-mini-reactors-is-even-more-interesting"
+    },
+    {
+     "published": "2026-12-23T17:50:00Z",
+     "source": "MarketBeat",
+     "title": "Amazon Goes Nuclear: What Its Power Deal Means for Vistra and X-Energy",
+     "score": 0.681,
+     "url": "https://www.marketbeat.com/articles/amazon-goes-nuclear-what-its-power-deal-means-for-vistra-and-x-energy/?utm_source=yahoofinance&utm_medium=yahoofinance"
+    },
+    {
+     "published": "2026-12-23T16:25:51Z",
+     "source": "GuruFocus.com",
+     "title": "A $5.2 Billion Reason Why New Era Energy Stock Is Jumping Today",
+     "score": 0.791,
+     "url": "https://finance.yahoo.com/energy/articles/5-2-billion-reason-why-162551024.html"
+    },
+    {
+     "published": "2026-12-23T16:06:54Z",
+     "source": "Stocktwits",
+     "title": "NUAI Stock Rallies After New Era Energy Signs $5.2B AI Data Center Lease \u2013 Tenant Is \u2018Likely Anthropic,\u2019 Says Analyst",
+     "score": 0.273,
+     "url": "https://stocktwits.com/news-articles/markets/equity/nuai-stock-rallies-in-premarket-after-new-era-energy-signs-5-2-b-ai-data-center-lease-tenant-is-likely-anthropic-says-analyst/cNdKrEARaer"
+    },
+    {
+     "published": "2026-12-23T15:34:13Z",
+     "source": "Utility Dive",
+     "title": "Vistra, Amazon eye 960-MW X-energy SMR deployment in Pennsylvania",
+     "score": 0.67,
+     "url": "https://www.utilitydive.com/news/vistra-amazon-eye-960-mw-x-energy-smr-deployment-in-pennsylvania/886568/"
+    },
+    {
+     "published": "2026-12-23T13:37:19Z",
+     "source": "TIKR",
+     "title": "BMO Raises Its Vistra Target to $201. Is It Still Too Low?",
+     "score": 0.178,
+     "url": "https://www.tikr.com/blog/bmo-raises-its-vistra-target-to-201-is-it-still-too-low?ref=yahoofinance&tlnk=yf-261223-ccm66fjp"
+    },
+    {
+     "published": "2026-12-23T13:12:21Z",
+     "source": "TIKR",
+     "title": "Cameco Just Gained 15% in a Month but Is Still Down 27% in 2026. Did November Mark the Bottom?",
+     "score": -0.382,
+     "url": "https://www.tikr.com/blog/cameco-just-gained-15-in-a-month-but-is-still-down-27-in-2026-did-november-mark-the-bottom?ref=yahoofinance&tlnk=yf-261223-f7wr47cx"
+    },
+    {
+     "published": "2026-12-23T12:25:01Z",
+     "source": "24/7 Wall St.",
+     "title": "Vistra is Down 8% in 2026: Bank of America Predicts 45% Returns in The Next Year",
+     "score": -0.361,
+     "url": "https://247wallst.com/investing/2026/12/23/vistra-is-down-8-in-2026-bank-of-america-predicts-45-returns-in-the-next-year/"
+    },
+    {
+     "published": "2026-12-23T11:18:39Z",
+     "source": "GuruFocus.com",
+     "title": "Amazon Makes Major Nuclear Power Move to Fuel AI",
+     "score": 0.527,
+     "url": "https://finance.yahoo.com/energy/articles/amazon-makes-major-nuclear-power-111839981.html"
+    },
+    {
+     "published": "2026-12-23T08:07:39Z",
+     "source": "Simply Wall St.",
+     "title": "X Energy (XE) Could Be 35% Undervalued Following Amazon And Vistra Beaver Valley Plan",
+     "score": 0.884,
+     "url": "https://finance.yahoo.com/energy/articles/x-energy-xe-could-35-080739083.html"
+    }
+   ]
+  },
+  "COIN": {
+   "headlines": 10,
+   "avg_score": -0.081,
+   "label": "mixed/neutral",
+   "items": [
+    {
+     "published": "2026-12-23T21:36:51Z",
+     "source": "24/7 Wall St.",
+     "title": "Bitcoin Is Recovering. Why Is Crypto Market Sentiment Still in Extreme Fear?",
+     "score": -0.735,
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/23/bitcoin-is-recovering-why-is-crypto-market-sentiment-still-in-extreme-fear/"
+    },
+    {
+     "published": "2026-12-23T21:10:00Z",
+     "source": "TheStreet",
+     "title": "Bitcoin bulls face a $9 billion options expiry on Christmas Day",
+     "score": 0.039,
+     "url": "https://www.thestreet.com/crypto/markets/bitcoin-bulls-face-a-9-billion-options-expiry-on-christmas-day"
+    },
+    {
+     "published": "2026-12-23T20:06:05Z",
+     "source": "Simply Wall St.",
+     "title": "Coinbase Global (COIN) Joins Post Quantum Alliance To Protect Ethereum Security",
+     "score": 0.818,
+     "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-global-coin-joins-post-200605410.html"
+    },
+    {
+     "published": "2026-12-23T20:04:04Z",
+     "source": "GuruFocus.com",
+     "title": "Anthropic Turns One of Bitcoin's Biggest Fears on Its Head",
+     "score": -0.599,
+     "url": "https://finance.yahoo.com/markets/crypto/articles/anthropic-turns-one-bitcoins-biggest-200404206.html"
+    },
+    {
+     "published": "2026-12-23T18:07:00Z",
+     "source": "TheStreet",
+     "title": "Coinbase faces a threat its customers can't ignore",
+     "score": 0.591,
+     "url": "https://www.thestreet.com/investing/stocks/coinbase-faces-a-threat-its-customers-cant-ignore"
+    },
+    {
+     "published": "2026-12-23T17:19:00Z",
+     "source": "CryptoProwl",
+     "title": "Coinbase Warns Fed Rate Hikes, Quantum Fears Could Weigh on Crypto in 2027",
+     "score": -0.34,
+     "url": "https://www.cryptoprowl.com/releases/coinbase-warns-fed-rate-hikes-quantum-fears-could-weigh-on-crypto-in-2027-8517"
+    },
+    {
+     "published": "2026-12-23T17:08:47Z",
+     "source": "The Paypers",
+     "title": "Coinbase launches connector in Meta's Muse AI assistant",
+     "score": 0.128,
+     "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/coinbase-launches-connector-in-metas-muse-ai-assistant"
+    },
+    {
+     "published": "2026-12-23T17:00:38Z",
+     "source": "MoneyLion",
+     "title": "Crypto Regulation: How Political Uncertainty Creates Volatility and Risk",
+     "score": -0.586,
+     "url": "https://moneylion.com/trending/money/cryptocurrency-regulation-political-uncertainty-volatility-risk"
+    },
+    {
+     "published": "2026-12-23T16:57:17Z",
+     "source": "The Paypers",
+     "title": "Bitmine forms post-quantum alliance to secure Ethereum validators",
+     "score": -0.103,
+     "url": "https://thepaypers.com/crypto-web3-and-cbdc/news/bitmine-forms-post-quantum-alliance-to-secure-ethereum-validators"
+    },
+    {
+     "published": "2026-12-23T15:13:40Z",
+     "source": "Insider Monkey",
+     "title": "Coinbase\u2019s Return to Profitability Offers Little Comfort to Jim Cramer",
+     "score": -0.024,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/coinbase-return-profitability-offers-little-151340480.html"
+    }
+   ]
+  },
+  "APLD": {
+   "headlines": 10,
+   "avg_score": -0.055,
+   "label": "mixed/neutral",
+   "items": [
+    {
+     "published": "2026-12-23T22:14:19Z",
+     "source": "TIKR",
+     "title": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: \u201cToo Cheap to Ignore\u201d",
+     "score": 0.784,
+     "url": "https://www.tikr.com/blog/applied-digital-soars-8-as-gerstner-buys-back-into-coreweave-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-39vjp9rw"
+    },
+    {
+     "published": "2026-12-23T20:09:31Z",
+     "source": "TIKR",
+     "title": "CoreWeave Soars 7% as Altimeter\u2019s Brad Gerstner Buys Back In: \u201cToo Cheap to Ignore\u201d",
+     "score": -0.361,
+     "url": "https://www.tikr.com/blog/coreweave-soars-7-as-altimeters-brad-gerstner-buys-back-in-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-w6hjmffw"
+    },
+    {
+     "published": "2026-12-23T15:14:20Z",
+     "source": "Insider Monkey",
+     "title": "Applied Digital\u2019s $41 Billion in Lease Commitments Isn\u2019t Enough for Jim Cramer",
+     "score": -0.44,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-41-billion-lease-151420923.html"
+    },
+    {
+     "published": "2026-12-23T11:20:04Z",
+     "source": "Trefis",
+     "title": "Is Cipher Digital Stock Riskier Than You Think?",
+     "score": -0.811,
+     "url": "https://www.trefis.com/stock/cifr/articles/637879/is-cipher-digital-stock-riskier-than-you-think/2026-12-23"
+    },
+    {
+     "published": "2026-12-23T09:10:46Z",
+     "source": "Simply Wall St.",
+     "title": "Applied Digital Stock In Focus As AI Tenant Funding And Chip Rules Shift",
+     "score": 0.735,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-stock-focus-ai-091046417.html"
+    },
+    {
+     "published": "2026-12-23T03:25:20Z",
+     "source": "TIKR",
+     "title": "CoreWeave Is the Real Winner of Broadcom\u2019s OpenAI Backstop, Not Oracle",
+     "score": 0.862,
+     "url": "https://www.tikr.com/blog/coreweave-stock-broadcom-openai-backstop?ref=yahoofinance&tlnk=yf-261222-mpxq3677"
+    },
+    {
+     "published": "2026-12-22T17:48:35Z",
+     "source": "TIKR",
+     "title": "IREN Sinks 10% as Chip Bill Targets GPU Rentals: China Warns U.S. Is \u201cHurting Itself\u201d",
+     "score": -0.061,
+     "url": "https://www.tikr.com/blog/iren-sinks-10-as-chip-bill-targets-gpu-rentals-china-warns-u-s-is-hurting-itself?ref=yahoofinance&tlnk=yf-261222-276vg8w6"
+    },
+    {
+     "published": "2026-12-22T07:19:12Z",
+     "source": "TIKR",
+     "title": "Could Applied Digital Actually Climb 49%? Or Is UBS Totally Wrong?",
+     "score": -0.705,
+     "url": "https://www.tikr.com/blog/could-applied-digital-actually-climb-49-or-is-ubs-totally-wrong?ref=yahoofinance&tlnk=yf-261222-55g2jh6v"
+    },
+    {
+     "published": "2026-12-22T06:45:07Z",
+     "source": "Stocktwits",
+     "title": "NVDA, MU, SNDK, APLD Slide Overnight \u2014 China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
+     "score": 0.0,
+     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-mu-sndk-apld-china-pushback-us-chip-bill-gpu-rentals/cNdhEGzRa4d"
+    },
+    {
+     "published": "2026-12-21T21:53:08Z",
+     "source": "TIKR",
+     "title": "MARA Sinks 9%, CleanSpark Down 7% as Bitcoin Slides Below $45,000: \u201cThe Crypto Ice Age\u201d",
+     "score": -0.557,
+     "url": "https://www.tikr.com/blog/mara-sinks-9-cleanspark-down-7-as-bitcoin-slides-below-45000-the-crypto-ice-age?ref=yahoofinance&tlnk=yf-261221-q62wcxmp"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "symbol": "SKHY",
+ "source": "Yahoo (yfinance)",
+ "pulled_at_vancouver": "2026-12-23 19:52",
+ "dates": [
+  {
+   "Earnings Date": "2027-01-27T21:00:00.000Z",
+   "EPS Estimate": 8.95,
+   "Reported EPS": null,
+   "Surprise(%)": null
+  },
+  {
+   "Earnings Date": "2026-10-28T00:00:00.000Z",
+   "EPS Estimate": 6.5,
+   "Reported EPS": 4.07,
+   "Surprise(%)": -37.32
+  },
+  {
+   "Earnings Date": "2026-07-29T00:00:00.000Z",
+   "EPS Estimate": 4.87,
+   "Reported EPS": 9.06,
+   "Surprise(%)": 86.07
+  }
+ ],
+ "eps_estimate": [
+  {
+   "period": "0q",
+   "avg": 8.95129,
+   "low": 8.21087,
+   "high": 9.597,
+   "numberOfAnalysts": 3,
+   "yearAgoEps": null,
+   "growth": null,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "+1q",
+   "avg": 8.78611,
+   "low": 8.05922,
+   "high": 9.513,
+   "numberOfAnalysts": 2,
+   "yearAgoEps": null,
+   "growth": null,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "0y",
+   "avg": 26.9161,
+   "low": 25.443,
+   "high": 28.156,
+   "numberOfAnalysts": 5,
+   "yearAgoEps": null,
+   "growth": null,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "+1y",
+   "avg": 39.76626,
+   "low": 33.29429,
+   "high": 48.567,
+   "numberOfAnalysts": 5,
+   "yearAgoEps": 26.9161,
+   "growth": 0.4774,
+   "currency": "USD",
+   "methodology": "normalized"
+  }
+ ],
+ "revenue_estimate": [
+  {
+   "period": "0q",
+   "avg": 129961435120000,
+   "low": 124000000000000,
+   "high": 147092000000000,
+   "numberOfAnalysts": 29,
+   "yearAgoRevenue": 32826654000000,
+   "growth": 2.9589999,
+   "currency": "KRW"
+  },
+  {
+   "period": "+1q",
+   "avg": 131110899370000,
+   "low": 110060000000000,
+   "high": 149548900000000,
+   "numberOfAnalysts": 29,
+   "yearAgoRevenue": 52576287000000,
+   "growth": 1.4936999,
+   "currency": "KRW"
+  },
+  {
+   "period": "0y",
+   "avg": 365657409050000,
+   "low": 346771718780000,
+   "high": 383602000000000,
+   "numberOfAnalysts": 38,
+   "yearAgoRevenue": 97146675000000,
+   "growth": 2.764,
+   "currency": "KRW"
+  },
+  {
+   "period": "+1y",
+   "avg": 576895026410000,
+   "low": 472174000000000,
+   "high": 738334000000000,
+   "numberOfAnalysts": 46,
+   "yearAgoRevenue": 365657409050000,
+   "growth": 0.5777,
+   "currency": "KRW"
+  }
+ ],
+ "eps_trend": [
+  {
+   "period": "0q",
+   "current": 8.95129,
+   "7daysAgo": 8.69062,
+   "30daysAgo": 8.95596,
+   "60daysAgo": 7.33279,
+   "90daysAgo": 7.36218,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "+1q",
+   "current": 8.78611,
+   "7daysAgo": 8.69861,
+   "30daysAgo": 8.69861,
+   "60daysAgo": 7.1332,
+   "90daysAgo": 7.26691,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "0y",
+   "current": 26.9161,
+   "7daysAgo": 26.6495,
+   "30daysAgo": 26.8167,
+   "60daysAgo": 26.85639,
+   "90daysAgo": 26.42073,
+   "currency": "USD",
+   "methodology": "normalized"
+  },
+  {
+   "period": "+1y",
+   "current": 39.76626,
+   "7daysAgo": 40.46506,
+   "30daysAgo": 42.31806,
+   "60daysAgo": 34.68538,
+   "90daysAgo": 34.23299,
+   "currency": "USD",
+   "methodology": "normalized"
+  }
+ ],
+ "earnings_history": [
+  {
+   "quarter": "2026-06-30T00:00:00.000",
+   "epsActual": 9.06157,
+   "epsEstimate": 4.87,
+   "epsDifference": 4.19,
+   "surprisePercent": 0.8607,
+   "methodology": "normalized"
+  },
+  {
+   "quarter": "2026-09-30T00:00:00.000",
+   "epsActual": 4.07355,
+   "epsEstimate": 6.49853,
+   "epsDifference": -2.42,
+   "surprisePercent": -0.3732,
+   "methodology": "normalized"
+  }
+ ],
+ "calendar": {
+  "Ex-Dividend Date": "2026-08-31",
+  "Earnings Date": [
+   "2027-01-27"
+  ],
+  "Is Earnings Date Estimate": true,
+  "Earnings High": 9.597,
+  "Earnings Low": 8.21087,
+  "Earnings Average": 8.95129,
+  "Revenue High": 147092000000000,
+  "Revenue Low": 124000000000000,
+  "Revenue Average": 129961435120000
+ }
+}

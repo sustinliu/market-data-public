@@ -1,0 +1,257 @@
+{
+ "symbol": "VST",
+ "source": "Yahoo (yfinance)",
+ "pulled_at_vancouver": "2026-12-23 19:52",
+ "dates": [
+  {
+   "Earnings Date": "2027-02-25T13:00:00.000Z",
+   "EPS Estimate": 1.89,
+   "Reported EPS": null,
+   "Surprise(%)": null
+  },
+  {
+   "Earnings Date": "2026-11-09T11:00:00.000Z",
+   "EPS Estimate": 2.28,
+   "Reported EPS": 3.23,
+   "Surprise(%)": 41.41
+  },
+  {
+   "Earnings Date": "2026-08-10T10:00:00.000Z",
+   "EPS Estimate": 1.66,
+   "Reported EPS": 0.76,
+   "Surprise(%)": -54.2
+  },
+  {
+   "Earnings Date": "2026-05-08T10:00:00.000Z",
+   "EPS Estimate": 1.87,
+   "Reported EPS": 2.87,
+   "Surprise(%)": 53.35
+  },
+  {
+   "Earnings Date": "2026-02-27T11:00:00.000Z",
+   "EPS Estimate": 2.3,
+   "Reported EPS": 0.54,
+   "Surprise(%)": -76.52
+  },
+  {
+   "Earnings Date": "2025-11-07T11:00:00.000Z",
+   "EPS Estimate": 1.96,
+   "Reported EPS": 1.75,
+   "Surprise(%)": -10.54
+  },
+  {
+   "Earnings Date": "2025-08-08T10:00:00.000Z",
+   "EPS Estimate": 0.9,
+   "Reported EPS": 0.81,
+   "Surprise(%)": -9.77
+  },
+  {
+   "Earnings Date": "2025-05-08T10:00:00.000Z",
+   "EPS Estimate": 0.61,
+   "Reported EPS": -0.93,
+   "Surprise(%)": -251.65
+  },
+  {
+   "Earnings Date": "2025-02-28T11:00:00.000Z",
+   "EPS Estimate": 1.45,
+   "Reported EPS": 1.14,
+   "Surprise(%)": -21.21
+  },
+  {
+   "Earnings Date": "2024-11-08T11:00:00.000Z",
+   "EPS Estimate": 1.26,
+   "Reported EPS": 5.25,
+   "Surprise(%)": 317.01
+  },
+  {
+   "Earnings Date": "2024-08-09T10:00:00.000Z",
+   "EPS Estimate": 1.38,
+   "Reported EPS": 0.9,
+   "Surprise(%)": -34.85
+  },
+  {
+   "Earnings Date": "2024-05-10T10:00:00.000Z",
+   "EPS Estimate": 0.27,
+   "Reported EPS": -0.24,
+   "Surprise(%)": -189.21
+  }
+ ],
+ "eps_estimate": [
+  {
+   "period": "0q",
+   "avg": 1.89317,
+   "low": 0.98,
+   "high": 2.14,
+   "yearAgoEps": 0.54,
+   "numberOfAnalysts": 6,
+   "growth": 2.5059,
+   "currency": "USD",
+   "methodology": "gaap"
+  },
+  {
+   "period": "+1q",
+   "avg": 1.86,
+   "low": 1.42,
+   "high": 2.21,
+   "yearAgoEps": 2.87,
+   "numberOfAnalysts": 3,
+   "growth": -0.35189998,
+   "currency": "USD",
+   "methodology": "gaap"
+  },
+  {
+   "period": "0y",
+   "avg": 8.92427,
+   "low": 7.84,
+   "high": 10.01,
+   "yearAgoEps": 2.18,
+   "numberOfAnalysts": 11,
+   "growth": 3.0937,
+   "currency": "USD",
+   "methodology": "gaap"
+  },
+  {
+   "period": "+1y",
+   "avg": 10.16108,
+   "low": 8.25,
+   "high": 12.3,
+   "yearAgoEps": 8.92427,
+   "numberOfAnalysts": 11,
+   "growth": 0.13859999,
+   "currency": "USD",
+   "methodology": "gaap"
+  }
+ ],
+ "revenue_estimate": [
+  {
+   "period": "0q",
+   "avg": 5327648540,
+   "low": 4030398670,
+   "high": 6660000000,
+   "numberOfAnalysts": 6,
+   "yearAgoRevenue": 4584000000,
+   "growth": 0.16219999,
+   "currency": "USD"
+  },
+  {
+   "period": "+1q",
+   "avg": 5468441500,
+   "low": 4894000000,
+   "high": 6539000000,
+   "numberOfAnalysts": 4,
+   "yearAgoRevenue": 5640000000,
+   "growth": -0.0304,
+   "currency": "USD"
+  },
+  {
+   "period": "0y",
+   "avg": 21985997410,
+   "low": 17684000000,
+   "high": 26621000000,
+   "numberOfAnalysts": 15,
+   "yearAgoRevenue": 17738000000,
+   "growth": 0.2395,
+   "currency": "USD"
+  },
+  {
+   "period": "+1y",
+   "avg": 23632008360,
+   "low": 18222000000,
+   "high": 31344087430,
+   "numberOfAnalysts": 16,
+   "yearAgoRevenue": 21985997410,
+   "growth": 0.0749,
+   "currency": "USD"
+  }
+ ],
+ "eps_trend": [
+  {
+   "period": "0q",
+   "current": 1.89317,
+   "7daysAgo": 2.24984,
+   "30daysAgo": 2.98181,
+   "60daysAgo": 3.44826,
+   "90daysAgo": 3.44076,
+   "currency": "USD",
+   "methodology": "gaap"
+  },
+  {
+   "period": "+1q",
+   "current": 1.86,
+   "7daysAgo": 1.85333,
+   "30daysAgo": 2.21,
+   "60daysAgo": 0.79,
+   "90daysAgo": 1.12,
+   "currency": "USD",
+   "methodology": "gaap"
+  },
+  {
+   "period": "0y",
+   "current": 8.92427,
+   "7daysAgo": 9.18064,
+   "30daysAgo": 9.18967,
+   "60daysAgo": 9.45663,
+   "90daysAgo": 9.51078,
+   "currency": "USD",
+   "methodology": "gaap"
+  },
+  {
+   "period": "+1y",
+   "current": 10.16108,
+   "7daysAgo": 10.34199,
+   "30daysAgo": 10.31618,
+   "60daysAgo": 10.31529,
+   "90daysAgo": 10.4546,
+   "currency": "USD",
+   "methodology": "gaap"
+  }
+ ],
+ "earnings_history": [
+  {
+   "quarter": "2025-12-31T00:00:00.000",
+   "epsActual": 0.54,
+   "epsEstimate": 2.29974,
+   "epsDifference": -1.76,
+   "surprisePercent": -0.76519996,
+   "methodology": "gaap"
+  },
+  {
+   "quarter": "2026-03-31T00:00:00.000",
+   "epsActual": 2.87,
+   "epsEstimate": 1.8715,
+   "epsDifference": 1.0,
+   "surprisePercent": 0.53349996,
+   "methodology": "gaap"
+  },
+  {
+   "quarter": "2026-06-30T00:00:00.000",
+   "epsActual": 0.76,
+   "epsEstimate": 1.65945,
+   "epsDifference": -0.9,
+   "surprisePercent": -0.542,
+   "methodology": "gaap"
+  },
+  {
+   "quarter": "2026-09-30T00:00:00.000",
+   "epsActual": 3.23,
+   "epsEstimate": 2.28419,
+   "epsDifference": 0.95,
+   "surprisePercent": 0.4141,
+   "methodology": "gaap"
+  }
+ ],
+ "calendar": {
+  "Dividend Date": "2026-12-31",
+  "Ex-Dividend Date": "2026-12-22",
+  "Earnings Date": [
+   "2027-02-25"
+  ],
+  "Is Earnings Date Estimate": true,
+  "Earnings High": 2.14,
+  "Earnings Low": 1.96,
+  "Earnings Average": 2.07201,
+  "Revenue High": 6660000000,
+  "Revenue Low": 4030398670,
+  "Revenue Average": 5327648540
+ }
+}
