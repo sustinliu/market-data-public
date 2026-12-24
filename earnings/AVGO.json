@@ -1,7 +1,7 @@
 {
  "symbol": "AVGO",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-23 19:52",
+ "pulled_at_vancouver": "2026-12-24 08:24",
  "dates": [
   {
    "Earnings Date": "2027-03-03T21:00:00.000Z",
@@ -18,8 +18,8 @@
   {
    "Earnings Date": "2026-09-02T20:00:00.000Z",
    "EPS Estimate": 3.24,
-   "Reported EPS": 3.32,
-   "Surprise(%)": 2.53
+   "Reported EPS": null,
+   "Surprise(%)": null
   },
   {
    "Earnings Date": "2026-06-03T20:00:00.000Z",

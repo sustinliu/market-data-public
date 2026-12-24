@@ -1,7 +1,7 @@
 {
  "symbol": "ANT",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-23 19:52",
+ "pulled_at_vancouver": "2026-12-24 08:24",
  "eps_estimate": [
   {
    "period": "0q",
@@ -94,7 +94,7 @@
   {
    "period": "0q",
    "current": -0.16927,
-   "7daysAgo": 0.04778,
+   "7daysAgo": -0.17643,
    "30daysAgo": 0.028,
    "60daysAgo": 0.0,
    "90daysAgo": 0.0,
@@ -104,8 +104,8 @@
   {
    "period": "+1q",
    "current": -0.29606,
-   "7daysAgo": 0.03727,
-   "30daysAgo": -0.004,
+   "7daysAgo": -0.30272,
+   "30daysAgo": 0.045,
    "60daysAgo": 0.0,
    "90daysAgo": 0.0,
    "currency": "USD",
@@ -124,8 +124,8 @@
   {
    "period": "+1y",
    "current": -0.41695,
-   "7daysAgo": 0.38486,
-   "30daysAgo": 0.14444,
+   "7daysAgo": -0.40169,
+   "30daysAgo": 0.39091,
    "60daysAgo": 0.0,
    "90daysAgo": 0.0,
    "currency": "USD",

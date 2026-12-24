@@ -1,7 +1,7 @@
 {
  "symbol": "SPCX",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-23 19:52",
+ "pulled_at_vancouver": "2026-12-24 08:24",
  "dates": [
   {
    "Earnings Date": "2027-02-09T21:00:00.000Z",
@@ -36,34 +36,34 @@
   },
   {
    "period": "+1q",
-   "avg": 0.82952,
+   "avg": 0.79355,
    "low": 0.15,
    "high": 1.29,
-   "numberOfAnalysts": 14,
+   "numberOfAnalysts": 15,
    "yearAgoEps": -1.27,
-   "growth": 1.6532,
+   "growth": 1.6248,
    "currency": "USD",
    "methodology": "gaap"
   },
   {
    "period": "0y",
-   "avg": 0.29326,
+   "avg": 0.31548,
    "low": -0.73,
    "high": 0.72,
    "numberOfAnalysts": 36,
    "yearAgoEps": -8.44,
-   "growth": 1.0347,
+   "growth": 1.0374,
    "currency": "USD",
    "methodology": "gaap"
   },
   {
    "period": "+1y",
-   "avg": 3.98197,
+   "avg": 3.98251,
    "low": 0.34,
    "high": 11.56,
    "numberOfAnalysts": 37,
-   "yearAgoEps": 0.29326,
-   "growth": 12.5782995,
+   "yearAgoEps": 0.31548,
+   "growth": 11.6237,
    "currency": "USD",
    "methodology": "gaap"
   }
@@ -81,10 +81,10 @@
   },
   {
    "period": "+1q",
-   "avg": 33461298890,
+   "avg": 33492030209,
    "low": 23882000000,
    "high": 36863032480,
-   "numberOfAnalysts": 15,
+   "numberOfAnalysts": 16,
    "yearAgoRevenue": null,
    "growth": null,
    "currency": "USD"
@@ -116,37 +116,37 @@
    "current": 0.37573,
    "7daysAgo": 0.38973,
    "30daysAgo": 0.38893,
-   "60daysAgo": 0.39505,
+   "60daysAgo": 0.39918,
    "90daysAgo": 0.42201,
    "currency": "USD",
    "methodology": "gaap"
   },
   {
    "period": "+1q",
-   "current": 0.82952,
+   "current": 0.79355,
    "7daysAgo": 0.83023,
    "30daysAgo": 0.85222,
-   "60daysAgo": 0.80303,
+   "60daysAgo": 0.81923,
    "90daysAgo": 0.52071,
    "currency": "USD",
    "methodology": "gaap"
   },
   {
    "period": "0y",
-   "current": 0.29326,
+   "current": 0.31548,
    "7daysAgo": 0.30478,
    "30daysAgo": 0.31286,
-   "60daysAgo": 0.20244,
+   "60daysAgo": 0.20055,
    "90daysAgo": 0.07423,
    "currency": "USD",
    "methodology": "gaap"
   },
   {
    "period": "+1y",
-   "current": 3.98197,
+   "current": 3.98251,
    "7daysAgo": 4.24953,
    "30daysAgo": 4.23494,
-   "60daysAgo": 3.93533,
+   "60daysAgo": 3.93753,
    "90daysAgo": 1.86094,
    "currency": "USD",
    "methodology": "gaap"

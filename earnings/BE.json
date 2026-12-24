@@ -1,7 +1,7 @@
 {
  "symbol": "BE",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-23 19:52",
+ "pulled_at_vancouver": "2026-12-24 08:24",
  "dates": [
   {
    "Earnings Date": "2027-02-04T21:00:00.000Z",
@@ -155,12 +155,12 @@
   },
   {
    "period": "+1y",
-   "avg": 7231333830,
+   "avg": 7258561320,
    "low": 5820101990,
    "high": 8861646060,
-   "numberOfAnalysts": 27,
+   "numberOfAnalysts": 26,
    "yearAgoRevenue": 4525938780,
-   "growth": 0.5978,
+   "growth": 0.6038,
    "currency": "USD"
   }
  ],

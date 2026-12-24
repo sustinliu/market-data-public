@@ -1,7 +1,7 @@
 {
  "symbol": "NVDA",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-23 19:52",
+ "pulled_at_vancouver": "2026-12-24 08:24",
  "dates": [
   {
    "Earnings Date": "2027-02-24T21:00:00.000Z",
@@ -125,42 +125,42 @@
  "revenue_estimate": [
   {
    "period": "0q",
-   "avg": 130265250480,
+   "avg": 130445035360,
    "low": 116668000000,
    "high": 138004000000,
-   "numberOfAnalysts": 42,
+   "numberOfAnalysts": 43,
    "yearAgoRevenue": 68127000000,
-   "growth": 0.9121,
+   "growth": 0.91470003,
    "currency": "USD"
   },
   {
    "period": "+1q",
-   "avg": 147278001170,
+   "avg": 147643796010,
    "low": 129288000000,
    "high": 161673000000,
-   "numberOfAnalysts": 38,
+   "numberOfAnalysts": 39,
    "yearAgoRevenue": 81615000000,
-   "growth": 0.8045,
+   "growth": 0.809,
    "currency": "USD"
   },
   {
    "period": "0y",
-   "avg": 423218221840,
+   "avg": 423366603910,
    "low": 400640698590,
    "high": 431684000000,
-   "numberOfAnalysts": 56,
+   "numberOfAnalysts": 57,
    "yearAgoRevenue": 215938000000,
-   "growth": 0.95989996,
+   "growth": 0.96059996,
    "currency": "USD"
   },
   {
    "period": "+1y",
-   "avg": 725818778320,
+   "avg": 726856036310,
    "low": 546002000000,
-   "high": 778471000000,
-   "numberOfAnalysts": 58,
-   "yearAgoRevenue": 423218221840,
-   "growth": 0.715,
+   "high": 787017000000,
+   "numberOfAnalysts": 59,
+   "yearAgoRevenue": 423366603910,
+   "growth": 0.7168,
    "currency": "USD"
   }
  ],
@@ -252,6 +252,6 @@
   "Earnings Average": 2.86706,
   "Revenue High": 138004000000,
   "Revenue Low": 116668000000,
-  "Revenue Average": 130265250480
+  "Revenue Average": 130445035360
  }
 }
