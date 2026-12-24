@@ -1,12 +1,14 @@
 {
- "published_from_pull_vancouver": "2026-12-24 08:21",
- "published_from_pull_utc": "2026-12-24T15:21:56+00:00",
+ "published_from_pull_vancouver": "2026-12-24 15:30",
+ "published_from_pull_utc": "2026-12-24T22:30:38+00:00",
  "files": [
   "latest.json",
   "indicators/latest.json",
   "news/latest.json",
   "earnings/ (26 files)",
   "options/ (28 files, 2026-12-24)",
-  "intraday/ (60 files, 2026-12-24)"
+  "intraday/ (60 files, 2026-12-24)",
+  "grades/summary.md",
+  "grades/graded.csv"
  ]
 }
