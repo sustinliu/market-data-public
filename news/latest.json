@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-25 00:02",
+ "scored_at_vancouver": "2026-12-25 00:36",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.106,
+   "avg_score": 0.045,
    "label": "mixed/neutral",
    "items": [
     {
@@ -50,18 +50,18 @@
      "url": "https://finance.yahoo.com/markets/stocks/article/bradley-tusk-wants-jensen-huang-out-and-mohamed-el-erian-says-the-nvidia-ceo-should-stop-talking-150759489.html"
     },
     {
-     "published": "2026-12-24T15:07:21Z",
-     "source": "Yahoo Finance Video",
-     "title": "DOW back above 50K, Huang returns to the public eye, bridging the gap between AI and Main St.",
-     "score": 0.765,
-     "url": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html"
-    },
-    {
      "published": "2026-12-25T06:31:02Z",
      "source": "Motley Fool",
      "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
      "score": 0.691,
      "url": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/"
+    },
+    {
+     "published": "2026-12-25T06:18:25Z",
+     "source": "Benzinga",
+     "title": "Nvidia Stock Down 25% as Revenue Nearly Doubles: Shay Boloor Says Investors Pay '60% Less' Per Revenue Dollar Than at Start of 2026",
+     "score": 0.153,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-down-25-revenue-061825046.html"
     },
     {
      "published": "2026-12-25T04:50:01Z",
@@ -311,81 +311,10 @@
    ]
   },
   "BE": {
-   "headlines": 10,
-   "avg_score": 0.692,
-   "label": "positive",
-   "items": [
-    {
-     "published": "2026-12-24T22:36:22Z",
-     "source": "Stocktwits",
-     "title": "This Analyst Picks Bloom Energy As His \u2018Single Best Idea\u2019 For 2027, Broadcom \u2018Safest\u2019 Bet",
-     "score": 0.813,
-     "url": "https://stocktwits.com/news-articles/markets/equity/this-analyst-picks-bloom-energy-as-his-single-best-idea-for-2027-broadcom-safest-bet/cNdleYWRaJt"
-    },
-    {
-     "published": "2026-12-24T22:00:02Z",
-     "source": "Zacks",
-     "title": "Bloom Energy (BE) Stock Dips While Market Gains: Key Facts",
-     "score": 0.681,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-dips-while-220002243.html"
-    },
-    {
-     "published": "2026-12-24T17:57:28Z",
-     "source": "Stocktwits",
-     "title": "SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
-     "score": 0.869,
-     "url": "https://stocktwits.com/news-articles/markets/equity/space-x-could-become-a-key-power-sector-catalyst-in-2027-says-analyst/cNdlb7xRaJn"
-    },
-    {
-     "published": "2026-12-24T12:15:00Z",
-     "source": "Zacks",
-     "title": "Can FuelCell Energy Turn Its $4B Backlog Into Revenue Growth?",
-     "score": 0.813,
-     "url": "https://finance.yahoo.com/energy/articles/fuelcell-energy-turn-4b-backlog-121500639.html"
-    },
-    {
-     "published": "2026-12-24T02:35:01Z",
-     "source": "Motley Fool",
-     "title": "Bloom Energy vs. Plug Power: Which Fuel Cell Stock Is the Better Buy for 2027?",
-     "score": 0.361,
-     "url": "https://www.fool.com/investing/2026/12/23/bloom-energy-vs-plug-power-which-fuel-cell-stock-is-the-better-buy-for-2027/"
-    },
-    {
-     "published": "2026-12-24T00:14:27Z",
-     "source": "Simply Wall St.",
-     "title": "Bloom Energy (BE) Stock Could Trade At A Discount To Fair Value",
-     "score": 0.925,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-stock-could-trade-001427381.html"
-    },
-    {
-     "published": "2026-12-23T23:51:20Z",
-     "source": "TIKR",
-     "title": "SpaceX\u2019s $50 Billion Arizona Supercomputer Will Use \u201cNo Temporary Turbines or On-Site Power Plants.\u201d Is Bloom Energy Shut Out?",
-     "score": -0.026,
-     "url": "https://www.tikr.com/blog/spacexs-50-billion-arizona-supercomputer-will-use-no-temporary-turbines-or-on-site-power-plants-is-bloom-energy-shut-out?ref=yahoofinance&tlnk=yf-261223-7qq47mwr"
-    },
-    {
-     "published": "2026-12-23T23:34:01Z",
-     "source": "Motley Fool",
-     "title": "This AI Power Stock Could Be Your Ticket to Millionaire Status",
-     "score": 0.649,
-     "url": "https://www.fool.com/investing/2026/12/23/this-ai-power-stock-could-be-your-ticket-to-millionaire-status/"
-    },
-    {
-     "published": "2026-12-23T22:00:56Z",
-     "source": "Trefis",
-     "title": "What Needs To Be True To Buy Bloom Energy Stock?",
-     "score": 0.893,
-     "url": "https://www.trefis.com/stock/be/articles/637912/what-needs-to-be-true-to-buy-bloom-energy-stock/2026-12-23"
-    },
-    {
-     "published": "2026-12-23T21:08:10Z",
-     "source": "Insider Monkey",
-     "title": "Bloom Energy (BE) Racks Up Massive 150% Gain So Far This Year",
-     "score": 0.944,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bloom-energy-racks-massive-150-210810422.html"
-    }
-   ]
+   "headlines": 0,
+   "avg_score": null,
+   "label": null,
+   "items": []
   },
   "EOSE": {
    "headlines": 10,
@@ -697,7 +626,7 @@
   },
   "TSLA": {
    "headlines": 10,
-   "avg_score": 0.229,
+   "avg_score": 0.266,
    "label": "positive",
    "items": [
     {
@@ -713,13 +642,6 @@
      "title": "Elon Musk's $29,990 Tesla Cybercab could be a wake-up call for investors",
      "score": 0.0,
      "url": "https://finance.yahoo.com/markets/stocks/article/elon-musks-29990-tesla-cybercab-could-be-a-wake-up-call-for-investors-150000284.html"
-    },
-    {
-     "published": "2026-12-24T15:13:57Z",
-     "source": "Yahoo Finance Video",
-     "title": "Tesla's Cybercab turns a $29,990 car into recurring revenue",
-     "score": 0.0,
-     "url": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html"
     },
     {
      "published": "2026-12-25T03:05:01Z",
@@ -769,21 +691,21 @@
      "title": "Tesla Delivers First $29,990 Cybercab to Private Customer",
      "score": 0.421,
      "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-29-990-173834283.html"
+    },
+    {
+     "published": "2026-12-24T17:38:30Z",
+     "source": "GuruFocus.com",
+     "title": "Elon Musk Delivers on Major Tesla Promise Before 2027",
+     "score": 0.377,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-delivers-major-tesla-173830009.html"
     }
    ]
   },
   "SPCX": {
    "headlines": 10,
-   "avg_score": 0.341,
+   "avg_score": 0.355,
    "label": "positive",
    "items": [
-    {
-     "published": "2026-12-24T14:42:12Z",
-     "source": "Yahoo Finance Video",
-     "title": "US-China extend trade truce, SK Hynix commits $10B to AI, SpaceX admits slowing Ukraine Starlink",
-     "score": 0.727,
-     "url": "https://finance.yahoo.com/video/us-china-extend-trade-truce-sk-hynix-commits-10b-to-ai-spacex-admits-slowing-ukraine-starlink-144212130.html"
-    },
     {
      "published": "2026-12-24T23:48:01Z",
      "source": "Stocktwits",
@@ -846,14 +768,28 @@
      "title": "Forget Nvidia: Super Micro Has More Riding on SpaceX\u2019s $250 Billion Chip Plan",
      "score": 0.784,
      "url": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-riding-on-spacexs-250-billion-chip-plan?ref=yahoofinance&tlnk=yf-261224-qjj4cm72"
+    },
+    {
+     "published": "2026-12-24T17:57:28Z",
+     "source": "Stocktwits",
+     "title": "SpaceX Could Become A Key Power-Sector Catalyst In 2027, Says Analyst",
+     "score": 0.869,
+     "url": "https://stocktwits.com/news-articles/markets/equity/space-x-could-become-a-key-power-sector-catalyst-in-2027-says-analyst/cNdlb7xRaJn"
     }
    ]
   },
   "PLTR": {
    "headlines": 10,
-   "avg_score": 0.205,
+   "avg_score": 0.198,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-25T07:08:37Z",
+     "source": "Simply Wall St.",
+     "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
+     "score": 0.44,
+     "url": "https://finance.yahoo.com/technology/ai/articles/palantir-pltr-backs-customer-specific-070837429.html"
+    },
     {
      "published": "2026-12-24T19:45:15Z",
      "source": "Trefis",
@@ -916,13 +852,6 @@
      "title": "Nebius Eyes Pre-Tax Breakeven by 2027: The Funding Shift Bulls Watch",
      "score": 0.296,
      "url": "https://247wallst.com/investing/2026/12/24/nebius-eyes-pre-tax-breakeven-by-2027-the-funding-shift-bulls-watch/"
-    },
-    {
-     "published": "2026-12-24T13:00:00Z",
-     "source": "Yahoo Finance",
-     "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-     "score": 0.511,
-     "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
     }
    ]
   },
@@ -1312,81 +1241,10 @@
    ]
   },
   "SKHY": {
-   "headlines": 10,
-   "avg_score": 0.531,
-   "label": "positive",
-   "items": [
-    {
-     "published": "2026-12-24T14:42:12Z",
-     "source": "Yahoo Finance Video",
-     "title": "US-China extend trade truce, SK Hynix commits $10B to AI, SpaceX admits slowing Ukraine Starlink",
-     "score": 0.727,
-     "url": "https://finance.yahoo.com/video/us-china-extend-trade-truce-sk-hynix-commits-10b-to-ai-spacex-admits-slowing-ukraine-starlink-144212130.html"
-    },
-    {
-     "published": "2026-12-24T19:17:54Z",
-     "source": "GuruFocus.com",
-     "title": "SK Hynix Puts $10 Billion Into an AI Fund, About Two Weeks' Profit",
-     "score": 0.784,
-     "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-puts-10-billion-191754637.html"
-    },
-    {
-     "published": "2026-12-24T17:43:39Z",
-     "source": "24/7 Wall St.",
-     "title": "Record IPO Year: Anthropic and SpaceX Are Winning, Cerebras and SK Hynix Are Losing",
-     "score": 0.318,
-     "url": "https://247wallst.com/investing/2026/12/24/record-ipo-year-anthropic-and-spacex-are-winning-cerebras-and-sk-hynix-are-losing/"
-    },
-    {
-     "published": "2026-12-24T17:38:37Z",
-     "source": "GuruFocus.com",
-     "title": "SK Hynix Bets $10 Billion on AI Beyond Memory Chips",
-     "score": 0.382,
-     "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-bets-10-billion-173837817.html"
-    },
-    {
-     "published": "2026-12-24T17:08:54Z",
-     "source": "Simply Wall St.",
-     "title": "SK Hynix (KOSE:A000660) Is Exposed To New US Chip Export Curbs",
-     "score": 0.927,
-     "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-kose-a000660-exposed-170854077.html"
-    },
-    {
-     "published": "2026-12-24T16:33:47Z",
-     "source": "GuruFocus.com",
-     "title": "SK Hynix Takes Its AI Ambitions in an Unexpected Direction",
-     "score": 0.382,
-     "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-takes-ai-ambitions-163347146.html"
-    },
-    {
-     "published": "2026-12-24T15:56:02Z",
-     "source": "24/7 Wall St.",
-     "title": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800?",
-     "score": 0.329,
-     "url": "https://247wallst.com/investing/2026/12/24/micron-has-soared-171-this-year-but-memory-fears-linger-what-will-it-take-to-get-mu-stock-back-to-800/"
-    },
-    {
-     "published": "2026-12-24T15:44:15Z",
-     "source": "Bloomberg",
-     "title": "XPLR Infrastructure Soars, SK Hynix Down | Stock Movers",
-     "score": 0.917,
-     "url": "https://finance.yahoo.com/video/xplr-infrastructure-soars-sk-hynix-154415904.html"
-    },
-    {
-     "published": "2026-12-24T15:08:38Z",
-     "source": "24/7 Wall St.",
-     "title": "SK Hynix Put $10 Billion Into AI the Same Day the SK Chairman\u2019s $706 Million Divorce Bill Became Final",
-     "score": 0.572,
-     "url": "https://247wallst.com/investing/2026/12/24/sk-hynix-put-10-billion-into-ai-the-same-day-the-sk-chairmans-706-million-divorce-bill-became-final/"
-    },
-    {
-     "published": "2026-12-24T15:06:41Z",
-     "source": "TIKR",
-     "title": "Micron Can \u201cHave People Deal With More Problems Rather Than Have More People,\u201d Says Its CFO. Profits Should Outrun Headcount",
-     "score": -0.024,
-     "url": "https://www.tikr.com/blog/micron-can-have-people-deal-with-more-problems-rather-than-have-more-people-says-its-cfo-profits-should-outrun-headcount?ref=yahoofinance&tlnk=yf-261224-jrpxwwpg"
-    }
-   ]
+   "headlines": 0,
+   "avg_score": null,
+   "label": null,
+   "items": []
   },
   "ORCL": {
    "headlines": 10,
@@ -1928,81 +1786,10 @@
    ]
   },
   "APLD": {
-   "headlines": 10,
-   "avg_score": 0.141,
-   "label": "mixed/neutral",
-   "items": [
-    {
-     "published": "2026-12-24T17:53:29Z",
-     "source": "24/7 Wall St.",
-     "title": "IREN Is Surging 9% Today but Remains Down 64% This Year. What Will It Take to Get IREN Stock Back to $20?",
-     "score": 0.868,
-     "url": "https://247wallst.com/investing/2026/12/24/iren-is-surging-9-today-but-remains-down-64-this-year-what-will-it-take-to-get-iren-stock-back-to-20/"
-    },
-    {
-     "published": "2026-12-24T17:23:06Z",
-     "source": "TIKR",
-     "title": "S&P\u2019s Cut Dents Nvidia\u2019s Role as \u201cAI\u2019s Central Bank.\u201d CoreWeave Is the Real Loser",
-     "score": -0.718,
-     "url": "https://www.tikr.com/blog/sps-cut-dents-nvidias-role-as-ais-central-bank-coreweave-is-the-real-loser?ref=yahoofinance&tlnk=yf-261224-6g4pv8qv"
-    },
-    {
-     "published": "2026-12-24T12:46:42Z",
-     "source": "Insider Monkey",
-     "title": "Applied Digital\u2019s $41 Billion in Contracted Revenue Challenges Jim Cramer\u2019s Skepticism",
-     "score": -0.128,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-41-billion-contracted-124642190.html"
-    },
-    {
-     "published": "2026-12-24T11:20:56Z",
-     "source": "TIKR",
-     "title": "Robots That Save \u201ca Week in Getting a Data Center Out\u201d May Beat Household Bots. Is Tesla\u2019s Optimus Aimed Wrong?",
-     "score": 0.619,
-     "url": "https://www.tikr.com/blog/robots-that-save-a-week-in-getting-a-data-center-out-may-beat-household-bots-is-teslas-optimus-aimed-wrong?ref=yahoofinance&tlnk=yf-261224-2gc9x8v3"
-    },
-    {
-     "published": "2026-12-23T22:14:19Z",
-     "source": "TIKR",
-     "title": "Applied Digital Soars 8% as Gerstner Buys Back Into CoreWeave: \u201cToo Cheap to Ignore\u201d",
-     "score": 0.784,
-     "url": "https://www.tikr.com/blog/applied-digital-soars-8-as-gerstner-buys-back-into-coreweave-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-39vjp9rw"
-    },
-    {
-     "published": "2026-12-23T20:09:31Z",
-     "source": "TIKR",
-     "title": "CoreWeave Soars 7% as Altimeter\u2019s Brad Gerstner Buys Back In: \u201cToo Cheap to Ignore\u201d",
-     "score": -0.361,
-     "url": "https://www.tikr.com/blog/coreweave-soars-7-as-altimeters-brad-gerstner-buys-back-in-too-cheap-to-ignore?ref=yahoofinance&tlnk=yf-261223-w6hjmffw"
-    },
-    {
-     "published": "2026-12-23T15:14:20Z",
-     "source": "Insider Monkey",
-     "title": "Applied Digital\u2019s $41 Billion in Lease Commitments Isn\u2019t Enough for Jim Cramer",
-     "score": -0.44,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-41-billion-lease-151420923.html"
-    },
-    {
-     "published": "2026-12-23T11:20:04Z",
-     "source": "Trefis",
-     "title": "Is Cipher Digital Stock Riskier Than You Think?",
-     "score": -0.811,
-     "url": "https://www.trefis.com/stock/cifr/articles/637879/is-cipher-digital-stock-riskier-than-you-think/2026-12-23"
-    },
-    {
-     "published": "2026-12-23T09:10:46Z",
-     "source": "Simply Wall St.",
-     "title": "Applied Digital Stock In Focus As AI Tenant Funding And Chip Rules Shift",
-     "score": 0.735,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-stock-focus-ai-091046417.html"
-    },
-    {
-     "published": "2026-12-23T03:25:20Z",
-     "source": "TIKR",
-     "title": "CoreWeave Is the Real Winner of Broadcom\u2019s OpenAI Backstop, Not Oracle",
-     "score": 0.862,
-     "url": "https://www.tikr.com/blog/coreweave-stock-broadcom-openai-backstop?ref=yahoofinance&tlnk=yf-261222-mpxq3677"
-    }
-   ]
+   "headlines": 0,
+   "avg_score": null,
+   "label": null,
+   "items": []
   }
  }
 }
