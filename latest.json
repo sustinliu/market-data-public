@@ -1,6 +1,6 @@
 {
- "pulled_at_utc": "2026-12-25T01:20:40+00:00",
- "pulled_at_vancouver": "2026-12-24 18:20",
+ "pulled_at_utc": "2026-12-25T01:32:28+00:00",
+ "pulled_at_vancouver": "2026-12-24 18:32",
  "quotes": {
   "NVDA": {
    "last": 141.83,
@@ -815,7 +815,7 @@
    "name": "Nasdaq Composite"
   },
   "EURUSD=X": {
-   "last": 1.0702,
+   "last": 1.0704,
    "prev_close": 1.0675,
    "open": 1.0708,
    "high": 1.0714,
@@ -823,7 +823,7 @@
    "source": "yahoo",
    "bid": 1.0669,
    "ask": 1.0663,
-   "regularMarketPrice": 1.0702,
+   "regularMarketPrice": 1.0704,
    "name": "Euro / US dollar"
   },
   "USDCAD=X": {
@@ -839,7 +839,7 @@
    "name": "US dollar / Canadian dollar"
   },
   "USDJPY=X": {
-   "last": 161.908,
+   "last": 161.916,
    "prev_close": 161.809,
    "open": 161.934,
    "high": 161.981,
@@ -847,7 +847,7 @@
    "source": "yahoo",
    "bid": 161.779,
    "ask": 161.807,
-   "regularMarketPrice": 161.908,
+   "regularMarketPrice": 161.916,
    "name": "US dollar / yen"
   },
   "DX-Y.NYB": {
@@ -863,23 +863,23 @@
    "name": "US dollar index"
   },
   "BTC-USD": {
-   "last": 49408.5312,
+   "last": 49320.5391,
    "prev_close": 46998.7852,
    "open": 49192.8125,
    "high": 49489.4297,
    "low": 49099.4258,
    "source": "yahoo",
-   "regularMarketPrice": 49408.53,
+   "regularMarketPrice": 49320.54,
    "name": "Bitcoin"
   },
   "ETH-USD": {
-   "last": 1564.03,
+   "last": 1562.58,
    "prev_close": 1524.1122,
    "open": 1560.1012,
    "high": 1566.4341,
    "low": 1555.7148,
    "source": "yahoo",
-   "regularMarketPrice": 1564.03,
+   "regularMarketPrice": 1562.58,
    "name": "Ether"
   },
   "CL=F": {
