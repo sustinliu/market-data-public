@@ -1,6 +1,6 @@
 {
- "pulled_at_utc": "2026-12-25T19:28:40+00:00",
- "pulled_at_vancouver": "2026-12-25 12:28",
+ "pulled_at_utc": "2026-12-25T19:44:03+00:00",
+ "pulled_at_vancouver": "2026-12-25 12:44",
  "market": {
   "session_today": false,
   "open_now": false,
@@ -1240,30 +1240,30 @@
    "name": "US dollar index"
   },
   "BTC-USD": {
-   "last": 49377.56,
+   "last": 49424.04,
    "prev_close": 49187.4961,
    "open": 49192.812,
    "high": 50582.84,
    "low": 49099.426,
    "source": "yahoo",
-   "last_time_utc": "2026-12-25T19:29:20+00:00",
-   "regularMarketPrice": 49377.56,
+   "last_time_utc": "2026-12-25T19:44:49+00:00",
+   "regularMarketPrice": 49424.04,
    "check_source": "cnbc",
-   "check_last": 49377.5,
+   "check_last": 49424.0,
    "sources_gap_pct": 0.0,
    "name": "Bitcoin"
   },
   "ETH-USD": {
-   "last": 1574.2,
+   "last": 1575.48,
    "prev_close": 1559.9957,
    "open": 1560.1012,
    "high": 1621.7766,
    "low": 1555.7148,
    "source": "yahoo",
-   "last_time_utc": "2026-12-25T19:29:20+00:00",
-   "regularMarketPrice": 1574.2,
+   "last_time_utc": "2026-12-25T19:44:48+00:00",
+   "regularMarketPrice": 1575.48,
    "check_source": "cnbc",
-   "check_last": 1574.2,
+   "check_last": 1575.47,
    "sources_gap_pct": 0.0,
    "name": "Ether"
   },
