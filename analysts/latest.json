@@ -1,0 +1,6450 @@
+{
+ "pulled_at_vancouver": "2026-12-24 19:08",
+ "source": "Yahoo (yfinance)",
+ "notes": "Averages of what analysts say, often slow to change. Estimates are in the currency shown; for TSM and SKHY, revenue is in the home currency.",
+ "stocks": {
+  "NVDA": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 135.0,
+    "median": 230.0,
+    "mean": 233.39,
+    "high": 360.0,
+    "mean_vs_price_pct": 64.6
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 11,
+     "buy": 40,
+     "hold": 12,
+     "sell": 2,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 11,
+     "buy": 39,
+     "hold": 12,
+     "sell": 2,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 10,
+     "buy": 49,
+     "hold": 2,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 10,
+     "buy": 49,
+     "hold": 2,
+     "sell": 1,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "Canaccord Genuity",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 180.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "Argus Research",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 175.0,
+     "target_before": 220.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "UBS",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 170.0,
+     "target_before": 220.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 190.0,
+     "target_before": 240.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Baird",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 154.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "StoneX",
+     "action": "upgrade",
+     "from": "Hold",
+     "to": "Buy",
+     "target": 270.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 300.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Needham",
+     "action": "repeated rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 200.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Baird",
+     "action": "repeated rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 200.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 240.0,
+     "target_before": 225.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Bernstein",
+     "action": "upgrade",
+     "from": "Market Perform",
+     "to": "Outperform",
+     "target": 200.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-11-18",
+     "firm": "Freedom Broker",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 230.0,
+     "target_before": 305.0
+    },
+    {
+     "date": "2026-11-18",
+     "firm": "Jefferies",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 250.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-11-18",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 230.0,
+     "target_before": 215.0
+    },
+    {
+     "date": "2026-11-18",
+     "firm": "UBS",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 220.0,
+     "target_before": 240.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 2.8721,
+      "low": 2.54,
+      "high": 3.11,
+      "year_ago": 1.62,
+      "growth_pct": 77.3,
+      "analysts": 44.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 130445035360.0,
+      "low": 116668000000.0,
+      "high": 138004000000.0,
+      "year_ago": 68127000000.0,
+      "growth_pct": 91.5,
+      "analysts": 43.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 33.0,
+      "lowered": 5.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 3.3056,
+      "low": 2.76,
+      "high": 3.63,
+      "year_ago": 1.87,
+      "growth_pct": 76.8,
+      "analysts": 41.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 147643796010.0,
+      "low": 129288000000.0,
+      "high": 161673000000.0,
+      "year_ago": 81615000000.0,
+      "growth_pct": 80.9,
+      "analysts": 39.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 27.0,
+      "lowered": 7.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 9.6531,
+      "low": 9.31,
+      "high": 10.1,
+      "year_ago": 4.77,
+      "growth_pct": 102.4,
+      "analysts": 54.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 423366603910.0,
+      "low": 400640698590.0,
+      "high": 431684000000.0,
+      "year_ago": 215938000000.0,
+      "growth_pct": 96.1,
+      "analysts": 57.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 43.0,
+      "lowered": 1.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 16.6406,
+      "low": 12.27,
+      "high": 18.785,
+      "year_ago": 9.6531,
+      "growth_pct": 72.4,
+      "analysts": 57.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 726856036310.0,
+      "low": 546002000000.0,
+      "high": 787017000000.0,
+      "year_ago": 423366603910.0,
+      "growth_pct": 71.7,
+      "analysts": 59.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 41.0,
+      "lowered": 4.0
+     }
+    }
+   }
+  },
+  "ANT": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 90.0,
+    "median": 150.0,
+    "mean": 149.08,
+    "high": 300.0,
+    "mean_vs_price_pct": -5.1
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 11,
+     "buy": 31,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "1_month_ago": {
+     "strongBuy": 3,
+     "buy": 12,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 0,
+     "buy": 0,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-01",
+     "firm": "CLSA",
+     "action": "started coverage",
+     "from": null,
+     "to": "Hold",
+     "target": 105.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "Wedbush",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 120.0,
+     "target_before": 120.0
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "Baird",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 125.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "HSBC",
+     "action": "started coverage",
+     "from": null,
+     "to": "Hold",
+     "target": 90.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Canaccord Genuity",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 135.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Oppenheimer",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 150.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Wedbush",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 120.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "William Blair",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": null,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "Seaport Global",
+     "action": "started coverage",
+     "from": null,
+     "to": "Neutral",
+     "target": null,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Citizens",
+     "action": "started coverage",
+     "from": null,
+     "to": "Market Outperform",
+     "target": 125.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Wolfe Research",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 135.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Needham",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 150.0,
+     "target_before": null
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": -0.1693,
+      "low": -0.58,
+      "high": 0.31,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 28.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 20440127380.0,
+      "low": 19062000000.0,
+      "high": 24289000000.0,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 39.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 0.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": -0.2961,
+      "low": -0.7574,
+      "high": 0.34,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 27.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 24289521770.0,
+      "low": 20547900000.0,
+      "high": 28879000000.0,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 35.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 0.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 0.4296,
+      "low": 0.08,
+      "high": 1.2679,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 24.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 53782913950.0,
+      "low": 50000000000.0,
+      "high": 57531000000.0,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 49.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 0.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": -0.4169,
+      "low": -1.7371,
+      "high": 1.65,
+      "year_ago": 0.4296,
+      "growth_pct": -197.1,
+      "analysts": 37.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 133587909179.0,
+      "low": 98900000000.0,
+      "high": 154600000000.0,
+      "year_ago": 53782913950.0,
+      "growth_pct": 148.4,
+      "analysts": 50.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 0.0
+     }
+    }
+   }
+  },
+  "NBIS": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 84.0,
+    "median": 219.0,
+    "mean": 218.27,
+    "high": 380.0,
+    "mean_vs_price_pct": 129.4
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 4,
+     "buy": 12,
+     "hold": 7,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 3,
+     "buy": 13,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 2,
+     "buy": 13,
+     "hold": 6,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 2,
+     "buy": 12,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 1
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "Canaccord Genuity",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 190.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 304.0,
+     "target_before": 304.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Freedom Capital Markets",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 314.0,
+     "target_before": 314.0
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 215.0,
+     "target_before": 265.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "DA Davidson",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 125.0,
+     "target_before": 250.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Baird",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 200.0,
+     "target_before": 340.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Truist Securities",
+     "action": "repeated rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 245.0,
+     "target_before": 355.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 304.0,
+     "target_before": 304.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 265.0,
+     "target_before": 324.0
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Piper Sandler",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 185.0,
+     "target_before": 237.0
+    },
+    {
+     "date": "2026-10-08",
+     "firm": "Rosenblatt",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 304.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-09-30",
+     "firm": "William Blair",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": null,
+     "target_before": null
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": -1.056,
+      "low": -1.48,
+      "high": -0.73,
+      "year_ago": -0.9865,
+      "growth_pct": -7.0,
+      "analysts": 5.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1204957290.0,
+      "low": 957000000.0,
+      "high": 1714479000.0,
+      "year_ago": 227700000.0,
+      "growth_pct": 429.2,
+      "analysts": 17.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 2.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": -1.16,
+      "low": -2.1,
+      "high": -0.47,
+      "year_ago": 2.11,
+      "growth_pct": -155.0,
+      "analysts": 5.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1815607950.0,
+      "low": 1296800000.0,
+      "high": 2722689000.0,
+      "year_ago": 399000000.0,
+      "growth_pct": 355.0,
+      "analysts": 16.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 1.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 0.08,
+      "low": -0.64,
+      "high": 0.59,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 7.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 3189115660.0,
+      "low": 2919000000.0,
+      "high": 3615500000.0,
+      "year_ago": 529800000.0,
+      "growth_pct": 501.9,
+      "analysts": 24.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 5.0,
+      "lowered": 1.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": -5.2904,
+      "low": -10.29,
+      "high": -1.89,
+      "year_ago": 0.08,
+      "growth_pct": -6713.0,
+      "analysts": 9.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 12377895810.0,
+      "low": 11143000000.0,
+      "high": 13919423000.0,
+      "year_ago": 3189115660.0,
+      "growth_pct": 288.1,
+      "analysts": 24.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 4.0,
+      "lowered": 1.0
+     }
+    }
+   }
+  },
+  "IREN": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 20.0,
+    "median": 55.0,
+    "mean": 48.15,
+    "high": 80.0,
+    "mean_vs_price_pct": 250.4
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 4,
+     "buy": 14,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 3,
+     "buy": 13,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 3,
+     "buy": 13,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 2,
+     "buy": 13,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-01",
+     "firm": "B. Riley Securities",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 50.0,
+     "target_before": 64.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Freedom Capital Markets",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 58.0,
+     "target_before": 58.0
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 55.0,
+     "target_before": 65.0
+    },
+    {
+     "date": "2026-11-07",
+     "firm": "Macquarie",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 55.0,
+     "target_before": 90.0
+    },
+    {
+     "date": "2026-11-07",
+     "firm": "Jones Trading",
+     "action": "upgrade",
+     "from": "Hold",
+     "to": "Buy",
+     "target": 40.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "HC Wainwright & Co.",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 56.0,
+     "target_before": 74.0
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Cantor Fitzgerald",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 47.0,
+     "target_before": 99.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Bernstein",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 55.0,
+     "target_before": 100.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "B. Riley Securities",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 64.0,
+     "target_before": 91.0
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "HC Wainwright & Co.",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 74.0,
+     "target_before": 90.0
+    },
+    {
+     "date": "2026-09-29",
+     "firm": "B. Riley Securities",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 91.0,
+     "target_before": 96.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": -1.315,
+      "low": -1.79,
+      "high": -0.84,
+      "year_ago": -0.0289,
+      "growth_pct": -4450.2,
+      "analysts": 2.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 284601290.0,
+      "low": 200000000.0,
+      "high": 419000000.0,
+      "year_ago": 184700000.0,
+      "growth_pct": 54.1,
+      "analysts": 16.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 2.0,
+      "lowered": 1.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": -1.58,
+      "low": -2.42,
+      "high": -0.74,
+      "year_ago": -0.1601,
+      "growth_pct": -886.9,
+      "analysts": 2.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 692900640.0,
+      "low": 400000000.0,
+      "high": 915090000.0,
+      "year_ago": 144800000.0,
+      "growth_pct": 378.5,
+      "analysts": 16.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 2.0,
+      "lowered": 1.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": -3.4533,
+      "low": -6.28,
+      "high": -1.91,
+      "year_ago": -0.4726,
+      "growth_pct": -630.7,
+      "analysts": 3.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 2324560950.0,
+      "low": 1667400000.0,
+      "high": 2831000000.0,
+      "year_ago": 707000000.0,
+      "growth_pct": 228.8,
+      "analysts": 20.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 2.0,
+      "lowered": 1.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 0.45,
+      "low": -0.28,
+      "high": 1.18,
+      "year_ago": -3.4533,
+      "growth_pct": 113.0,
+      "analysts": 2.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 7236234780.0,
+      "low": 4000000000.0,
+      "high": 10867900000.0,
+      "year_ago": 2324560950.0,
+      "growth_pct": 211.3,
+      "analysts": 19.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 2.0,
+      "lowered": 0.0
+     }
+    }
+   }
+  },
+  "BE": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 102.0,
+    "median": 289.0,
+    "mean": 274.68,
+    "high": 354.0,
+    "mean_vs_price_pct": 29.3
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 6,
+     "buy": 10,
+     "hold": 10,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "1_month_ago": {
+     "strongBuy": 6,
+     "buy": 11,
+     "hold": 11,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 5,
+     "buy": 10,
+     "hold": 12,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "3_months_ago": {
+     "strongBuy": 5,
+     "buy": 10,
+     "hold": 12,
+     "sell": 1,
+     "strongSell": 1
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-01",
+     "firm": "Jefferies",
+     "action": "kept rating",
+     "from": "Hold",
+     "to": "Hold",
+     "target": 227.0,
+     "target_before": 242.0
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 335.0,
+     "target_before": 335.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Barclays",
+     "action": "upgrade",
+     "from": "Equal-Weight",
+     "to": "Overweight",
+     "target": 289.0,
+     "target_before": 316.0
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 284.0,
+     "target_before": 281.0
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "Barclays",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 316.0,
+     "target_before": 308.0
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "Wells Fargo",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 182.0,
+     "target_before": 176.0
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 292.0,
+     "target_before": 314.0
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 335.0,
+     "target_before": 335.0
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Keybanc",
+     "action": "repeated rating",
+     "from": "Sector Weight",
+     "to": "Sector Weight",
+     "target": null,
+     "target_before": null
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 335.0,
+     "target_before": 310.0
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Bernstein",
+     "action": "kept rating",
+     "from": "Market Perform",
+     "to": "Market Perform",
+     "target": 306.0,
+     "target_before": 282.0
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "BTIG",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 250.0,
+     "target_before": 295.0
+    },
+    {
+     "date": "2026-10-16",
+     "firm": "Truist Securities",
+     "action": "kept rating",
+     "from": "Hold",
+     "to": "Hold",
+     "target": 240.0,
+     "target_before": 218.0
+    },
+    {
+     "date": "2026-10-15",
+     "firm": "Baird",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 351.0,
+     "target_before": 310.0
+    },
+    {
+     "date": "2026-10-07",
+     "firm": "UBS",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 350.0,
+     "target_before": 325.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 1.1176,
+      "low": 0.99,
+      "high": 1.2238,
+      "year_ago": 0.45,
+      "growth_pct": 148.4,
+      "analysts": 17.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1462074060.0,
+      "low": 1396900000.0,
+      "high": 1564700000.0,
+      "year_ago": 777683000.0,
+      "growth_pct": 88.0,
+      "analysts": 16.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 16.0,
+      "lowered": 0.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 0.9786,
+      "low": 0.68,
+      "high": 1.21,
+      "year_ago": 0.44,
+      "growth_pct": 122.4,
+      "analysts": 10.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1447836050.0,
+      "low": 1155580000.0,
+      "high": 1568000000.0,
+      "year_ago": 751054000.0,
+      "growth_pct": 92.8,
+      "analysts": 8.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 7.0,
+      "lowered": 3.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 3.2686,
+      "low": 2.98,
+      "high": 3.57,
+      "year_ago": 0.76,
+      "growth_pct": 330.1,
+      "analysts": 22.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 4525938780.0,
+      "low": 4412000000.0,
+      "high": 4637000000.0,
+      "year_ago": 2023994000.0,
+      "growth_pct": 123.6,
+      "analysts": 25.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 21.0,
+      "lowered": 0.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 5.3848,
+      "low": 2.96,
+      "high": 7.49,
+      "year_ago": 3.2686,
+      "growth_pct": 64.8,
+      "analysts": 26.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 7258561320.0,
+      "low": 5820101990.0,
+      "high": 8861646060.0,
+      "year_ago": 4525938780.0,
+      "growth_pct": 60.4,
+      "analysts": 26.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 2.0
+     }
+    }
+   }
+  },
+  "EOSE": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 2.0,
+    "median": 4.0,
+    "mean": 4.86,
+    "high": 10.0,
+    "mean_vs_price_pct": 182.6
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 1,
+     "buy": 3,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 1,
+     "buy": 3,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 1,
+     "buy": 3,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-11-09",
+     "firm": "B. Riley Securities",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 2.0,
+     "target_before": 5.0
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Stifel",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 4.0,
+     "target_before": 9.0
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "Needham",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 6.0,
+     "target_before": 10.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": -0.1351,
+      "low": -0.17,
+      "high": -0.1153,
+      "year_ago": -0.72,
+      "growth_pct": 81.2,
+      "analysts": 3.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 98347600.0,
+      "low": 90000000.0,
+      "high": 104031000.0,
+      "year_ago": 57998000.0,
+      "growth_pct": 69.6,
+      "analysts": 10.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 1.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": -0.11,
+      "low": -0.12,
+      "high": -0.1,
+      "year_ago": 1.277,
+      "growth_pct": -108.6,
+      "analysts": 2.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 93966670.0,
+      "low": 87500000.0,
+      "high": 100000000.0,
+      "year_ago": 56963000.0,
+      "growth_pct": 65.0,
+      "analysts": 6.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 1.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 0.6494,
+      "low": -0.11,
+      "high": 1.13,
+      "year_ago": -3.96,
+      "growth_pct": 116.4,
+      "analysts": 4.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 307277250.0,
+      "low": 297738000.0,
+      "high": 313200000.0,
+      "year_ago": 114203000.0,
+      "growth_pct": 169.1,
+      "analysts": 11.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 1.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": -0.2285,
+      "low": -0.39,
+      "high": -0.07,
+      "year_ago": 0.6494,
+      "growth_pct": -135.2,
+      "analysts": 5.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 538991340.0,
+      "low": 400000000.0,
+      "high": 641983000.0,
+      "year_ago": 307277250.0,
+      "growth_pct": 75.4,
+      "analysts": 11.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 1.0
+     }
+    }
+   }
+  },
+  "AMD": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 500.0,
+    "median": 650.0,
+    "mean": 643.33,
+    "high": 1250.0,
+    "mean_vs_price_pct": 33.7
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 5,
+     "buy": 42,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 6,
+     "buy": 42,
+     "hold": 6,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 5,
+     "buy": 39,
+     "hold": 11,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 5,
+     "buy": 40,
+     "hold": 11,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-11-12",
+     "firm": "B of A Securities",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 700.0,
+     "target_before": 650.0
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "target": 540.0,
+     "target_before": 540.0
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "William Blair",
+     "action": "upgrade",
+     "from": "Market Perform",
+     "to": "Outperform",
+     "target": null,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Oppenheimer",
+     "action": "upgrade",
+     "from": "Perform",
+     "to": "Outperform",
+     "target": 600.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "UBS",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 700.0,
+     "target_before": 730.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 575.0,
+     "target_before": 550.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 550.0,
+     "target_before": 510.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Piper Sandler",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 650.0,
+     "target_before": 600.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Wells Fargo",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 650.0,
+     "target_before": 700.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "target": 540.0,
+     "target_before": 540.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Truist Securities",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 605.0,
+     "target_before": 594.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Wedbush",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 600.0,
+     "target_before": 600.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "StoneX",
+     "action": "repeated rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 685.0,
+     "target_before": 685.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "DA Davidson",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 600.0,
+     "target_before": 550.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Keybanc",
+     "action": "repeated rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 725.0,
+     "target_before": 725.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 2.9376,
+      "low": 2.86,
+      "high": 3.05,
+      "year_ago": 1.53,
+      "growth_pct": 92.0,
+      "analysts": 38.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 17056738549.0,
+      "low": 16985000000.0,
+      "high": 17369000000.0,
+      "year_ago": 10270000000.0,
+      "growth_pct": 66.1,
+      "analysts": 36.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 33.0,
+      "lowered": 4.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 3.3048,
+      "low": 2.45,
+      "high": 3.67,
+      "year_ago": 1.37,
+      "growth_pct": 141.2,
+      "analysts": 36.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 19095058680.0,
+      "low": 15762000000.0,
+      "high": 20364300000.0,
+      "year_ago": 10253000000.0,
+      "growth_pct": 86.2,
+      "analysts": 33.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 29.0,
+      "lowered": 5.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 8.0942,
+      "low": 7.98,
+      "high": 8.72,
+      "year_ago": 4.17,
+      "growth_pct": 94.1,
+      "analysts": 45.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 52249199690.0,
+      "low": 50273000000.0,
+      "high": 55999000000.0,
+      "year_ago": 34639000000.0,
+      "growth_pct": 50.8,
+      "analysts": 47.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 39.0,
+      "lowered": 1.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 17.6529,
+      "low": 14.51,
+      "high": 23.66,
+      "year_ago": 8.0942,
+      "growth_pct": 118.1,
+      "analysts": 49.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 96002442070.0,
+      "low": 80695000000.0,
+      "high": 120267000000.0,
+      "year_ago": 52249199690.0,
+      "growth_pct": 83.7,
+      "analysts": 50.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 39.0,
+      "lowered": 4.0
+     }
+    }
+   }
+  },
+  "MU": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 361.0,
+    "median": 1175.0,
+    "mean": 1287.37,
+    "high": 3000.0,
+    "mean_vs_price_pct": 69.3
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 9,
+     "buy": 34,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "1_month_ago": {
+     "strongBuy": 8,
+     "buy": 36,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 9,
+     "buy": 36,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "3_months_ago": {
+     "strongBuy": 9,
+     "buy": 36,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 1
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "RBC Capital",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 1000.0,
+     "target_before": 1500.0
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "Stifel",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1000.0,
+     "target_before": 1500.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Mizuho",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 1100.0,
+     "target_before": 1400.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Bernstein",
+     "action": "downgrade",
+     "from": "Outperform",
+     "to": "Market Perform",
+     "target": 760.0,
+     "target_before": 1300.0
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Goldman Sachs",
+     "action": "upgrade",
+     "from": "Neutral",
+     "to": "Buy",
+     "target": 1100.0,
+     "target_before": 1250.0
+    },
+    {
+     "date": "2026-11-18",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 1500.0,
+     "target_before": 1500.0
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1900.0,
+     "target_before": 1900.0
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Needham",
+     "action": "repeated rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1650.0,
+     "target_before": 1650.0
+    },
+    {
+     "date": "2026-10-13",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1900.0,
+     "target_before": 1900.0
+    },
+    {
+     "date": "2026-10-07",
+     "firm": "DA Davidson",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 3000.0,
+     "target_before": 2100.0
+    },
+    {
+     "date": "2026-10-01",
+     "firm": "Mizuho",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 1400.0,
+     "target_before": 1300.0
+    },
+    {
+     "date": "2026-10-01",
+     "firm": "Morgan Stanley",
+     "action": "repeated rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 1200.0,
+     "target_before": 1200.0
+    },
+    {
+     "date": "2026-10-01",
+     "firm": "TD Cowen",
+     "action": "repeated rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1600.0,
+     "target_before": 1600.0
+    },
+    {
+     "date": "2026-10-01",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 1500.0,
+     "target_before": 1500.0
+    },
+    {
+     "date": "2026-10-01",
+     "firm": "DA Davidson",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 2100.0,
+     "target_before": 2000.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 43.5917,
+      "low": 43.01,
+      "high": 44.5,
+      "year_ago": 12.2,
+      "growth_pct": 257.3,
+      "analysts": 27.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 68548971780.0,
+      "low": 67268000000.0,
+      "high": 70826000000.0,
+      "year_ago": 23860000000.0,
+      "growth_pct": 187.3,
+      "analysts": 30.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 3.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 47.0316,
+      "low": 42.44,
+      "high": 49.9645,
+      "year_ago": 25.11,
+      "growth_pct": 87.3,
+      "analysts": 27.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 72740129990.0,
+      "low": 66291800000.0,
+      "high": 76355000000.0,
+      "year_ago": 41456000000.0,
+      "growth_pct": 75.5,
+      "analysts": 28.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 3.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 180.2157,
+      "low": 162.5,
+      "high": 192.85,
+      "year_ago": 75.52,
+      "growth_pct": 138.6,
+      "analysts": 31.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 278106772830.0,
+      "low": 206368000000.0,
+      "high": 294113000000.0,
+      "year_ago": 133188000000.0,
+      "growth_pct": 108.8,
+      "analysts": 36.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 4.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 205.7411,
+      "low": 128.49,
+      "high": 318.18,
+      "year_ago": 180.2157,
+      "growth_pct": 14.2,
+      "analysts": 39.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 315326746680.0,
+      "low": 220091000000.0,
+      "high": 392900000000.0,
+      "year_ago": 278106772830.0,
+      "growth_pct": 13.4,
+      "analysts": 45.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 4.0
+     }
+    }
+   }
+  },
+  "SNDK": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 85.0,
+    "median": 228.12,
+    "mean": 220.45,
+    "high": 375.0,
+    "mean_vs_price_pct": 152.1
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 4,
+     "buy": 17,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 5,
+     "buy": 17,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 4,
+     "buy": 17,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "3_months_ago": {
+     "strongBuy": 4,
+     "buy": 17,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 1
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-08",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 281.0,
+     "target_before": 2250.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 300.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 300.0,
+     "target_before": 2400.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Evercore ISI Group",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 175.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Fox Advisors",
+     "action": "downgrade",
+     "from": "Overweight",
+     "to": "Equal-Weight",
+     "target": null,
+     "target_before": null
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 2400.0,
+     "target_before": 2400.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Wells Fargo",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 1300.0,
+     "target_before": 1550.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "RBC Capital",
+     "action": "kept rating",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "target": 1400.0,
+     "target_before": 1600.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Susquehanna",
+     "action": "kept rating",
+     "from": "Positive",
+     "to": "Positive",
+     "target": 2720.0,
+     "target_before": 2745.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Evercore ISI Group",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 2500.0,
+     "target_before": 2800.0
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "Cantor Fitzgerald",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 2200.0,
+     "target_before": 2900.0
+    },
+    {
+     "date": "2026-10-06",
+     "firm": "Mizuho",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 2050.0,
+     "target_before": 1875.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 7.1233,
+      "low": 7.0,
+      "high": 7.51,
+      "year_ago": 0.775,
+      "growth_pct": 819.1,
+      "analysts": 17.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 12468370610.0,
+      "low": 12162000000.0,
+      "high": 13023891000.0,
+      "year_ago": 3025000000.0,
+      "growth_pct": 312.2,
+      "analysts": 16.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 4.0,
+      "lowered": 3.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 7.0644,
+      "low": 6.67,
+      "high": 7.749,
+      "year_ago": 2.9263,
+      "growth_pct": 141.4,
+      "analysts": 17.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 12277435170.0,
+      "low": 11672656450.0,
+      "high": 13378800000.0,
+      "year_ago": 5950000000.0,
+      "growth_pct": 106.3,
+      "analysts": 16.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 4.0,
+      "lowered": 5.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 28.2693,
+      "low": 26.39,
+      "high": 30.154,
+      "year_ago": 8.86,
+      "growth_pct": 219.1,
+      "analysts": 21.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 49099042220.0,
+      "low": 47203000000.0,
+      "high": 51421800000.0,
+      "year_ago": 20248000000.0,
+      "growth_pct": 142.5,
+      "analysts": 19.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 5.0,
+      "lowered": 6.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 35.3175,
+      "low": 26.31,
+      "high": 44.6063,
+      "year_ago": 28.2693,
+      "growth_pct": 24.9,
+      "analysts": 20.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 60201136180.0,
+      "low": 47888400000.0,
+      "high": 80249200000.0,
+      "year_ago": 49099042220.0,
+      "growth_pct": 22.6,
+      "analysts": 19.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 4.0,
+      "lowered": 9.0
+     }
+    }
+   }
+  },
+  "TSLA": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 128.11,
+    "median": 430.0,
+    "mean": 407.37,
+    "high": 600.0,
+    "mean_vs_price_pct": 3.5
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 6,
+     "buy": 15,
+     "hold": 23,
+     "sell": 1,
+     "strongSell": 2
+    },
+    "1_month_ago": {
+     "strongBuy": 6,
+     "buy": 16,
+     "hold": 22,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 5,
+     "buy": 15,
+     "hold": 22,
+     "sell": 2,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 4,
+     "buy": 15,
+     "hold": 21,
+     "sell": 2,
+     "strongSell": 2
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-08",
+     "firm": "BNP Paribas",
+     "action": "downgrade",
+     "from": "Neutral",
+     "to": "Underperform",
+     "target": 268.0,
+     "target_before": 420.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 380.0,
+     "target_before": 430.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Jefferies",
+     "action": "kept rating",
+     "from": "Hold",
+     "to": "Hold",
+     "target": 435.0,
+     "target_before": 375.0
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 440.0,
+     "target_before": 410.0
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "GLJ Research",
+     "action": "repeated rating",
+     "from": "Sell",
+     "to": "Sell",
+     "target": 24.86,
+     "target_before": 24.86
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "CLSA",
+     "action": "upgrade",
+     "from": "Hold",
+     "to": "Outperform",
+     "target": 520.0,
+     "target_before": 400.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "UBS",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 430.0,
+     "target_before": 425.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Seaport Global",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 475.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "HSBC",
+     "action": "upgrade",
+     "from": "Reduce",
+     "to": "Hold",
+     "target": 359.0,
+     "target_before": 157.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "GLJ Research",
+     "action": "repeated rating",
+     "from": "Sell",
+     "to": "Sell",
+     "target": 24.86,
+     "target_before": 24.86
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "GLJ Research",
+     "action": "repeated rating",
+     "from": "Sell",
+     "to": "Sell",
+     "target": 24.86,
+     "target_before": 24.86
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "Barclays",
+     "action": "upgrade",
+     "from": "Equal-Weight",
+     "to": "Overweight",
+     "target": 450.0,
+     "target_before": 370.0
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "UBS",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 425.0,
+     "target_before": 391.0
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "CLSA",
+     "action": "upgrade",
+     "from": "Underperform",
+     "to": "Hold",
+     "target": 400.0,
+     "target_before": 310.0
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Canaccord Genuity",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 442.0,
+     "target_before": 410.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 0.5039,
+      "low": 0.36,
+      "high": 0.88,
+      "year_ago": 0.5,
+      "growth_pct": 0.8,
+      "analysts": 29.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 29129106770.0,
+      "low": 26676000000.0,
+      "high": 32679000000.0,
+      "year_ago": 24901000000.0,
+      "growth_pct": 17.0,
+      "analysts": 30.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 2.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 0.4593,
+      "low": 0.28,
+      "high": 0.9,
+      "year_ago": 0.41,
+      "growth_pct": 12.0,
+      "analysts": 15.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 26496970480.0,
+      "low": 24516000000.0,
+      "high": 29362000000.0,
+      "year_ago": 22387000000.0,
+      "growth_pct": 18.4,
+      "analysts": 18.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 4.0,
+      "lowered": 4.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 1.7275,
+      "low": 1.17,
+      "high": 2.28,
+      "year_ago": 1.66,
+      "growth_pct": 4.1,
+      "analysts": 34.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 107222062810.0,
+      "low": 99579000000.0,
+      "high": 111348000000.0,
+      "year_ago": 94827000000.0,
+      "growth_pct": 13.1,
+      "analysts": 43.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 1.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 2.1603,
+      "low": 1.03,
+      "high": 4.13,
+      "year_ago": 1.7275,
+      "growth_pct": 25.1,
+      "analysts": 34.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 122788658640.0,
+      "low": 105129000000.0,
+      "high": 149878000000.0,
+      "year_ago": 107222062810.0,
+      "growth_pct": 14.5,
+      "analysts": 46.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 2.0,
+      "lowered": 0.0
+     }
+    }
+   }
+  },
+  "SPCX": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 70.0,
+    "median": 242.5,
+    "mean": 254.1,
+    "high": 800.0,
+    "mean_vs_price_pct": 63.8
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 8,
+     "buy": 26,
+     "hold": 6,
+     "sell": 2,
+     "strongSell": 1
+    },
+    "1_month_ago": {
+     "strongBuy": 8,
+     "buy": 25,
+     "hold": 6,
+     "sell": 2,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 8,
+     "buy": 23,
+     "hold": 6,
+     "sell": 2,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 7,
+     "buy": 23,
+     "hold": 5,
+     "sell": 3,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-07",
+     "firm": "Macquarie",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 265.0,
+     "target_before": 265.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Jefferies",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 210.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "HSBC",
+     "action": "repeated rating",
+     "from": "Hold",
+     "to": "Hold",
+     "target": 150.0,
+     "target_before": 150.0
+    },
+    {
+     "date": "2026-11-17",
+     "firm": "Cantor Fitzgerald",
+     "action": "repeated rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 345.0,
+     "target_before": 345.0
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 225.0,
+     "target_before": 225.0
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "China Renaissance",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 194.2,
+     "target_before": null
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "B of A Securities",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 275.0,
+     "target_before": 235.0
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Pivotal Research",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 260.0,
+     "target_before": 230.0
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Macquarie",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 250.0,
+     "target_before": 250.0
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "UBS",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 230.0,
+     "target_before": 210.0
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 240.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Barclays",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 300.0,
+     "target_before": 254.0
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 500.0,
+     "target_before": 240.0
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Evercore ISI Group",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 300.0,
+     "target_before": 275.0
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Wells Fargo",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 274.0,
+     "target_before": 214.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 0.3757,
+      "low": 0.11,
+      "high": 0.56,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 25.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 22784265020.0,
+      "low": 19094500000.0,
+      "high": 25201000000.0,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 27.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 3.0,
+      "lowered": 0.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 0.7935,
+      "low": 0.15,
+      "high": 1.29,
+      "year_ago": -1.27,
+      "growth_pct": 162.5,
+      "analysts": 15.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 33492030209.0,
+      "low": 23882000000.0,
+      "high": 36863032480.0,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 16.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 6.0,
+      "lowered": 1.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 0.3155,
+      "low": -0.73,
+      "high": 0.72,
+      "year_ago": -8.44,
+      "growth_pct": 103.7,
+      "analysts": 36.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 49184824080.0,
+      "low": 40824000000.0,
+      "high": 53101000000.0,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 40.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 6.0,
+      "lowered": 0.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 3.9825,
+      "low": 0.34,
+      "high": 11.56,
+      "year_ago": 0.3155,
+      "growth_pct": 1162.4,
+      "analysts": 37.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 185574603700.0,
+      "low": 71745000000.0,
+      "high": 290061000000.0,
+      "year_ago": 49184824080.0,
+      "growth_pct": 277.3,
+      "analysts": 40.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 6.0,
+      "lowered": 0.0
+     }
+    }
+   }
+  },
+  "PLTR": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 80.0,
+    "median": 235.0,
+    "mean": 224.84,
+    "high": 274.0,
+    "mean_vs_price_pct": 8.0
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 4,
+     "buy": 24,
+     "hold": 7,
+     "sell": 1,
+     "strongSell": 2
+    },
+    "1_month_ago": {
+     "strongBuy": 3,
+     "buy": 23,
+     "hold": 8,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "2_months_ago": {
+     "strongBuy": 3,
+     "buy": 19,
+     "hold": 9,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "3_months_ago": {
+     "strongBuy": 1,
+     "buy": 19,
+     "hold": 9,
+     "sell": 1,
+     "strongSell": 1
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-01",
+     "firm": "Stifel",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 205.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Bernstein",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 274.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Barclays",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 273.0,
+     "target_before": 265.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 265.0,
+     "target_before": 250.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Truist Securities",
+     "action": "repeated rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 250.0,
+     "target_before": 223.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "DA Davidson",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 250.0,
+     "target_before": 250.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "RBC Capital",
+     "action": "kept rating",
+     "from": "Underperform",
+     "to": "Underperform",
+     "target": 130.0,
+     "target_before": 90.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 260.0,
+     "target_before": 260.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Cantor Fitzgerald",
+     "action": "repeated rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 207.0,
+     "target_before": 207.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 233.0,
+     "target_before": 205.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Piper Sandler",
+     "action": "repeated rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 235.0,
+     "target_before": 231.0
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Cantor Fitzgerald",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 207.0,
+     "target_before": 156.0
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "JP Morgan",
+     "action": "started coverage",
+     "from": null,
+     "to": "Overweight",
+     "target": 262.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Oppenheimer",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 235.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 260.0,
+     "target_before": 225.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 0.5229,
+      "low": 0.5,
+      "high": 0.59,
+      "year_ago": 0.25,
+      "growth_pct": 109.2,
+      "analysts": 27.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 2673354110.0,
+      "low": 2650000000.0,
+      "high": 2772066000.0,
+      "year_ago": 1406802000.0,
+      "growth_pct": 90.0,
+      "analysts": 28.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 17.0,
+      "lowered": 1.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 0.5213,
+      "low": 0.45,
+      "high": 0.59,
+      "year_ago": 0.33,
+      "growth_pct": 58.0,
+      "analysts": 21.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 2725463250.0,
+      "low": 2478300000.0,
+      "high": 2924000000.0,
+      "year_ago": 1632583000.0,
+      "growth_pct": 66.9,
+      "analysts": 20.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 11.0,
+      "lowered": 1.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 1.7067,
+      "low": 1.64,
+      "high": 1.77,
+      "year_ago": 0.75,
+      "growth_pct": 127.6,
+      "analysts": 34.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 8551696980.0,
+      "low": 8531000000.0,
+      "high": 8653524000.0,
+      "year_ago": 4475446000.0,
+      "growth_pct": 91.1,
+      "analysts": 35.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 25.0,
+      "lowered": 0.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 2.5674,
+      "low": 2.11,
+      "high": 3.18,
+      "year_ago": 1.7067,
+      "growth_pct": 50.4,
+      "analysts": 35.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 13260855000.0,
+      "low": 12000000000.0,
+      "high": 14667032850.0,
+      "year_ago": 8551696980.0,
+      "growth_pct": 55.1,
+      "analysts": 36.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 26.0,
+      "lowered": 1.0
+     }
+    }
+   }
+  },
+  "CRWV": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 39.0,
+    "median": 104.0,
+    "mean": 105.68,
+    "high": 268.0,
+    "mean_vs_price_pct": 85.2
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 8,
+     "buy": 24,
+     "hold": 8,
+     "sell": 2,
+     "strongSell": 1
+    },
+    "1_month_ago": {
+     "strongBuy": 7,
+     "buy": 24,
+     "hold": 8,
+     "sell": 2,
+     "strongSell": 1
+    },
+    "2_months_ago": {
+     "strongBuy": 8,
+     "buy": 24,
+     "hold": 7,
+     "sell": 2,
+     "strongSell": 1
+    },
+    "3_months_ago": {
+     "strongBuy": 8,
+     "buy": 23,
+     "hold": 8,
+     "sell": 2,
+     "strongSell": 1
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "Canaccord Genuity",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 80.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 130.0,
+     "target_before": 160.0
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 160.0,
+     "target_before": 160.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Evercore ISI Group",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 80.0,
+     "target_before": 100.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Freedom Capital Markets",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 151.0,
+     "target_before": 151.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Citizens",
+     "action": "repeated rating",
+     "from": "Market Outperform",
+     "to": "Market Outperform",
+     "target": 180.0,
+     "target_before": 180.0
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "Barclays",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 85.0,
+     "target_before": 105.0
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "Macquarie",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 120.0,
+     "target_before": 130.0
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "Argus Research",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 100.0,
+     "target_before": 150.0
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 149.0,
+     "target_before": 128.0
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "DA Davidson",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 45.0,
+     "target_before": 100.0
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "Evercore ISI Group",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 100.0,
+     "target_before": 150.0
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "Truist Securities",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 115.0,
+     "target_before": 165.0
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "Needham",
+     "action": "repeated rating",
+     "from": "Hold",
+     "to": "Hold",
+     "target": null,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "Stifel",
+     "action": "kept rating",
+     "from": "Hold",
+     "to": "Hold",
+     "target": 60.0,
+     "target_before": 120.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": -0.8806,
+      "low": -1.3,
+      "high": 0.07,
+      "year_ago": -0.89,
+      "growth_pct": 1.1,
+      "analysts": 20.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 4844690590.0,
+      "low": 4570000000.0,
+      "high": 5014680000.0,
+      "year_ago": 1572000000.0,
+      "growth_pct": 208.2,
+      "analysts": 36.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 13.0,
+      "lowered": 5.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": -0.8575,
+      "low": -1.68,
+      "high": -0.18,
+      "year_ago": -1.4,
+      "growth_pct": 38.8,
+      "analysts": 16.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 5421774440.0,
+      "low": 5142000000.0,
+      "high": 5866300000.0,
+      "year_ago": 2078000000.0,
+      "growth_pct": 160.9,
+      "analysts": 31.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 9.0,
+      "lowered": 4.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": -4.6527,
+      "low": -5.4,
+      "high": -3.52,
+      "year_ago": -2.75,
+      "growth_pct": -69.2,
+      "analysts": 25.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 13111813290.0,
+      "low": 12405000000.0,
+      "high": 13344000000.0,
+      "year_ago": 5131000000.0,
+      "growth_pct": 155.5,
+      "analysts": 44.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 20.0,
+      "lowered": 2.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": -3.2699,
+      "low": -10.47,
+      "high": -0.0687,
+      "year_ago": -4.6527,
+      "growth_pct": 29.7,
+      "analysts": 26.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 27175164660.0,
+      "low": 24867000000.0,
+      "high": 30225000000.0,
+      "year_ago": 13111813290.0,
+      "growth_pct": 107.3,
+      "analysts": 44.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 16.0,
+      "lowered": 6.0
+     }
+    }
+   }
+  },
+  "MSTR": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 75.0,
+    "median": 180.0,
+    "mean": 204.67,
+    "high": 435.0,
+    "mean_vs_price_pct": 210.6
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 2,
+     "buy": 13,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 2,
+     "buy": 13,
+     "hold": 0,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 2,
+     "buy": 13,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 2,
+     "buy": 13,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-11-09",
+     "firm": "Cantor Fitzgerald",
+     "action": "repeated rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 208.0,
+     "target_before": 208.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "B. Riley Securities",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 180.0,
+     "target_before": 195.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "BTIG",
+     "action": "repeated rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 250.0,
+     "target_before": 250.0
+    },
+    {
+     "date": "2026-10-16",
+     "firm": "Cantor Fitzgerald",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 208.0,
+     "target_before": 186.0
+    },
+    {
+     "date": "2026-10-09",
+     "firm": "Barclays",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 175.0,
+     "target_before": 160.0
+    },
+    {
+     "date": "2026-10-02",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 240.0,
+     "target_before": 136.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": -13.7903,
+      "low": -53.661,
+      "high": 0.05,
+      "year_ago": -42.93,
+      "growth_pct": 67.9,
+      "analysts": 4.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 128283610.0,
+      "low": 124272000.0,
+      "high": 133558000.0,
+      "year_ago": 122989000.0,
+      "growth_pct": 4.3,
+      "analysts": 10.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 2.0,
+      "lowered": 4.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 6.425,
+      "low": 0.4859,
+      "high": 15.01,
+      "year_ago": -38.25,
+      "growth_pct": 116.8,
+      "analysts": 3.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 130031070.0,
+      "low": 124000000.0,
+      "high": 147872590.0,
+      "year_ago": 124300000.0,
+      "growth_pct": 4.6,
+      "analysts": 9.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 2.0,
+      "lowered": 1.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": -22.8404,
+      "low": -66.712,
+      "high": -3.13,
+      "year_ago": -15.23,
+      "growth_pct": -50.0,
+      "analysts": 5.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 500167340.0,
+      "low": 496367000.0,
+      "high": 505653000.0,
+      "year_ago": 477233000.0,
+      "growth_pct": 4.8,
+      "analysts": 9.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 6.0,
+      "lowered": 0.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 25.0921,
+      "low": -4.28,
+      "high": 69.86,
+      "year_ago": -22.8404,
+      "growth_pct": 209.9,
+      "analysts": 8.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 515478500.0,
+      "low": 454000000.0,
+      "high": 537000000.0,
+      "year_ago": 500167340.0,
+      "growth_pct": 3.1,
+      "analysts": 11.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 3.0,
+      "lowered": 2.0
+     }
+    }
+   }
+  },
+  "AVGO": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 350.0,
+    "median": 490.0,
+    "mean": 502.07,
+    "high": 690.0,
+    "mean_vs_price_pct": 26.0
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 9,
+     "buy": 39,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 8,
+     "buy": 39,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 8,
+     "buy": 40,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 7,
+     "buy": 40,
+     "hold": 3,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-02",
+     "firm": "Mizuho",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 475.0,
+     "target_before": 530.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Rothschild & Co",
+     "action": "downgrade",
+     "from": "Buy",
+     "to": "Neutral",
+     "target": 398.0,
+     "target_before": 595.0
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 600.0,
+     "target_before": 600.0
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "DA Davidson",
+     "action": "upgrade",
+     "from": "Neutral",
+     "to": "Buy",
+     "target": 400.0,
+     "target_before": 350.0
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Tigress Financial",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 600.0,
+     "target_before": null
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 3.8282,
+      "low": 3.53,
+      "high": 3.91,
+      "year_ago": 1.95,
+      "growth_pct": 96.3,
+      "analysts": 40.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 38800472370.0,
+      "low": 38700000000.0,
+      "high": 39314000000.0,
+      "year_ago": 19311000000.0,
+      "growth_pct": 100.9,
+      "analysts": 31.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 1.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 4.6233,
+      "low": 4.43,
+      "high": 4.88,
+      "year_ago": 2.05,
+      "growth_pct": 125.5,
+      "analysts": 34.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 42021510290.0,
+      "low": 40626000000.0,
+      "high": 44408000000.0,
+      "year_ago": 22187000000.0,
+      "growth_pct": 89.4,
+      "analysts": 31.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 2.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 19.7517,
+      "low": 11.35,
+      "high": 12.38,
+      "year_ago": 11.72,
+      "growth_pct": 68.5,
+      "analysts": 0.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 179121678000.0,
+      "low": 171296715000.0,
+      "high": 197214000000.0,
+      "year_ago": 106531000000.0,
+      "growth_pct": 68.1,
+      "analysts": 38.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 3.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 30.8086,
+      "low": 24.71,
+      "high": 34.12,
+      "year_ago": 19.7517,
+      "growth_pct": 56.0,
+      "analysts": 49.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 280282375050.0,
+      "low": 222362445000.0,
+      "high": 309335000000.0,
+      "year_ago": 179121678000.0,
+      "growth_pct": 56.5,
+      "analysts": 48.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 2.0,
+      "lowered": 3.0
+     }
+    }
+   }
+  },
+  "TSM": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 440.0,
+    "median": 560.0,
+    "mean": 592.09,
+    "high": 1000.0,
+    "mean_vs_price_pct": 70.1
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 6,
+     "buy": 14,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 6,
+     "buy": 14,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 6,
+     "buy": 14,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 6,
+     "buy": 14,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-11-04",
+     "firm": "Bernstein",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 600.0,
+     "target_before": 554.0
+    },
+    {
+     "date": "2026-10-16",
+     "firm": "Barclays",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 670.0,
+     "target_before": 665.0
+    },
+    {
+     "date": "2026-10-16",
+     "firm": "DA Davidson",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 500.0,
+     "target_before": 500.0
+    },
+    {
+     "date": "2026-10-15",
+     "firm": "Needham",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 560.0,
+     "target_before": 530.0
+    },
+    {
+     "date": "2026-10-06",
+     "firm": "Barclays",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 665.0,
+     "target_before": 650.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 5.1641,
+      "low": 5.102,
+      "high": 5.28,
+      "year_ago": 3.14,
+      "growth_pct": 64.5,
+      "analysts": 8.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1711868195920.0,
+      "low": 1647305000000.0,
+      "high": 1778198000000.0,
+      "year_ago": 1046090000000.0,
+      "growth_pct": 63.6,
+      "analysts": 26.0,
+      "currency": "TWD"
+     },
+     "eps_changes_30_days": {
+      "raised": 6.0,
+      "lowered": 1.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 5.216,
+      "low": 4.95,
+      "high": 5.4,
+      "year_ago": 3.49,
+      "growth_pct": 49.5,
+      "analysts": 10.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1737828979600.0,
+      "low": 1623355000000.0,
+      "high": 1862039143700.0,
+      "year_ago": 1134103000000.0,
+      "growth_pct": 53.2,
+      "analysts": 21.0,
+      "currency": "TWD"
+     },
+     "eps_changes_30_days": {
+      "raised": 6.0,
+      "lowered": 2.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 17.5043,
+      "low": 17.182,
+      "high": 17.95,
+      "year_ago": 10.65,
+      "growth_pct": 64.4,
+      "analysts": 11.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 5589903689440.0,
+      "low": 5157000000000.0,
+      "high": 5771003463000.0,
+      "year_ago": 3809054000000.0,
+      "growth_pct": 46.8,
+      "analysts": 40.0,
+      "currency": "TWD"
+     },
+     "eps_changes_30_days": {
+      "raised": 9.0,
+      "lowered": 2.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 23.4245,
+      "low": 21.45,
+      "high": 25.87,
+      "year_ago": 17.5043,
+      "growth_pct": 33.8,
+      "analysts": 13.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 7720999411120.0,
+      "low": 6879000000000.0,
+      "high": 8534416432000.0,
+      "year_ago": 5589903689440.0,
+      "growth_pct": 38.1,
+      "analysts": 40.0,
+      "currency": "TWD"
+     },
+     "eps_changes_30_days": {
+      "raised": 10.0,
+      "lowered": 2.0
+     }
+    }
+   }
+  },
+  "MRVL": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 145.0,
+    "median": 250.0,
+    "mean": 254.86,
+    "high": 370.0,
+    "mean_vs_price_pct": 58.7
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 7,
+     "buy": 30,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 7,
+     "buy": 31,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 8,
+     "buy": 35,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 8,
+     "buy": 32,
+     "hold": 6,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-02",
+     "firm": "Jefferies",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 250.0,
+     "target_before": 450.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Raymond James",
+     "action": "kept rating",
+     "from": "Strong Buy",
+     "to": "Strong Buy",
+     "target": 280.0,
+     "target_before": 295.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 210.0,
+     "target_before": 196.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Stifel",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 240.0,
+     "target_before": 280.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Piper Sandler",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 245.0,
+     "target_before": 400.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "UBS",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 210.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Wells Fargo",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 220.0,
+     "target_before": 285.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 250.0,
+     "target_before": 250.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "B of A Securities",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 180.0,
+     "target_before": 225.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Keybanc",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 350.0,
+     "target_before": 400.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 250.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Needham",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 215.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 196.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Cantor Fitzgerald",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 200.0,
+     "target_before": 225.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Oppenheimer",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 325.0,
+     "target_before": 425.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 1.4723,
+      "low": 1.35,
+      "high": 1.52,
+      "year_ago": 0.8,
+      "growth_pct": 84.0,
+      "analysts": 29.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 3895483880.0,
+      "low": 3620000000.0,
+      "high": 3977000000.0,
+      "year_ago": 2218700000.0,
+      "growth_pct": 75.6,
+      "analysts": 30.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 27.0,
+      "lowered": 0.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 1.701,
+      "low": 1.58,
+      "high": 1.78,
+      "year_ago": 0.8,
+      "growth_pct": 112.6,
+      "analysts": 26.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 4446751170.0,
+      "low": 4250000000.0,
+      "high": 4575400000.0,
+      "year_ago": 2417800000.0,
+      "growth_pct": 83.9,
+      "analysts": 24.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 24.0,
+      "lowered": 1.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 4.3438,
+      "low": 4.21,
+      "high": 4.6543,
+      "year_ago": 2.84,
+      "growth_pct": 52.9,
+      "analysts": 33.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 12203452520.0,
+      "low": 11941000000.0,
+      "high": 12398000000.0,
+      "year_ago": 8194600000.0,
+      "growth_pct": 48.9,
+      "analysts": 39.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 31.0,
+      "lowered": 0.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 8.6659,
+      "low": 7.35,
+      "high": 9.17,
+      "year_ago": 4.3438,
+      "growth_pct": 99.5,
+      "analysts": 37.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 21980137900.0,
+      "low": 20445000000.0,
+      "high": 22639000000.0,
+      "year_ago": 12203452520.0,
+      "growth_pct": 80.1,
+      "analysts": 33.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 32.0,
+      "lowered": 0.0
+     }
+    }
+   }
+  },
+  "SKHY": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 129.0,
+    "median": 237.5,
+    "mean": 238.14,
+    "high": 400.0,
+    "mean_vs_price_pct": 91.4
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 5,
+     "buy": 9,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 6,
+     "buy": 9,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 5,
+     "buy": 9,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 5,
+     "buy": 8,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 200.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 200.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 400.0,
+     "target_before": 320.0
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Cantor Fitzgerald",
+     "action": "repeated rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 250.0,
+     "target_before": 250.0
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Needham",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 235.0,
+     "target_before": 220.0
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "Cantor Fitzgerald",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 250.0,
+     "target_before": 300.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 8.9513,
+      "low": 8.2109,
+      "high": 9.597,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 3.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 129961435120000.0,
+      "low": 124000000000000.0,
+      "high": 147092000000000.0,
+      "year_ago": 32826654000000.0,
+      "growth_pct": 295.9,
+      "analysts": 29.0,
+      "currency": "KRW"
+     },
+     "eps_changes_30_days": {
+      "raised": 3.0,
+      "lowered": 0.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 8.7861,
+      "low": 8.0592,
+      "high": 9.513,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 2.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 131110899370000.0,
+      "low": 110060000000000.0,
+      "high": 149548900000000.0,
+      "year_ago": 52576287000000.0,
+      "growth_pct": 149.4,
+      "analysts": 29.0,
+      "currency": "KRW"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 0.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 26.9161,
+      "low": 25.443,
+      "high": 28.156,
+      "year_ago": null,
+      "growth_pct": null,
+      "analysts": 5.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 365657409050000.0,
+      "low": 346771718780000.0,
+      "high": 383602000000000.0,
+      "year_ago": 97146675000000.0,
+      "growth_pct": 276.4,
+      "analysts": 38.0,
+      "currency": "KRW"
+     },
+     "eps_changes_30_days": {
+      "raised": 3.0,
+      "lowered": 2.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 39.7663,
+      "low": 33.2943,
+      "high": 48.567,
+      "year_ago": 26.9161,
+      "growth_pct": 47.7,
+      "analysts": 5.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 576895026410000.0,
+      "low": 472174000000000.0,
+      "high": 738334000000000.0,
+      "year_ago": 365657409050000.0,
+      "growth_pct": 57.8,
+      "analysts": 46.0,
+      "currency": "KRW"
+     },
+     "eps_changes_30_days": {
+      "raised": 5.0,
+      "lowered": 0.0
+     }
+    }
+   }
+  },
+  "ORCL": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 100.0,
+    "median": 200.0,
+    "mean": 204.25,
+    "high": 400.0,
+    "mean_vs_price_pct": 70.2
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 7,
+     "buy": 30,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 7,
+     "buy": 29,
+     "hold": 5,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 7,
+     "buy": 28,
+     "hold": 7,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 7,
+     "buy": 28,
+     "hold": 7,
+     "sell": 1,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "Oppenheimer",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 225.0,
+     "target_before": 275.0
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Truist Securities",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 150.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 180.0,
+     "target_before": 210.0
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 270.0,
+     "target_before": 330.0
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "RBC Capital",
+     "action": "kept rating",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "target": 100.0,
+     "target_before": 165.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Cantor Fitzgerald",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 207.0,
+     "target_before": 284.0
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Stephens & Co.",
+     "action": "upgrade",
+     "from": "Equal-Weight",
+     "to": "Overweight",
+     "target": 213.0,
+     "target_before": 185.0
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "TD Cowen",
+     "action": "repeated rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 240.0,
+     "target_before": 240.0
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Oppenheimer",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 275.0,
+     "target_before": 275.0
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Piper Sandler",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 225.0,
+     "target_before": 225.0
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "Wells Fargo",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 250.0,
+     "target_before": 280.0
+    },
+    {
+     "date": "2026-10-23",
+     "firm": "Goldman Sachs",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 206.0,
+     "target_before": 240.0
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "Cantor Fitzgerald",
+     "action": "repeated rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 284.0,
+     "target_before": 284.0
+    },
+    {
+     "date": "2026-10-02",
+     "firm": "Citizens",
+     "action": "repeated rating",
+     "from": "Market Outperform",
+     "to": "Market Outperform",
+     "target": 285.0,
+     "target_before": 285.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 2.0695,
+      "low": 2.03,
+      "high": 2.15,
+      "year_ago": 1.79,
+      "growth_pct": 15.6,
+      "analysts": 31.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 23833286250.0,
+      "low": 23714000000.0,
+      "high": 24122000000.0,
+      "year_ago": 17190000000.0,
+      "growth_pct": 38.6,
+      "analysts": 29.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 4.0,
+      "lowered": 5.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 2.1464,
+      "low": 2.05,
+      "high": 2.31,
+      "year_ago": 2.11,
+      "growth_pct": 1.7,
+      "analysts": 31.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 25904364400.0,
+      "low": 24766200000.0,
+      "high": 27235000000.0,
+      "year_ago": 19184000000.0,
+      "growth_pct": 35.0,
+      "analysts": 28.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 6.0,
+      "lowered": 6.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 8.202,
+      "low": 8.08,
+      "high": 8.6,
+      "year_ago": 7.63,
+      "growth_pct": 7.5,
+      "analysts": 39.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 91133982930.0,
+      "low": 89962000000.0,
+      "high": 92782000000.0,
+      "year_ago": 67357000000.0,
+      "growth_pct": 35.3,
+      "analysts": 39.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 6.0,
+      "lowered": 7.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 10.8684,
+      "low": 9.0,
+      "high": 13.24,
+      "year_ago": 8.202,
+      "growth_pct": 32.5,
+      "analysts": 40.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 132110008700.0,
+      "low": 124309000000.0,
+      "high": 143826000000.0,
+      "year_ago": 91133982930.0,
+      "growth_pct": 45.0,
+      "analysts": 39.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 8.0,
+      "lowered": 7.0
+     }
+    }
+   }
+  },
+  "LITE": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 638.0,
+    "median": 1132.0,
+    "mean": 1027.07,
+    "high": 1400.0,
+    "mean_vs_price_pct": 62.4
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 3,
+     "buy": 17,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 3,
+     "buy": 17,
+     "hold": 6,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 5,
+     "buy": 18,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 5,
+     "buy": 18,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-11-17",
+     "firm": "B. Riley Securities",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 659.0,
+     "target_before": 770.0
+    },
+    {
+     "date": "2026-11-10",
+     "firm": "UBS",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 686.0,
+     "target_before": 960.0
+    },
+    {
+     "date": "2026-11-10",
+     "firm": "Bernstein",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 700.0,
+     "target_before": 635.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "B. Riley Securities",
+     "action": "downgrade",
+     "from": "Buy",
+     "to": "Neutral",
+     "target": 770.0,
+     "target_before": 1142.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "TD Cowen",
+     "action": "kept rating",
+     "from": "Hold",
+     "to": "Hold",
+     "target": 685.0,
+     "target_before": 820.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Susquehanna",
+     "action": "kept rating",
+     "from": "Positive",
+     "to": "Positive",
+     "target": 950.0,
+     "target_before": 1100.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 900.0,
+     "target_before": 1300.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Needham",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 800.0,
+     "target_before": 1040.0
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "StoneX",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 1200.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Jefferies",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1250.0,
+     "target_before": 1200.0
+    },
+    {
+     "date": "2026-10-05",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1300.0,
+     "target_before": 1300.0
+    },
+    {
+     "date": "2026-10-05",
+     "firm": "Stifel",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1232.0,
+     "target_before": 1100.0
+    },
+    {
+     "date": "2026-09-30",
+     "firm": "Bernstein",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 1220.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-09-28",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1400.0,
+     "target_before": 1200.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 6.0375,
+      "low": 5.56,
+      "high": 6.18,
+      "year_ago": 1.67,
+      "growth_pct": 261.5,
+      "analysts": 19.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1602640780.0,
+      "low": 1597200000.0,
+      "high": 1613100000.0,
+      "year_ago": 665500000.0,
+      "growth_pct": 140.8,
+      "analysts": 17.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 17.0,
+      "lowered": 0.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 6.8319,
+      "low": 6.1,
+      "high": 7.507,
+      "year_ago": 2.37,
+      "growth_pct": 188.3,
+      "analysts": 19.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1794782900.0,
+      "low": 1700200000.0,
+      "high": 1885600000.0,
+      "year_ago": 808400000.0,
+      "growth_pct": 122.0,
+      "analysts": 17.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 17.0,
+      "lowered": 0.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 25.068,
+      "low": 21.2,
+      "high": 27.078,
+      "year_ago": 8.67,
+      "growth_pct": 189.1,
+      "analysts": 21.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 6646218440.0,
+      "low": 6131000000.0,
+      "high": 6900000000.0,
+      "year_ago": 3014000000.0,
+      "growth_pct": 120.5,
+      "analysts": 21.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 20.0,
+      "lowered": 0.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 40.1617,
+      "low": 32.03,
+      "high": 46.31,
+      "year_ago": 25.068,
+      "growth_pct": 60.2,
+      "analysts": 23.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 10561948180.0,
+      "low": 8627900000.0,
+      "high": 11898800000.0,
+      "year_ago": 6646218440.0,
+      "growth_pct": 58.9,
+      "analysts": 24.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 18.0,
+      "lowered": 0.0
+     }
+    }
+   }
+  },
+  "COHR": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 228.0,
+    "median": 350.0,
+    "mean": 368.96,
+    "high": 524.96,
+    "mean_vs_price_pct": 43.3
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 5,
+     "buy": 19,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 4,
+     "buy": 18,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 4,
+     "buy": 16,
+     "hold": 6,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 4,
+     "buy": 15,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-11-06",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 440.0,
+     "target_before": 420.0
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 400.0,
+     "target_before": 500.0
+    },
+    {
+     "date": "2026-11-05",
+     "firm": "Needham",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 340.0,
+     "target_before": 380.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 325.0,
+     "target_before": 375.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "B. Riley Securities",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 262.0,
+     "target_before": 297.0
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Needham",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 380.0,
+     "target_before": 420.0
+    },
+    {
+     "date": "2026-10-26",
+     "firm": "StoneX",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 425.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Susquehanna",
+     "action": "kept rating",
+     "from": "Positive",
+     "to": "Positive",
+     "target": 350.0,
+     "target_before": 425.0
+    },
+    {
+     "date": "2026-10-19",
+     "firm": "TD Cowen",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 275.0,
+     "target_before": 395.0
+    },
+    {
+     "date": "2026-10-15",
+     "firm": "B. Riley Securities",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 297.0,
+     "target_before": 345.0
+    },
+    {
+     "date": "2026-10-13",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 500.0,
+     "target_before": 500.0
+    },
+    {
+     "date": "2026-09-30",
+     "firm": "Bernstein",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 350.0,
+     "target_before": null
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 2.4033,
+      "low": 2.31,
+      "high": 2.52,
+      "year_ago": 1.29,
+      "growth_pct": 86.3,
+      "analysts": 22.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 2653813360.0,
+      "low": 2617060000.0,
+      "high": 2711551910.0,
+      "year_ago": 1685600000.0,
+      "growth_pct": 57.4,
+      "analysts": 18.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 12.0,
+      "lowered": 0.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 2.7473,
+      "low": 2.39,
+      "high": 2.97,
+      "year_ago": 1.41,
+      "growth_pct": 94.8,
+      "analysts": 22.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 2935735160.0,
+      "low": 2840000000.0,
+      "high": 3022800000.0,
+      "year_ago": 1805600000.0,
+      "growth_pct": 62.6,
+      "analysts": 18.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 12.0,
+      "lowered": 0.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 10.3561,
+      "low": 9.55,
+      "high": 11.12,
+      "year_ago": 5.61,
+      "growth_pct": 84.6,
+      "analysts": 26.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 11167957120.0,
+      "low": 10579400000.0,
+      "high": 11500000000.0,
+      "year_ago": 7118200000.0,
+      "growth_pct": 56.9,
+      "analysts": 24.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 22.0,
+      "lowered": 0.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 15.7881,
+      "low": 12.47,
+      "high": 18.04,
+      "year_ago": 10.3561,
+      "growth_pct": 52.4,
+      "analysts": 25.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 15574954820.0,
+      "low": 13698000000.0,
+      "high": 18714000000.0,
+      "year_ago": 11167957120.0,
+      "growth_pct": 39.5,
+      "analysts": 23.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 18.0,
+      "lowered": 0.0
+     }
+    }
+   }
+  },
+  "GEV": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 498.0,
+    "median": 1100.0,
+    "mean": 1097.46,
+    "high": 1400.0,
+    "mean_vs_price_pct": 34.9
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 5,
+     "buy": 25,
+     "hold": 6,
+     "sell": 1,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 7,
+     "buy": 25,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 6,
+     "buy": 26,
+     "hold": 6,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 6,
+     "buy": 24,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-07",
+     "firm": "JP Morgan",
+     "action": "downgrade",
+     "from": "Overweight",
+     "to": "Neutral",
+     "target": 950.0,
+     "target_before": 1000.0
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Rothschild & Co",
+     "action": "downgrade",
+     "from": "Buy",
+     "to": "Neutral",
+     "target": 590.0,
+     "target_before": 1200.0
+    },
+    {
+     "date": "2026-11-11",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 1000.0,
+     "target_before": 1035.0
+    },
+    {
+     "date": "2026-11-10",
+     "firm": "GLJ Research",
+     "action": "repeated rating",
+     "from": "Sell",
+     "to": "Sell",
+     "target": 540.0,
+     "target_before": 540.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Argus Research",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1100.0,
+     "target_before": 1300.0
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Guggenheim",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1400.0,
+     "target_before": 1450.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "HSBC",
+     "action": "upgrade",
+     "from": "Hold",
+     "to": "Buy",
+     "target": 1100.0,
+     "target_before": 1040.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "GLJ Research",
+     "action": "kept rating",
+     "from": "Sell",
+     "to": "Sell",
+     "target": 540.0,
+     "target_before": 470.0
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 1035.0,
+     "target_before": 1150.0
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "RBC Capital",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 1230.0,
+     "target_before": 1225.0
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 1000.0,
+     "target_before": 1125.0
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "TD Cowen",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1125.0,
+     "target_before": 1235.0
+    },
+    {
+     "date": "2026-10-29",
+     "firm": "Susquehanna",
+     "action": "kept rating",
+     "from": "Positive",
+     "to": "Positive",
+     "target": 1250.0,
+     "target_before": 1270.0
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Bernstein",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 1298.0,
+     "target_before": 1298.0
+    },
+    {
+     "date": "2026-10-14",
+     "firm": "Susquehanna",
+     "action": "kept rating",
+     "from": "Positive",
+     "to": "Positive",
+     "target": 1270.0,
+     "target_before": 1300.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 6.9849,
+      "low": 5.1,
+      "high": 7.85,
+      "year_ago": 13.39,
+      "growth_pct": -47.8,
+      "analysts": 14.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 14030985080.0,
+      "low": 12829400000.0,
+      "high": 14505776710.0,
+      "year_ago": 10956000000.0,
+      "growth_pct": 28.1,
+      "analysts": 20.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 10.0,
+      "lowered": 1.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 4.9652,
+      "low": 4.4816,
+      "high": 5.33,
+      "year_ago": 17.44,
+      "growth_pct": -71.5,
+      "analysts": 6.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 11355495740.0,
+      "low": 10233000000.0,
+      "high": 11981000000.0,
+      "year_ago": 9339000000.0,
+      "growth_pct": 21.6,
+      "analysts": 10.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 4.0,
+      "lowered": 2.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 31.8044,
+      "low": 30.03,
+      "high": 32.7267,
+      "year_ago": 17.69,
+      "growth_pct": 79.8,
+      "analysts": 20.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 47110088580.0,
+      "low": 45910400000.0,
+      "high": 48048000000.0,
+      "year_ago": 38068000000.0,
+      "growth_pct": 23.8,
+      "analysts": 34.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 16.0,
+      "lowered": 4.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 26.2471,
+      "low": 22.22,
+      "high": 31.87,
+      "year_ago": 31.8044,
+      "growth_pct": -17.5,
+      "analysts": 23.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 53811845820.0,
+      "low": 51070780000.0,
+      "high": 57586896000.0,
+      "year_ago": 47110088580.0,
+      "growth_pct": 14.2,
+      "analysts": 32.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 19.0,
+      "lowered": 4.0
+     }
+    }
+   }
+  },
+  "CEG": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 238.0,
+    "median": 345.0,
+    "mean": 334.45,
+    "high": 400.0,
+    "mean_vs_price_pct": 19.2
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 6,
+     "buy": 13,
+     "hold": 7,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 6,
+     "buy": 13,
+     "hold": 6,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 6,
+     "buy": 14,
+     "hold": 5,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 6,
+     "buy": 12,
+     "hold": 4,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "Keybanc",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 308.0,
+     "target_before": 321.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 393.0,
+     "target_before": 391.0
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "Barclays",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 371.0,
+     "target_before": 345.0
+    },
+    {
+     "date": "2026-11-17",
+     "firm": "Bernstein",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 293.0,
+     "target_before": 296.0
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "BMO Capital",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 335.0,
+     "target_before": 316.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 391.0,
+     "target_before": 378.0
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "CIBC",
+     "action": "kept rating",
+     "from": "Outperformer",
+     "to": "Outperformer",
+     "target": 343.0,
+     "target_before": 358.0
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Wells Fargo",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 352.0,
+     "target_before": 362.0
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "TD Cowen",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 374.0,
+     "target_before": 368.0
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "Barclays",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 345.0,
+     "target_before": 324.0
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "HSBC",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 335.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 378.0,
+     "target_before": 369.0
+    },
+    {
+     "date": "2026-10-16",
+     "firm": "CIBC",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperformer",
+     "target": 358.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-10-06",
+     "firm": "Bernstein",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 296.0,
+     "target_before": 296.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 2.39,
+      "low": 2.0,
+      "high": 3.0702,
+      "year_ago": 2.3,
+      "growth_pct": 3.9,
+      "analysts": 11.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 8860769540.0,
+      "low": 6951000000.0,
+      "high": 11374962070.0,
+      "year_ago": 6074000000.0,
+      "growth_pct": 45.9,
+      "analysts": 7.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 8.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 2.9259,
+      "low": 1.9829,
+      "high": 4.55,
+      "year_ago": 2.74,
+      "growth_pct": 6.8,
+      "analysts": 9.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 9716372220.0,
+      "low": 7668000000.0,
+      "high": 11412816200.0,
+      "year_ago": 11122000000.0,
+      "growth_pct": -12.6,
+      "analysts": 5.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 6.0,
+      "lowered": 2.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 12.6449,
+      "low": 12.29,
+      "high": 13.11,
+      "year_ago": 9.39,
+      "growth_pct": 34.7,
+      "analysts": 22.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 36331153270.0,
+      "low": 32023000000.0,
+      "high": 42960000000.0,
+      "year_ago": 25533000000.0,
+      "growth_pct": 42.3,
+      "analysts": 15.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 14.0,
+      "lowered": 1.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 13.3823,
+      "low": 12.61,
+      "high": 14.294,
+      "year_ago": 12.6449,
+      "growth_pct": 5.8,
+      "analysts": 24.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 36227963030.0,
+      "low": 27665000000.0,
+      "high": 44016000000.0,
+      "year_ago": 36331153270.0,
+      "growth_pct": -0.3,
+      "analysts": 15.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 10.0,
+      "lowered": 3.0
+     }
+    }
+   }
+  },
+  "VST": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 109.0,
+    "median": 198.0,
+    "mean": 198.92,
+    "high": 270.0,
+    "mean_vs_price_pct": 33.7
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 4,
+     "buy": 19,
+     "hold": 1,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "1_month_ago": {
+     "strongBuy": 4,
+     "buy": 19,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 4,
+     "buy": 18,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 1
+    },
+    "3_months_ago": {
+     "strongBuy": 4,
+     "buy": 15,
+     "hold": 0,
+     "sell": 0,
+     "strongSell": 1
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-04",
+     "firm": "BMO Capital",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 190.0,
+     "target_before": 196.0
+    },
+    {
+     "date": "2026-11-17",
+     "firm": "Bernstein",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 182.0,
+     "target_before": 181.0
+    },
+    {
+     "date": "2026-11-17",
+     "firm": "BMO Capital",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 196.0,
+     "target_before": 188.0
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Scotiabank",
+     "action": "kept rating",
+     "from": "Sector Outperform",
+     "to": "Sector Outperform",
+     "target": 169.0,
+     "target_before": 189.0
+    },
+    {
+     "date": "2026-11-06",
+     "firm": "Bernstein",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 181.0,
+     "target_before": 181.0
+    },
+    {
+     "date": "2026-11-04",
+     "firm": "Keybanc",
+     "action": "downgrade",
+     "from": "Overweight",
+     "to": "Sector Weight",
+     "target": null,
+     "target_before": null
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "CIBC",
+     "action": "kept rating",
+     "from": "Outperformer",
+     "to": "Outperformer",
+     "target": 181.0,
+     "target_before": 201.0
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Scotiabank",
+     "action": "kept rating",
+     "from": "Sector Outperform",
+     "to": "Sector Outperform",
+     "target": 189.0,
+     "target_before": 207.0
+    },
+    {
+     "date": "2026-10-28",
+     "firm": "Wells Fargo",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 198.0,
+     "target_before": 212.0
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "B of A Securities",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 194.0,
+     "target_before": 196.0
+    },
+    {
+     "date": "2026-10-22",
+     "firm": "HSBC",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 190.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-10-21",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 226.0,
+     "target_before": 227.0
+    },
+    {
+     "date": "2026-10-16",
+     "firm": "CIBC",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperformer",
+     "target": 201.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-10-05",
+     "firm": "BMO Capital",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 210.0,
+     "target_before": 231.0
+    },
+    {
+     "date": "2026-10-01",
+     "firm": "Bernstein",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 181.0,
+     "target_before": 181.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": 1.8932,
+      "low": 0.98,
+      "high": 2.14,
+      "year_ago": 0.54,
+      "growth_pct": 250.6,
+      "analysts": 6.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 5327648540.0,
+      "low": 4030398670.0,
+      "high": 6660000000.0,
+      "year_ago": 4584000000.0,
+      "growth_pct": 16.2,
+      "analysts": 6.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 2.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 1.86,
+      "low": 1.42,
+      "high": 2.21,
+      "year_ago": 2.87,
+      "growth_pct": -35.2,
+      "analysts": 3.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 5468441500.0,
+      "low": 4894000000.0,
+      "high": 6539000000.0,
+      "year_ago": 5640000000.0,
+      "growth_pct": -3.0,
+      "analysts": 4.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 0.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": 8.9243,
+      "low": 7.84,
+      "high": 10.01,
+      "year_ago": 2.18,
+      "growth_pct": 309.4,
+      "analysts": 11.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 21985997410.0,
+      "low": 17684000000.0,
+      "high": 26621000000.0,
+      "year_ago": 17738000000.0,
+      "growth_pct": 23.9,
+      "analysts": 15.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 2.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 10.1611,
+      "low": 8.25,
+      "high": 12.3,
+      "year_ago": 8.9243,
+      "growth_pct": 13.9,
+      "analysts": 11.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 23632008360.0,
+      "low": 18222000000.0,
+      "high": 31344087430.0,
+      "year_ago": 21985997410.0,
+      "growth_pct": 7.5,
+      "analysts": 16.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 2.0,
+      "lowered": 1.0
+     }
+    }
+   }
+  },
+  "COIN": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 85.0,
+    "median": 151.0,
+    "mean": 169.02,
+    "high": 280.0,
+    "mean_vs_price_pct": 66.2
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 4,
+     "buy": 22,
+     "hold": 11,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "1_month_ago": {
+     "strongBuy": 5,
+     "buy": 22,
+     "hold": 9,
+     "sell": 2,
+     "strongSell": 1
+    },
+    "2_months_ago": {
+     "strongBuy": 4,
+     "buy": 19,
+     "hold": 13,
+     "sell": 1,
+     "strongSell": 1
+    },
+    "3_months_ago": {
+     "strongBuy": 4,
+     "buy": 19,
+     "hold": 12,
+     "sell": 1,
+     "strongSell": 1
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-11-25",
+     "firm": "Wedbush",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 127.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Goldman Sachs",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 181.0,
+     "target_before": 210.0
+    },
+    {
+     "date": "2026-11-12",
+     "firm": "B. Riley Securities",
+     "action": "repeated rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 150.0,
+     "target_before": 203.0
+    },
+    {
+     "date": "2026-11-07",
+     "firm": "Freedom Broker",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 175.0,
+     "target_before": 185.0
+    },
+    {
+     "date": "2026-11-03",
+     "firm": "Keefe, Bruyette & Woods",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 221.0,
+     "target_before": 237.0
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Cantor Fitzgerald",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 200.0,
+     "target_before": 212.0
+    },
+    {
+     "date": "2026-11-02",
+     "firm": "Morgan Stanley",
+     "action": "downgrade",
+     "from": "Equal-Weight",
+     "to": "Underweight",
+     "target": 120.0,
+     "target_before": 258.0
+    },
+    {
+     "date": "2026-10-31",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 185.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-10-31",
+     "firm": "Canaccord Genuity",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 275.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 187.0,
+     "target_before": 189.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Goldman Sachs",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 210.0,
+     "target_before": 244.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Wells Fargo",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 174.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Barclays",
+     "action": "kept rating",
+     "from": "Underweight",
+     "to": "Underweight",
+     "target": 120.0,
+     "target_before": 149.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Needham",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 197.0,
+     "target_before": 205.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "Mizuho",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 145.0,
+     "target_before": 155.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": -0.107,
+      "low": -0.41,
+      "high": 0.24,
+      "year_ago": -2.49,
+      "growth_pct": 95.7,
+      "analysts": 21.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1276962560.0,
+      "low": 1148000000.0,
+      "high": 1354000000.0,
+      "year_ago": 1781129000.0,
+      "growth_pct": -28.3,
+      "analysts": 24.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 1.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": 0.2355,
+      "low": -0.32,
+      "high": 1.1138,
+      "year_ago": -1.49,
+      "growth_pct": 115.8,
+      "analysts": 19.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1392946300.0,
+      "low": 1156000000.0,
+      "high": 1609600000.0,
+      "year_ago": 1412982000.0,
+      "growth_pct": -1.4,
+      "analysts": 22.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 2.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": -0.2893,
+      "low": -0.69,
+      "high": 0.14,
+      "year_ago": 4.45,
+      "growth_pct": -106.5,
+      "analysts": 23.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 5139159350.0,
+      "low": 4993000000.0,
+      "high": 5531000000.0,
+      "year_ago": 7181325000.0,
+      "growth_pct": -28.4,
+      "analysts": 34.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 2.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": 2.2341,
+      "low": 0.6,
+      "high": 6.6,
+      "year_ago": -0.2893,
+      "growth_pct": 872.3,
+      "analysts": 28.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 6269797490.0,
+      "low": 4720000000.0,
+      "high": 8100800000.0,
+      "year_ago": 5139159350.0,
+      "growth_pct": 22.0,
+      "analysts": 34.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 2.0,
+      "lowered": 3.0
+     }
+    }
+   }
+  },
+  "APLD": {
+   "as_of_vancouver": "2026-12-24 19:08",
+   "price_target": {
+    "low": 17.0,
+    "median": 50.0,
+    "mean": 49.12,
+    "high": 93.0,
+    "mean_vs_price_pct": 317.7
+   },
+   "ratings": {
+    "now": {
+     "strongBuy": 2,
+     "buy": 13,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "1_month_ago": {
+     "strongBuy": 2,
+     "buy": 12,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "2_months_ago": {
+     "strongBuy": 2,
+     "buy": 12,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 0
+    },
+    "3_months_ago": {
+     "strongBuy": 2,
+     "buy": 11,
+     "hold": 2,
+     "sell": 0,
+     "strongSell": 0
+    }
+   },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-11-25",
+     "firm": "Freedom Capital Markets",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 48.0,
+     "target_before": 48.0
+    },
+    {
+     "date": "2026-11-09",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 25.0,
+     "target_before": 41.0
+    },
+    {
+     "date": "2026-10-30",
+     "firm": "B. Riley Securities",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 51.0,
+     "target_before": 75.0
+    },
+    {
+     "date": "2026-10-12",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 41.0,
+     "target_before": 37.5
+    },
+    {
+     "date": "2026-10-08",
+     "firm": "Wells Fargo",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 55.0,
+     "target_before": 50.0
+    },
+    {
+     "date": "2026-10-08",
+     "firm": "Freedom Capital Markets",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 48.0,
+     "target_before": 48.0
+    },
+    {
+     "date": "2026-10-08",
+     "firm": "Needham",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 70.0,
+     "target_before": 83.0
+    }
+   ],
+   "estimates": {
+    "this_quarter": {
+     "eps": {
+      "mean": -0.2224,
+      "low": -0.4,
+      "high": -0.14,
+      "year_ago": 0.0,
+      "growth_pct": 0.0,
+      "analysts": 4.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 165194460.0,
+      "low": 118800000.0,
+      "high": 199840000.0,
+      "year_ago": 126589000.0,
+      "growth_pct": 30.5,
+      "analysts": 8.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 0.0
+     }
+    },
+    "next_quarter": {
+     "eps": {
+      "mean": -0.2293,
+      "low": -0.317,
+      "high": -0.14,
+      "year_ago": 0.09,
+      "growth_pct": -354.7,
+      "analysts": 4.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 224668050.0,
+      "low": 130500000.0,
+      "high": 294281000.0,
+      "year_ago": 126637000.0,
+      "growth_pct": 77.4,
+      "analysts": 8.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 0.0
+     }
+    },
+    "this_year": {
+     "eps": {
+      "mean": -0.9935,
+      "low": -1.4377,
+      "high": -0.68,
+      "year_ago": 0.11,
+      "growth_pct": -1003.2,
+      "analysts": 5.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1005999190.0,
+      "low": 755200000.0,
+      "high": 1106878000.0,
+      "year_ago": 611311000.0,
+      "growth_pct": 64.6,
+      "analysts": 10.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 0.0,
+      "lowered": 0.0
+     }
+    },
+    "next_year": {
+     "eps": {
+      "mean": -0.9055,
+      "low": -1.9019,
+      "high": -0.26,
+      "year_ago": -0.9935,
+      "growth_pct": 8.9,
+      "analysts": 4.0,
+      "currency": "USD"
+     },
+     "revenue": {
+      "mean": 1939274370.0,
+      "low": 1556300000.0,
+      "high": 2440604000.0,
+      "year_ago": 1005999190.0,
+      "growth_pct": 92.8,
+      "analysts": 10.0,
+      "currency": "USD"
+     },
+     "eps_changes_30_days": {
+      "raised": 1.0,
+      "lowered": 0.0
+     }
+    }
+   }
+  }
+ }
+}

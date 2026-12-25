@@ -1,0 +1,1705 @@
+{
+ "checked_at_vancouver": "2026-12-24 19:08",
+ "source": "SEC EDGAR, XBRL in each company's newest filing",
+ "notes": "Revenue in the currency shown, for the newest filed quarter (or year, for 10-K and 20-F). share_pct is the share of total revenue. Rows can include subtotals, and segments can be shown before sales between segments are taken out, so rows may add up to more than the total. `missing`: no tagged SEC filing yet (new listings), or it couldn't be read.",
+ "stocks": {
+  "NVDA": {
+   "symbol": "NVDA",
+   "form": "10-Q",
+   "filed": "2026-12-09",
+   "accession": "0001045810-26-000101",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/",
+   "period_start": "2026-07-27",
+   "period_end": "2026-10-25",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 115844000000.0,
+   "year_ago": 57006000000.0,
+   "growth_pct": 103.2,
+   "by_segment": [
+    {
+     "name": "Compute & Networking",
+     "revenue": 105970000000.0,
+     "share_pct": 91.5,
+     "year_ago": 50908000000.0,
+     "growth_pct": 108.2
+    },
+    {
+     "name": "Graphics",
+     "revenue": 9874000000.0,
+     "share_pct": 8.5,
+     "year_ago": 6098000000.0,
+     "growth_pct": 61.9
+    }
+   ],
+   "by_region": [
+    {
+     "name": "United States",
+     "revenue": 72899000000.0,
+     "share_pct": 62.9,
+     "year_ago": 39177000000.0,
+     "growth_pct": 86.1
+    },
+    {
+     "name": "Taiwan",
+     "revenue": 30295000000.0,
+     "share_pct": 26.2,
+     "year_ago": 13751000000.0,
+     "growth_pct": 120.3
+    },
+    {
+     "name": "China (including Hong Kong)",
+     "revenue": 11050000000.0,
+     "share_pct": 9.5,
+     "year_ago": 2973000000.0,
+     "growth_pct": 271.7
+    },
+    {
+     "name": "Other",
+     "revenue": 1600000000.0,
+     "share_pct": 1.4,
+     "year_ago": 1105000000.0,
+     "growth_pct": 44.8
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Data Center",
+     "revenue": 107610000000.0,
+     "share_pct": 92.9,
+     "year_ago": 51215000000.0,
+     "growth_pct": 110.1
+    },
+    {
+     "name": "Hyperscale",
+     "revenue": 60136000000.0,
+     "share_pct": 51.9,
+     "year_ago": 35140000000.0,
+     "growth_pct": 71.1
+    },
+    {
+     "name": "AI Clouds, Industrial, & Enterprise",
+     "revenue": 47474000000.0,
+     "share_pct": 41.0,
+     "year_ago": 16075000000.0,
+     "growth_pct": 195.3
+    },
+    {
+     "name": "Edge Computing",
+     "revenue": 8234000000.0,
+     "share_pct": 7.1,
+     "year_ago": 5791000000.0,
+     "growth_pct": 42.2
+    }
+   ]
+  },
+  "NBIS": {
+   "symbol": "NBIS",
+   "form": "20-F",
+   "filed": "2026-04-30",
+   "accession": "0001104659-26-052948",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1513845/000110465926052948/",
+   "period_start": "2025-01-01",
+   "period_end": "2025-12-31",
+   "months": 12,
+   "currency": "USD",
+   "revenue": 529800000.0,
+   "year_ago": 91500000.0,
+   "growth_pct": 479.0,
+   "by_segment": [
+    {
+     "name": "Nebius",
+     "revenue": 480300000.0,
+     "share_pct": 90.7,
+     "year_ago": 68300000.0,
+     "growth_pct": 603.2
+    },
+    {
+     "name": "TripleTen",
+     "revenue": 54100000.0,
+     "share_pct": 10.2,
+     "year_ago": 28800000.0,
+     "growth_pct": 87.8
+    },
+    {
+     "name": "AvRide Segment",
+     "revenue": 1300000.0,
+     "share_pct": 0.2,
+     "year_ago": 300000.0,
+     "growth_pct": 333.3
+    }
+   ],
+   "by_region": [
+    {
+     "name": "USA",
+     "revenue": 340100000.0,
+     "share_pct": 64.2,
+     "year_ago": 41100000.0,
+     "growth_pct": 727.5
+    },
+    {
+     "name": "United Kingdom",
+     "revenue": 137500000.0,
+     "share_pct": 26.0,
+     "year_ago": 25000000.0,
+     "growth_pct": 450.0
+    },
+    {
+     "name": "Rest of the world",
+     "revenue": 52200000.0,
+     "share_pct": 9.9,
+     "year_ago": 25400000.0,
+     "growth_pct": 105.5
+    }
+   ]
+  },
+  "IREN": {
+   "symbol": "IREN",
+   "form": "10-Q",
+   "filed": "2026-11-05",
+   "accession": "0001878848-26-000066",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 228000000.0,
+   "year_ago": 240000000.0,
+   "growth_pct": -5.0,
+   "by_segment": [
+    {
+     "name": "AI Cloud",
+     "revenue": 200000000.0,
+     "share_pct": 87.7,
+     "year_ago": 7000000.0,
+     "growth_pct": 2757.1
+    },
+    {
+     "name": "Bitcoin Mining",
+     "revenue": 28000000.0,
+     "share_pct": 12.3,
+     "year_ago": 233000000.0,
+     "growth_pct": -88.0
+    }
+   ],
+   "by_region": [
+    {
+     "name": "Canada",
+     "revenue": 118000000.0,
+     "share_pct": 51.8,
+     "year_ago": 7000000.0,
+     "growth_pct": 1585.7
+    },
+    {
+     "name": "United States",
+     "revenue": 72000000.0,
+     "share_pct": 31.6,
+     "year_ago": 0.0,
+     "growth_pct": null
+    },
+    {
+     "name": "Australia",
+     "revenue": 30000000.0,
+     "share_pct": 13.2,
+     "year_ago": 233000000.0,
+     "growth_pct": -87.1
+    },
+    {
+     "name": "All other countries",
+     "revenue": 8000000.0,
+     "share_pct": 3.5,
+     "year_ago": 0.0,
+     "growth_pct": null
+    }
+   ],
+   "by_product": [
+    {
+     "name": "AI Cloud Services",
+     "revenue": 135000000.0,
+     "share_pct": 59.2,
+     "year_ago": 7000000.0,
+     "growth_pct": 1828.6
+    },
+    {
+     "name": "AI Cloud Lease",
+     "revenue": 65000000.0,
+     "share_pct": 28.5,
+     "year_ago": 0.0,
+     "growth_pct": null
+    }
+   ]
+  },
+  "BE": {
+   "symbol": "BE",
+   "form": "10-Q",
+   "filed": "2026-10-22",
+   "accession": "0001628280-26-066931",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026066931/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 1235837000.0,
+   "year_ago": 519048000.0,
+   "growth_pct": 138.1,
+   "by_product": [
+    {
+     "name": "Product",
+     "revenue": 1073610000.0,
+     "share_pct": 86.9,
+     "year_ago": 384314000.0,
+     "growth_pct": 179.4
+    },
+    {
+     "name": "Installation",
+     "revenue": 84855000.0,
+     "share_pct": 6.9,
+     "year_ago": 65773000.0,
+     "growth_pct": 29.0
+    },
+    {
+     "name": "Service",
+     "revenue": 67557000.0,
+     "share_pct": 5.5,
+     "year_ago": 58607000.0,
+     "growth_pct": 15.3
+    },
+    {
+     "name": "Electricity",
+     "revenue": 9815000.0,
+     "share_pct": 0.8,
+     "year_ago": 10354000.0,
+     "growth_pct": -5.2
+    }
+   ]
+  },
+  "EOSE": {
+   "symbol": "EOSE",
+   "form": "10-Q",
+   "filed": "2026-11-05",
+   "accession": "0001628280-26-070529",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1805077/000162828026070529/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 82731000.0,
+   "year_ago": 30512000.0,
+   "growth_pct": 171.1,
+   "by_region": [
+    {
+     "name": "United States",
+     "revenue": 76130000.0,
+     "share_pct": 92.0,
+     "year_ago": 30512000.0,
+     "growth_pct": 149.5
+    },
+    {
+     "name": "Germany",
+     "revenue": 6601000.0,
+     "share_pct": 8.0,
+     "year_ago": 0.0,
+     "growth_pct": null
+    }
+   ]
+  },
+  "AMD": {
+   "symbol": "AMD",
+   "form": "10-Q",
+   "filed": "2026-11-04",
+   "accession": "0000002488-26-000191",
+   "filing": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/",
+   "period_start": "2026-06-28",
+   "period_end": "2026-09-26",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 13377000000.0,
+   "year_ago": 9246000000.0,
+   "growth_pct": 44.7,
+   "by_segment": [
+    {
+     "name": "Data Center",
+     "revenue": 8546000000.0,
+     "share_pct": 63.9,
+     "year_ago": 4341000000.0,
+     "growth_pct": 96.9
+    },
+    {
+     "name": "Client and Gaming",
+     "revenue": 3722000000.0,
+     "share_pct": 27.8,
+     "year_ago": 4048000000.0,
+     "growth_pct": -8.1
+    },
+    {
+     "name": "Embedded",
+     "revenue": 1109000000.0,
+     "share_pct": 8.3,
+     "year_ago": 857000000.0,
+     "growth_pct": 29.4
+    }
+   ]
+  },
+  "MU": {
+   "symbol": "MU",
+   "form": "10-Q",
+   "filed": "2026-12-18",
+   "accession": "0000723125-26-000044",
+   "filing": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/",
+   "period_start": "2026-09-04",
+   "period_end": "2026-12-03",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 63613000000.0,
+   "year_ago": 13643000000.0,
+   "growth_pct": 366.3,
+   "by_segment": [
+    {
+     "name": "CMBU",
+     "revenue": 20909000000.0,
+     "share_pct": 32.9,
+     "year_ago": 5284000000.0,
+     "growth_pct": 295.7
+    },
+    {
+     "name": "CDBU",
+     "revenue": 20892000000.0,
+     "share_pct": 32.8,
+     "year_ago": 2379000000.0,
+     "growth_pct": 778.2
+    },
+    {
+     "name": "MCBU",
+     "revenue": 13485000000.0,
+     "share_pct": 21.2,
+     "year_ago": 4255000000.0,
+     "growth_pct": 216.9
+    },
+    {
+     "name": "AEBU",
+     "revenue": 8323000000.0,
+     "share_pct": 13.1,
+     "year_ago": 1720000000.0,
+     "growth_pct": 383.9
+    },
+    {
+     "name": "All other",
+     "revenue": 4000000.0,
+     "share_pct": 0.0,
+     "year_ago": 5000000.0,
+     "growth_pct": -20.0
+    }
+   ],
+   "by_product": [
+    {
+     "name": "DRAM",
+     "revenue": 46497000000.0,
+     "share_pct": 73.1,
+     "year_ago": 10812000000.0,
+     "growth_pct": 330.0
+    },
+    {
+     "name": "NAND",
+     "revenue": 16595000000.0,
+     "share_pct": 26.1,
+     "year_ago": 2743000000.0,
+     "growth_pct": 505.0
+    },
+    {
+     "name": "Other (primarily NOR)",
+     "revenue": 521000000.0,
+     "share_pct": 0.8,
+     "year_ago": 88000000.0,
+     "growth_pct": 492.0
+    }
+   ]
+  },
+  "SNDK": {
+   "symbol": "SNDK",
+   "form": "10-Q",
+   "filed": "2026-10-30",
+   "accession": "0001628280-26-068601",
+   "filing": "https://www.sec.gov/Archives/edgar/data/2023554/000162828026068601/",
+   "period_start": "2026-07-04",
+   "period_end": "2026-10-02",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 11031000000.0,
+   "year_ago": 2308000000.0,
+   "growth_pct": 377.9,
+   "by_region": [
+    {
+     "name": "Asia",
+     "revenue": 7216000000.0,
+     "share_pct": 65.4,
+     "year_ago": 1515000000.0,
+     "growth_pct": 376.3
+    },
+    {
+     "name": "Americas",
+     "revenue": 3257000000.0,
+     "share_pct": 29.5,
+     "year_ago": 406000000.0,
+     "growth_pct": 702.2
+    },
+    {
+     "name": "Europe, Middle East and Africa",
+     "revenue": 558000000.0,
+     "share_pct": 5.1,
+     "year_ago": 387000000.0,
+     "growth_pct": 44.2
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Edge",
+     "revenue": 5832000000.0,
+     "share_pct": 52.9,
+     "year_ago": 1387000000.0,
+     "growth_pct": 320.5
+    },
+    {
+     "name": "Datacenter",
+     "revenue": 4802000000.0,
+     "share_pct": 43.5,
+     "year_ago": 269000000.0,
+     "growth_pct": 1685.1
+    },
+    {
+     "name": "Consumer",
+     "revenue": 397000000.0,
+     "share_pct": 3.6,
+     "year_ago": 652000000.0,
+     "growth_pct": -39.1
+    }
+   ]
+  },
+  "TSLA": {
+   "symbol": "TSLA",
+   "form": "10-Q",
+   "filed": "2026-10-22",
+   "accession": "0001628280-26-066775",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1318605/000162828026066775/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 28046000000.0,
+   "year_ago": 28095000000.0,
+   "growth_pct": -0.2,
+   "by_segment": [
+    {
+     "name": "Automotive",
+     "revenue": 25165000000.0,
+     "share_pct": 89.7,
+     "year_ago": 24680000000.0,
+     "growth_pct": 2.0
+    },
+    {
+     "name": "Energy generation and storage segment",
+     "revenue": 2881000000.0,
+     "share_pct": 10.3,
+     "year_ago": 3415000000.0,
+     "growth_pct": -15.6
+    }
+   ],
+   "by_region": [
+    {
+     "name": "United States",
+     "revenue": 12495000000.0,
+     "share_pct": 44.6,
+     "year_ago": 14598000000.0,
+     "growth_pct": -14.4
+    },
+    {
+     "name": "Other international",
+     "revenue": 10342000000.0,
+     "share_pct": 36.9,
+     "year_ago": 7844000000.0,
+     "growth_pct": 31.8
+    },
+    {
+     "name": "China",
+     "revenue": 5209000000.0,
+     "share_pct": 18.6,
+     "year_ago": 5653000000.0,
+     "growth_pct": -7.9
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Total revenues from sales and services",
+     "revenue": 27557000000.0,
+     "share_pct": 98.3,
+     "year_ago": 27532000000.0,
+     "growth_pct": 0.1
+    },
+    {
+     "name": "Automotive Revenues",
+     "revenue": 20560000000.0,
+     "share_pct": 73.3,
+     "year_ago": 21205000000.0,
+     "growth_pct": -3.0
+    },
+    {
+     "name": "Automotive sales",
+     "revenue": 20094000000.0,
+     "share_pct": 71.6,
+     "year_ago": 20359000000.0,
+     "growth_pct": -1.3
+    },
+    {
+     "name": "Services and other",
+     "revenue": 4605000000.0,
+     "share_pct": 16.4,
+     "year_ago": 3475000000.0,
+     "growth_pct": 32.5
+    },
+    {
+     "name": "Energy generation and storage",
+     "revenue": 2881000000.0,
+     "share_pct": 10.3,
+     "year_ago": 3415000000.0,
+     "growth_pct": -15.6
+    },
+    {
+     "name": "Energy generation and storage sales",
+     "revenue": 2745000000.0,
+     "share_pct": 9.8,
+     "year_ago": 3281000000.0,
+     "growth_pct": -16.3
+    },
+    {
+     "name": "Automotive leasing",
+     "revenue": 353000000.0,
+     "share_pct": 1.3,
+     "year_ago": 429000000.0,
+     "growth_pct": -17.7
+    },
+    {
+     "name": "Energy generation and storage leasing",
+     "revenue": 136000000.0,
+     "share_pct": 0.5,
+     "year_ago": 134000000.0,
+     "growth_pct": 1.5
+    },
+    {
+     "name": "Automotive regulatory credits",
+     "revenue": 113000000.0,
+     "share_pct": 0.4,
+     "year_ago": 417000000.0,
+     "growth_pct": -72.9
+    }
+   ]
+  },
+  "SPCX": {
+   "symbol": "SPCX",
+   "form": "10-Q",
+   "filed": "2026-10-22",
+   "accession": "0001628280-26-066880",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 14575000000.0,
+   "year_ago": 5576000000.0,
+   "growth_pct": 161.4,
+   "by_segment": [
+    {
+     "name": "SI",
+     "revenue": 7560000000.0,
+     "share_pct": 51.9,
+     "year_ago": 813000000.0,
+     "growth_pct": 829.9
+    },
+    {
+     "name": "Connectivity",
+     "revenue": 5248000000.0,
+     "share_pct": 36.0,
+     "year_ago": 3097000000.0,
+     "growth_pct": 69.5
+    },
+    {
+     "name": "Space",
+     "revenue": 1767000000.0,
+     "share_pct": 12.1,
+     "year_ago": 1666000000.0,
+     "growth_pct": 6.1
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Services",
+     "revenue": 13804000000.0,
+     "share_pct": 94.7,
+     "year_ago": 5146000000.0,
+     "growth_pct": 168.2
+    },
+    {
+     "name": "Products",
+     "revenue": 771000000.0,
+     "share_pct": 5.3,
+     "year_ago": 430000000.0,
+     "growth_pct": 79.3
+    }
+   ]
+  },
+  "PLTR": {
+   "symbol": "PLTR",
+   "form": "10-Q",
+   "filed": "2026-11-03",
+   "accession": "0001321655-26-000048",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1321655/000132165526000048/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 2313411000.0,
+   "year_ago": 1181092000.0,
+   "growth_pct": 95.9,
+   "by_segment": [
+    {
+     "name": "Commercial",
+     "revenue": 1167871000.0,
+     "share_pct": 50.5,
+     "year_ago": 548416000.0,
+     "growth_pct": 113.0
+    },
+    {
+     "name": "Government",
+     "revenue": 1145540000.0,
+     "share_pct": 49.5,
+     "year_ago": 632676000.0,
+     "growth_pct": 81.1
+    }
+   ],
+   "by_region": [
+    {
+     "name": "United States",
+     "revenue": 1937189000.0,
+     "share_pct": 83.7,
+     "year_ago": 882571000.0,
+     "growth_pct": 119.5
+    },
+    {
+     "name": "Rest of world",
+     "revenue": 376222000.0,
+     "share_pct": 16.3,
+     "year_ago": 298521000.0,
+     "growth_pct": 26.0
+    }
+   ]
+  },
+  "CRWV": {
+   "symbol": "CRWV",
+   "form": "10-Q",
+   "filed": "2026-11-12",
+   "accession": "0001769628-26-000465",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000465/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 3661000000.0,
+   "year_ago": 1365000000.0,
+   "growth_pct": 168.2,
+   "by_region": [
+    {
+     "name": "United States",
+     "revenue": 3437000000.0,
+     "share_pct": 93.9,
+     "year_ago": 1281000000.0,
+     "growth_pct": 168.3
+    },
+    {
+     "name": "All other countries",
+     "revenue": 224000000.0,
+     "share_pct": 6.1,
+     "year_ago": 84000000.0,
+     "growth_pct": 166.7
+    }
+   ]
+  },
+  "MSTR": {
+   "symbol": "MSTR",
+   "form": "10-Q",
+   "filed": "2026-11-02",
+   "accession": "0001050446-26-000060",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1050446/000105044626000060/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 125427000.0,
+   "year_ago": 128691000.0,
+   "growth_pct": -2.5,
+   "by_region": [
+    {
+     "name": "U.S.",
+     "revenue": 71295000.0,
+     "share_pct": 56.8,
+     "year_ago": 74571000.0,
+     "growth_pct": -4.4
+    },
+    {
+     "name": "EMEA",
+     "revenue": 42959000.0,
+     "share_pct": 34.3,
+     "year_ago": 42257000.0,
+     "growth_pct": 1.7
+    },
+    {
+     "name": "Other Regions",
+     "revenue": 11173000.0,
+     "share_pct": 8.9,
+     "year_ago": 11863000.0,
+     "growth_pct": -5.8
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Total product licenses and subscription services",
+     "revenue": 72419000.0,
+     "share_pct": 57.7,
+     "year_ago": 63345000.0,
+     "growth_pct": 14.3
+    },
+    {
+     "name": "Subscription services",
+     "revenue": 68590000.0,
+     "share_pct": 54.7,
+     "year_ago": 45972000.0,
+     "growth_pct": 49.2
+    },
+    {
+     "name": "Product support",
+     "revenue": 37681000.0,
+     "share_pct": 30.0,
+     "year_ago": 51118000.0,
+     "growth_pct": -26.3
+    },
+    {
+     "name": "Other services",
+     "revenue": 15327000.0,
+     "share_pct": 12.2,
+     "year_ago": 14228000.0,
+     "growth_pct": 7.7
+    },
+    {
+     "name": "Product licenses",
+     "revenue": 3829000.0,
+     "share_pct": 3.1,
+     "year_ago": 17373000.0,
+     "growth_pct": -78.0
+    }
+   ]
+  },
+  "AVGO": {
+   "symbol": "AVGO",
+   "form": "10-K",
+   "filed": "2026-12-16",
+   "accession": "0001730168-26-000094",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/",
+   "period_start": "2025-11-03",
+   "period_end": "2026-11-01",
+   "months": 12,
+   "currency": "USD",
+   "revenue": 106531000000.0,
+   "year_ago": 63887000000.0,
+   "growth_pct": 66.7,
+   "by_segment": [
+    {
+     "name": "Semiconductor Solutions",
+     "revenue": 74897000000.0,
+     "share_pct": 70.3,
+     "year_ago": 36858000000.0,
+     "growth_pct": 103.2
+    },
+    {
+     "name": "Infrastructure Software",
+     "revenue": 31634000000.0,
+     "share_pct": 29.7,
+     "year_ago": 27029000000.0,
+     "growth_pct": 17.0
+    }
+   ],
+   "by_region": [
+    {
+     "name": "Asia Pacific",
+     "revenue": 73795000000.0,
+     "share_pct": 69.3,
+     "year_ago": 35896000000.0,
+     "growth_pct": 105.6
+    },
+    {
+     "name": "Other",
+     "revenue": 25924000000.0,
+     "share_pct": 24.3,
+     "year_ago": 18979000000.0,
+     "growth_pct": 36.6
+    },
+    {
+     "name": "Taiwan",
+     "revenue": 25793000000.0,
+     "share_pct": 24.2,
+     "year_ago": 6451000000.0,
+     "growth_pct": 299.8
+    },
+    {
+     "name": "Singapore",
+     "revenue": 21895000000.0,
+     "share_pct": 20.6,
+     "year_ago": 10796000000.0,
+     "growth_pct": 102.8
+    },
+    {
+     "name": "Americas",
+     "revenue": 20981000000.0,
+     "share_pct": 19.7,
+     "year_ago": 18939000000.0,
+     "growth_pct": 10.8
+    },
+    {
+     "name": "United States",
+     "revenue": 18449000000.0,
+     "share_pct": 17.3,
+     "year_ago": 16506000000.0,
+     "growth_pct": 11.8
+    },
+    {
+     "name": "China (including Hong Kong)",
+     "revenue": 14470000000.0,
+     "share_pct": 13.6,
+     "year_ago": 11155000000.0,
+     "growth_pct": 29.7
+    },
+    {
+     "name": "Europe, the Middle East and Africa",
+     "revenue": 11755000000.0,
+     "share_pct": 11.0,
+     "year_ago": 9052000000.0,
+     "growth_pct": 29.9
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Products",
+     "revenue": 85483000000.0,
+     "share_pct": 80.2,
+     "year_ago": 44847000000.0,
+     "growth_pct": 90.6
+    },
+    {
+     "name": "Subscriptions and services",
+     "revenue": 21048000000.0,
+     "share_pct": 19.8,
+     "year_ago": 19040000000.0,
+     "growth_pct": 10.5
+    }
+   ]
+  },
+  "TSM": {
+   "symbol": "TSM",
+   "form": "20-F",
+   "filed": "2026-04-16",
+   "accession": "0001628280-26-025362",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/",
+   "period_start": "2025-01-01",
+   "period_end": "2025-12-31",
+   "months": 12,
+   "currency": "TWD",
+   "revenue": 3809054300000.0,
+   "year_ago": 2894307700000.0,
+   "growth_pct": 31.6,
+   "by_region": [
+    {
+     "name": "United States",
+     "revenue": 2834692100000.0,
+     "share_pct": 74.4,
+     "year_ago": 1992280400000.0,
+     "growth_pct": 42.3
+    },
+    {
+     "name": "China",
+     "revenue": 327502800000.0,
+     "share_pct": 8.6,
+     "year_ago": 331673300000.0,
+     "growth_pct": -1.3
+    },
+    {
+     "name": "Taiwan",
+     "revenue": 299445800000.0,
+     "share_pct": 7.9,
+     "year_ago": 270413500000.0,
+     "growth_pct": 10.7
+    },
+    {
+     "name": "Japan",
+     "revenue": 150427900000.0,
+     "share_pct": 3.9,
+     "year_ago": 144239900000.0,
+     "growth_pct": 4.3
+    },
+    {
+     "name": "Europe, the Middle East and Africa",
+     "revenue": 126584100000.0,
+     "share_pct": 3.3,
+     "year_ago": 102760900000.0,
+     "growth_pct": 23.2
+    },
+    {
+     "name": "Others",
+     "revenue": 70401600000.0,
+     "share_pct": 1.8,
+     "year_ago": 52939700000.0,
+     "growth_pct": 33.0
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Wafer",
+     "revenue": 3272553500000.0,
+     "share_pct": 85.9,
+     "year_ago": 2514461300000.0,
+     "growth_pct": 30.1
+    },
+    {
+     "name": "Others",
+     "revenue": 536500800000.0,
+     "share_pct": 14.1,
+     "year_ago": 379846400000.0,
+     "growth_pct": 41.2
+    }
+   ],
+   "by_market": [
+    {
+     "name": "High Performance Computing",
+     "revenue": 2192931000000.0,
+     "share_pct": 57.6,
+     "year_ago": 1476890600000.0,
+     "growth_pct": 48.5
+    },
+    {
+     "name": "Smartphone",
+     "revenue": 1110816400000.0,
+     "share_pct": 29.2,
+     "year_ago": 1005130500000.0,
+     "growth_pct": 10.5
+    },
+    {
+     "name": "Internet of Things",
+     "revenue": 191046800000.0,
+     "share_pct": 5.0,
+     "year_ago": 165516200000.0,
+     "growth_pct": 15.4
+    },
+    {
+     "name": "Automotive",
+     "revenue": 186667000000.0,
+     "share_pct": 4.9,
+     "year_ago": 139323100000.0,
+     "growth_pct": 34.0
+    },
+    {
+     "name": "Others",
+     "revenue": 79596600000.0,
+     "share_pct": 2.1,
+     "year_ago": 59486900000.0,
+     "growth_pct": 33.8
+    },
+    {
+     "name": "Digital Consumer Electronics",
+     "revenue": 47996500000.0,
+     "share_pct": 1.3,
+     "year_ago": 47960400000.0,
+     "growth_pct": 0.1
+    }
+   ]
+  },
+  "MRVL": {
+   "symbol": "MRVL",
+   "form": "10-Q",
+   "filed": "2026-12-01",
+   "accession": "0001835632-26-000034",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/",
+   "period_start": "2026-08-02",
+   "period_end": "2026-10-31",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 3155200000.0,
+   "year_ago": 2074500000.0,
+   "growth_pct": 52.1,
+   "by_region": [
+    {
+     "name": "China",
+     "revenue": 1355100000.0,
+     "share_pct": 42.9,
+     "year_ago": 838700000.0,
+     "growth_pct": 61.6
+    },
+    {
+     "name": "Taiwan",
+     "revenue": 606200000.0,
+     "share_pct": 19.2,
+     "year_ago": 318900000.0,
+     "growth_pct": 90.1
+    },
+    {
+     "name": "Other",
+     "revenue": 534700000.0,
+     "share_pct": 16.9,
+     "year_ago": 437300000.0,
+     "growth_pct": 22.3
+    },
+    {
+     "name": "Singapore",
+     "revenue": 433700000.0,
+     "share_pct": 13.7,
+     "year_ago": 185300000.0,
+     "growth_pct": 134.1
+    },
+    {
+     "name": "United States",
+     "revenue": 225500000.0,
+     "share_pct": 7.1,
+     "year_ago": 294300000.0,
+     "growth_pct": -23.4
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Data center",
+     "revenue": 2650400000.0,
+     "share_pct": 84.0,
+     "year_ago": 1517900000.0,
+     "growth_pct": 74.6
+    },
+    {
+     "name": "Communications and other",
+     "revenue": 504800000.0,
+     "share_pct": 16.0,
+     "year_ago": 556600000.0,
+     "growth_pct": -9.3
+    }
+   ]
+  },
+  "ORCL": {
+   "symbol": "ORCL",
+   "form": "10-Q",
+   "filed": "2026-12-15",
+   "accession": "0001193125-26-497485",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/",
+   "period_start": "2026-09-01",
+   "period_end": "2026-11-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 22089000000.0,
+   "year_ago": 16058000000.0,
+   "growth_pct": 37.6,
+   "by_segment": [
+    {
+     "name": "Cloud and Software",
+     "revenue": 19965000000.0,
+     "share_pct": 90.4,
+     "year_ago": 13854000000.0,
+     "growth_pct": 44.1
+    },
+    {
+     "name": "Services",
+     "revenue": 1401000000.0,
+     "share_pct": 6.3,
+     "year_ago": 1428000000.0,
+     "growth_pct": -1.9
+    },
+    {
+     "name": "Hardware",
+     "revenue": 723000000.0,
+     "share_pct": 3.3,
+     "year_ago": 776000000.0,
+     "growth_pct": -6.8
+    }
+   ],
+   "by_region": [
+    {
+     "name": "Americas",
+     "revenue": 16372000000.0,
+     "share_pct": 74.1,
+     "year_ago": 10467000000.0,
+     "growth_pct": 56.4
+    },
+    {
+     "name": "EMEA",
+     "revenue": 3791000000.0,
+     "share_pct": 17.2,
+     "year_ago": 3760000000.0,
+     "growth_pct": 0.8
+    },
+    {
+     "name": "Asia Pacific",
+     "revenue": 1926000000.0,
+     "share_pct": 8.7,
+     "year_ago": 1831000000.0,
+     "growth_pct": 5.2
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Cloud Revenues",
+     "revenue": 14328000000.0,
+     "share_pct": 64.9,
+     "year_ago": 7977000000.0,
+     "growth_pct": 79.6
+    },
+    {
+     "name": "Cloud Infrastructure",
+     "revenue": 10037000000.0,
+     "share_pct": 45.4,
+     "year_ago": 4079000000.0,
+     "growth_pct": 146.1
+    },
+    {
+     "name": "Software Revenues",
+     "revenue": 5637000000.0,
+     "share_pct": 25.5,
+     "year_ago": 5877000000.0,
+     "growth_pct": -4.1
+    },
+    {
+     "name": "Software Support",
+     "revenue": 4844000000.0,
+     "share_pct": 21.9,
+     "year_ago": 4938000000.0,
+     "growth_pct": -1.9
+    },
+    {
+     "name": "Cloud Applications",
+     "revenue": 4291000000.0,
+     "share_pct": 19.4,
+     "year_ago": 3898000000.0,
+     "growth_pct": 10.1
+    },
+    {
+     "name": "Software License",
+     "revenue": 793000000.0,
+     "share_pct": 3.6,
+     "year_ago": 939000000.0,
+     "growth_pct": -15.5
+    }
+   ]
+  },
+  "LITE": {
+   "symbol": "LITE",
+   "form": "10-Q",
+   "filed": "2026-11-03",
+   "accession": "0001628280-26-069615",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1633978/000162828026069615/",
+   "period_start": "2026-06-28",
+   "period_end": "2026-09-26",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 1262600000.0,
+   "year_ago": 533800000.0,
+   "growth_pct": 136.5,
+   "by_segment": [
+    {
+     "name": "Components",
+     "revenue": 754200000.0,
+     "share_pct": 59.7,
+     "year_ago": 379200000.0,
+     "growth_pct": 98.9
+    },
+    {
+     "name": "Systems",
+     "revenue": 508400000.0,
+     "share_pct": 40.3,
+     "year_ago": 154600000.0,
+     "growth_pct": 228.8
+    }
+   ],
+   "by_region": [
+    {
+     "name": "Asia-Pacific",
+     "revenue": 685500000.0,
+     "share_pct": 54.3,
+     "year_ago": 321700000.0,
+     "growth_pct": 113.1
+    },
+    {
+     "name": "Americas",
+     "revenue": 529300000.0,
+     "share_pct": 41.9,
+     "year_ago": 175900000.0,
+     "growth_pct": 200.9
+    },
+    {
+     "name": "United States",
+     "revenue": 297400000.0,
+     "share_pct": 23.6,
+     "year_ago": 93700000.0,
+     "growth_pct": 217.4
+    },
+    {
+     "name": "Mexico",
+     "revenue": 230800000.0,
+     "share_pct": 18.3,
+     "year_ago": 73600000.0,
+     "growth_pct": 213.6
+    },
+    {
+     "name": "Thailand",
+     "revenue": 227500000.0,
+     "share_pct": 18.0,
+     "year_ago": 109100000.0,
+     "growth_pct": 108.5
+    },
+    {
+     "name": "Hong Kong",
+     "revenue": 187100000.0,
+     "share_pct": 14.8,
+     "year_ago": 92900000.0,
+     "growth_pct": 101.4
+    },
+    {
+     "name": "China",
+     "revenue": 162000000.0,
+     "share_pct": 12.8,
+     "year_ago": 49300000.0,
+     "growth_pct": 228.6
+    },
+    {
+     "name": "Other Asia-Pacific",
+     "revenue": 69900000.0,
+     "share_pct": 5.5,
+     "year_ago": 49400000.0,
+     "growth_pct": 41.5
+    },
+    {
+     "name": "EMEA",
+     "revenue": 47800000.0,
+     "share_pct": 3.8,
+     "year_ago": 36200000.0,
+     "growth_pct": 32.0
+    },
+    {
+     "name": "Japan",
+     "revenue": 39000000.0,
+     "share_pct": 3.1,
+     "year_ago": 21000000.0,
+     "growth_pct": 85.7
+    },
+    {
+     "name": "Other Americas",
+     "revenue": 1100000.0,
+     "share_pct": 0.1,
+     "year_ago": 8600000.0,
+     "growth_pct": -87.2
+    }
+   ]
+  },
+  "COHR": {
+   "symbol": "COHR",
+   "form": "10-Q",
+   "filed": "2026-11-04",
+   "accession": "0000820318-26-000023",
+   "filing": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000023/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 2370324000.0,
+   "year_ago": 1581378000.0,
+   "growth_pct": 49.9,
+   "by_segment": [
+    {
+     "name": "Datacenter & Communications",
+     "revenue": 1951725000.0,
+     "share_pct": 82.3,
+     "year_ago": 1090000000.0,
+     "growth_pct": 79.1
+    },
+    {
+     "name": "Industrial",
+     "revenue": 418599000.0,
+     "share_pct": 17.7,
+     "year_ago": 491378000.0,
+     "growth_pct": -14.8
+    }
+   ],
+   "by_region": [
+    {
+     "name": "North America",
+     "revenue": 1593865000.0,
+     "share_pct": 67.2,
+     "year_ago": 1002164000.0,
+     "growth_pct": 59.0
+    },
+    {
+     "name": "China",
+     "revenue": 305075000.0,
+     "share_pct": 12.9,
+     "year_ago": 177669000.0,
+     "growth_pct": 71.7
+    },
+    {
+     "name": "Europe",
+     "revenue": 269711000.0,
+     "share_pct": 11.4,
+     "year_ago": 191699000.0,
+     "growth_pct": 40.7
+    },
+    {
+     "name": "Rest of World",
+     "revenue": 113400000.0,
+     "share_pct": 4.8,
+     "year_ago": 93522000.0,
+     "growth_pct": 21.3
+    },
+    {
+     "name": "Japan",
+     "revenue": 88273000.0,
+     "share_pct": 3.7,
+     "year_ago": 116324000.0,
+     "growth_pct": -24.1
+    }
+   ]
+  },
+  "GEV": {
+   "symbol": "GEV",
+   "form": "10-Q",
+   "filed": "2026-10-28",
+   "accession": "0001996810-26-000163",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 12642000000.0,
+   "year_ago": 9969000000.0,
+   "growth_pct": 26.8,
+   "by_segment": [
+    {
+     "name": "Power",
+     "revenue": 6067000000.0,
+     "share_pct": 48.0,
+     "year_ago": 4863000000.0,
+     "growth_pct": 24.8
+    },
+    {
+     "name": "Electrification",
+     "revenue": 3862000000.0,
+     "share_pct": 30.5,
+     "year_ago": 2565000000.0,
+     "growth_pct": 50.6
+    },
+    {
+     "name": "Wind",
+     "revenue": 2741000000.0,
+     "share_pct": 21.7,
+     "year_ago": 2647000000.0,
+     "growth_pct": 3.6
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Equipment",
+     "revenue": 8340000000.0,
+     "share_pct": 66.0,
+     "year_ago": 5880000000.0,
+     "growth_pct": 41.8
+    },
+    {
+     "name": "Services",
+     "revenue": 4302000000.0,
+     "share_pct": 34.0,
+     "year_ago": 4089000000.0,
+     "growth_pct": 5.2
+    }
+   ]
+  },
+  "CEG": {
+   "symbol": "CEG",
+   "form": "10-Q",
+   "filed": "2026-11-09",
+   "accession": "0001868275-26-000119",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000119/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 9550000000.0,
+   "year_ago": 6570000000.0,
+   "growth_pct": 45.4,
+   "by_segment": [
+    {
+     "name": "Calpine",
+     "revenue": 3384000000.0,
+     "share_pct": 35.4,
+     "year_ago": 0.0,
+     "growth_pct": null
+    },
+    {
+     "name": "Mid-Atlantic",
+     "revenue": 1877000000.0,
+     "share_pct": 19.7,
+     "year_ago": 1763000000.0,
+     "growth_pct": 6.5
+    },
+    {
+     "name": "Midwest",
+     "revenue": 1562000000.0,
+     "share_pct": 16.4,
+     "year_ago": 1390000000.0,
+     "growth_pct": 12.4
+    },
+    {
+     "name": "Other Power Regions",
+     "revenue": 1099000000.0,
+     "share_pct": 11.5,
+     "year_ago": 1543000000.0,
+     "growth_pct": -28.8
+    },
+    {
+     "name": "ERCOT",
+     "revenue": 592000000.0,
+     "share_pct": 6.2,
+     "year_ago": 628000000.0,
+     "growth_pct": -5.7
+    },
+    {
+     "name": "New York",
+     "revenue": 569000000.0,
+     "share_pct": 6.0,
+     "year_ago": 558000000.0,
+     "growth_pct": 2.0
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Total power revenues",
+     "revenue": 6293000000.0,
+     "share_pct": 65.9,
+     "year_ago": 5353000000.0,
+     "growth_pct": 17.6
+    },
+    {
+     "name": "Gas revenues",
+     "revenue": 322000000.0,
+     "share_pct": 3.4,
+     "year_ago": 256000000.0,
+     "growth_pct": 25.8
+    },
+    {
+     "name": "Other revenues",
+     "revenue": 161000000.0,
+     "share_pct": 1.7,
+     "year_ago": 94000000.0,
+     "growth_pct": 71.3
+    }
+   ]
+  },
+  "VST": {
+   "symbol": "VST",
+   "form": "10-Q",
+   "filed": "2026-11-09",
+   "accession": "0001692819-26-000025",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000025/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 6347000000.0,
+   "year_ago": 4971000000.0,
+   "growth_pct": 27.7,
+   "by_segment": [
+    {
+     "name": "Retail",
+     "revenue": 4814000000.0,
+     "share_pct": 75.8,
+     "year_ago": 4139000000.0,
+     "growth_pct": 16.3
+    },
+    {
+     "name": "Texas",
+     "revenue": 2855000000.0,
+     "share_pct": 45.0,
+     "year_ago": 1799000000.0,
+     "growth_pct": 58.7
+    },
+    {
+     "name": "East",
+     "revenue": 1830000000.0,
+     "share_pct": 28.8,
+     "year_ago": 1750000000.0,
+     "growth_pct": 4.6
+    },
+    {
+     "name": "West",
+     "revenue": 133000000.0,
+     "share_pct": 2.1,
+     "year_ago": 165000000.0,
+     "growth_pct": -19.4
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Retail energy charge in ERCOT",
+     "revenue": 3007000000.0,
+     "share_pct": 47.4,
+     "year_ago": 2698000000.0,
+     "growth_pct": 11.5
+    },
+    {
+     "name": "Retail energy charge in Northeast/Midwest",
+     "revenue": 1331000000.0,
+     "share_pct": 21.0,
+     "year_ago": 1054000000.0,
+     "growth_pct": 26.3
+    },
+    {
+     "name": "Wholesale generation revenue from ISO/RTO",
+     "revenue": 1226000000.0,
+     "share_pct": 19.3,
+     "year_ago": 683000000.0,
+     "growth_pct": 79.5
+    },
+    {
+     "name": "Revenue from other wholesale contracts",
+     "revenue": 281000000.0,
+     "share_pct": 4.4,
+     "year_ago": 264000000.0,
+     "growth_pct": 6.4
+    },
+    {
+     "name": "Capacity revenue from ISO/RTO",
+     "revenue": 147000000.0,
+     "share_pct": 2.3,
+     "year_ago": 79000000.0,
+     "growth_pct": 86.1
+    }
+   ]
+  },
+  "COIN": {
+   "symbol": "COIN",
+   "form": "10-Q",
+   "filed": "2026-10-29",
+   "accession": "0001679788-26-000122",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000122/",
+   "period_start": "2026-07-01",
+   "period_end": "2026-09-30",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 1215582000.0,
+   "year_ago": 1868693000.0,
+   "growth_pct": -35.0,
+   "by_region": [
+    {
+     "name": "U.S.",
+     "revenue": 1016128000.0,
+     "share_pct": 83.6,
+     "year_ago": 1518794000.0,
+     "growth_pct": -33.1
+    },
+    {
+     "name": "International",
+     "revenue": 199454000.0,
+     "share_pct": 16.4,
+     "year_ago": 349899000.0,
+     "growth_pct": -43.0
+    }
+   ],
+   "by_product": [
+    {
+     "name": "Transaction revenue",
+     "revenue": 590224000.0,
+     "share_pct": 48.6,
+     "year_ago": 1046260000.0,
+     "growth_pct": -43.6
+    },
+    {
+     "name": "Subscription and services revenue",
+     "revenue": 570238000.0,
+     "share_pct": 46.9,
+     "year_ago": 716597000.0,
+     "growth_pct": -20.4
+    },
+    {
+     "name": "Consumer, net",
+     "revenue": 450112000.0,
+     "share_pct": 37.0,
+     "year_ago": 843544000.0,
+     "growth_pct": -46.6
+    },
+    {
+     "name": "Stablecoin revenue",
+     "revenue": 306905000.0,
+     "share_pct": 25.2,
+     "year_ago": 324534000.0,
+     "growth_pct": -5.4
+    },
+    {
+     "name": "Other subscription and services revenue",
+     "revenue": 109035000.0,
+     "share_pct": 9.0,
+     "year_ago": 142658000.0,
+     "growth_pct": -23.6
+    },
+    {
+     "name": "Institutional, net",
+     "revenue": 91650000.0,
+     "share_pct": 7.5,
+     "year_ago": 135009000.0,
+     "growth_pct": -32.1
+    },
+    {
+     "name": "Blockchain rewards",
+     "revenue": 85738000.0,
+     "share_pct": 7.1,
+     "year_ago": 184647000.0,
+     "growth_pct": -53.6
+    },
+    {
+     "name": "Other transaction revenue",
+     "revenue": 48462000.0,
+     "share_pct": 4.0,
+     "year_ago": 67707000.0,
+     "growth_pct": -28.4
+    }
+   ]
+  },
+  "APLD": {
+   "symbol": "APLD",
+   "form": "10-Q",
+   "filed": "2026-10-07",
+   "accession": "0001144879-26-000059",
+   "filing": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/",
+   "period_start": "2026-06-01",
+   "period_end": "2026-08-31",
+   "months": 3,
+   "currency": "USD",
+   "revenue": 341875000.0,
+   "year_ago": 80934000.0,
+   "growth_pct": 322.4,
+   "by_segment": [
+    {
+     "name": "HPC Hosting Business",
+     "revenue": 262638000.0,
+     "share_pct": 76.8,
+     "year_ago": 26296000.0,
+     "growth_pct": 898.8
+    },
+    {
+     "name": "Data Center Hosting Business",
+     "revenue": 37755000.0,
+     "share_pct": 11.0,
+     "year_ago": 37921000.0,
+     "growth_pct": -0.4
+    }
+   ]
+  }
+ },
+ "missing": [
+  "ANT",
+  "SKHY"
+ ]
+}

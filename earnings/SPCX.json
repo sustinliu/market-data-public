@@ -1,7 +1,7 @@
 {
  "symbol": "SPCX",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-24 08:24",
+ "pulled_at_vancouver": "2026-12-24 19:08",
  "dates": [
   {
    "Earnings Date": "2027-02-09T21:00:00.000Z",
@@ -101,12 +101,12 @@
   },
   {
    "period": "+1y",
-   "avg": 183182968740,
+   "avg": 185574603700,
    "low": 71745000000,
    "high": 290061000000,
-   "numberOfAnalysts": 41,
+   "numberOfAnalysts": 40,
    "yearAgoRevenue": 49184824080.0,
-   "growth": 2.7244,
+   "growth": 2.7729998,
    "currency": "USD"
   }
  ],

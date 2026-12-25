@@ -1,10 +1,16 @@
 {
- "published_from_pull_vancouver": "2026-12-24 18:32",
- "published_from_pull_utc": "2026-12-25T01:32:28+00:00",
+ "published_from_pull_vancouver": "2026-12-24 19:05",
+ "published_from_pull_utc": "2026-12-25T02:05:57+00:00",
  "files": [
   "latest.json",
   "indicators/latest.json",
   "news/latest.json",
+  "economy/latest.json",
+  "analysts/latest.json",
+  "ratios/latest.json",
+  "segments/latest.json",
+  "calendar/latest.json",
+  "dividends_splits/latest.json",
   "earnings/ (26 files)",
   "options/ (42 files, 2026-12-24)",
   "intraday/ (60 files, 2026-12-24)",

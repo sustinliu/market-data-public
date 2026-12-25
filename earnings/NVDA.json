@@ -1,7 +1,7 @@
 {
  "symbol": "NVDA",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-24 08:24",
+ "pulled_at_vancouver": "2026-12-24 19:08",
  "dates": [
   {
    "Earnings Date": "2027-02-24T21:00:00.000Z",
@@ -79,45 +79,45 @@
  "eps_estimate": [
   {
    "period": "0q",
-   "avg": 2.86706,
+   "avg": 2.87212,
    "low": 2.54,
    "high": 3.11,
    "yearAgoEps": 1.62,
-   "numberOfAnalysts": 43,
-   "growth": 0.7698,
+   "numberOfAnalysts": 44,
+   "growth": 0.7729,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1q",
-   "avg": 3.29979,
+   "avg": 3.30564,
    "low": 2.76,
    "high": 3.63,
    "yearAgoEps": 1.87,
-   "numberOfAnalysts": 40,
-   "growth": 0.7646,
+   "numberOfAnalysts": 41,
+   "growth": 0.76769996,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "0y",
-   "avg": 9.64922,
+   "avg": 9.65313,
    "low": 9.31,
    "high": 10.1,
    "yearAgoEps": 4.77,
-   "numberOfAnalysts": 53,
-   "growth": 1.0229,
+   "numberOfAnalysts": 54,
+   "growth": 1.0237,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1y",
-   "avg": 16.62243,
+   "avg": 16.64063,
    "low": 12.27,
    "high": 18.785,
-   "yearAgoEps": 9.64922,
-   "numberOfAnalysts": 56,
-   "growth": 0.72269994,
+   "yearAgoEps": 9.65313,
+   "numberOfAnalysts": 57,
+   "growth": 0.7239,
    "currency": "USD",
    "methodology": "normalized"
   }
@@ -167,9 +167,9 @@
  "eps_trend": [
   {
    "period": "0q",
-   "current": 2.86706,
-   "7daysAgo": 2.86961,
-   "30daysAgo": 2.7613,
+   "current": 2.87212,
+   "7daysAgo": 2.86706,
+   "30daysAgo": 2.88028,
    "60daysAgo": 2.74622,
    "90daysAgo": 2.74295,
    "currency": "USD",
@@ -177,9 +177,9 @@
   },
   {
    "period": "+1q",
-   "current": 3.29979,
-   "7daysAgo": 3.30379,
-   "30daysAgo": 3.20634,
+   "current": 3.30564,
+   "7daysAgo": 3.29979,
+   "30daysAgo": 3.33106,
    "60daysAgo": 3.20003,
    "90daysAgo": 3.17003,
    "currency": "USD",
@@ -187,9 +187,9 @@
   },
   {
    "period": "0y",
-   "current": 9.64922,
-   "7daysAgo": 9.65568,
-   "30daysAgo": 9.34836,
+   "current": 9.65313,
+   "7daysAgo": 9.64922,
+   "30daysAgo": 9.65289,
    "60daysAgo": 9.31242,
    "90daysAgo": 9.30713,
    "currency": "USD",
@@ -197,9 +197,9 @@
   },
   {
    "period": "+1y",
-   "current": 16.62243,
-   "7daysAgo": 16.65307,
-   "30daysAgo": 15.83513,
+   "current": 16.64063,
+   "7daysAgo": 16.62243,
+   "30daysAgo": 16.68292,
    "60daysAgo": 15.9146,
    "90daysAgo": 15.68263,
    "currency": "USD",
@@ -249,7 +249,7 @@
   "Is Earnings Date Estimate": true,
   "Earnings High": 3.11,
   "Earnings Low": 2.54,
-  "Earnings Average": 2.86706,
+  "Earnings Average": 2.87212,
   "Revenue High": 138004000000,
   "Revenue Low": 116668000000,
   "Revenue Average": 130445035360

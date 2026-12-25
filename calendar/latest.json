@@ -1,0 +1,354 @@
+{
+ "pulled_at_vancouver": "2026-12-24 19:08",
+ "source": "Yahoo (yfinance); holidays from NYSE",
+ "notes": "Dates move. `date_is_estimate` true means the company has not confirmed the date. Revenue estimates for TSM and SKHY are in their home currency.",
+ "earnings": [
+  {
+   "symbol": "APLD",
+   "date": "2027-01-07",
+   "date_is_estimate": false,
+   "time": "after the close",
+   "eps_estimate": -0.2224,
+   "revenue_estimate": 165194460.0
+  },
+  {
+   "symbol": "TSM",
+   "date": "2027-01-14",
+   "date_is_estimate": false,
+   "time": "before the open",
+   "eps_estimate": 5.1641,
+   "revenue_estimate": 1711868195920.0
+  },
+  {
+   "symbol": "TSLA",
+   "date": "2027-01-27",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 0.5039,
+   "revenue_estimate": 29129106770.0
+  },
+  {
+   "symbol": "SKHY",
+   "date": "2027-01-27",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 8.9513,
+   "revenue_estimate": 129961435120000.0
+  },
+  {
+   "symbol": "GEV",
+   "date": "2027-01-27",
+   "date_is_estimate": false,
+   "time": "before the open",
+   "eps_estimate": 7.018,
+   "revenue_estimate": 14030985080.0
+  },
+  {
+   "symbol": "PLTR",
+   "date": "2027-02-01",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 0.5229,
+   "revenue_estimate": 2673354110.0
+  },
+  {
+   "symbol": "AMD",
+   "date": "2027-02-02",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 2.9376,
+   "revenue_estimate": 17056738549.0
+  },
+  {
+   "symbol": "LITE",
+   "date": "2027-02-02",
+   "date_is_estimate": true,
+   "time": "before the open",
+   "eps_estimate": 6.0375,
+   "revenue_estimate": 1602640780.0
+  },
+  {
+   "symbol": "COHR",
+   "date": "2027-02-03",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 2.4033,
+   "revenue_estimate": 2653813360.0
+  },
+  {
+   "symbol": "IREN",
+   "date": "2027-02-04",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": -1.315,
+   "revenue_estimate": 284601290.0
+  },
+  {
+   "symbol": "BE",
+   "date": "2027-02-04",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 1.1176,
+   "revenue_estimate": 1462074060.0
+  },
+  {
+   "symbol": "MSTR",
+   "date": "2027-02-04",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": -0.94,
+   "revenue_estimate": 128283610.0
+  },
+  {
+   "symbol": "SPCX",
+   "date": "2027-02-09",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 0.3616,
+   "revenue_estimate": 22784265020.0
+  },
+  {
+   "symbol": "SNDK",
+   "date": "2027-02-10",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 7.1233,
+   "revenue_estimate": 12468370610.0
+  },
+  {
+   "symbol": "NBIS",
+   "date": "2027-02-11",
+   "date_is_estimate": true,
+   "time": "before the open",
+   "eps_estimate": -0.86,
+   "revenue_estimate": 1204957290.0
+  },
+  {
+   "symbol": "COIN",
+   "date": "2027-02-11",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": -0.107,
+   "revenue_estimate": 1276962560.0
+  },
+  {
+   "symbol": "NVDA",
+   "date": "2027-02-24",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 2.8721,
+   "revenue_estimate": 130445035360.0
+  },
+  {
+   "symbol": "CEG",
+   "date": "2027-02-24",
+   "date_is_estimate": true,
+   "time": "before the open",
+   "eps_estimate": 2.39,
+   "revenue_estimate": 8860769540.0
+  },
+  {
+   "symbol": "EOSE",
+   "date": "2027-02-25",
+   "date_is_estimate": true,
+   "time": "before the open",
+   "eps_estimate": -0.1351,
+   "revenue_estimate": 98347600.0
+  },
+  {
+   "symbol": "CRWV",
+   "date": "2027-02-25",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": -0.5701,
+   "revenue_estimate": 4844690590.0
+  },
+  {
+   "symbol": "VST",
+   "date": "2027-02-25",
+   "date_is_estimate": true,
+   "time": "before the open",
+   "eps_estimate": 2.072,
+   "revenue_estimate": 5327648540.0
+  },
+  {
+   "symbol": "AVGO",
+   "date": "2027-03-03",
+   "date_is_estimate": false,
+   "time": "after the close",
+   "eps_estimate": 3.8282,
+   "revenue_estimate": 38800472370.0
+  },
+  {
+   "symbol": "MRVL",
+   "date": "2027-03-04",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 1.4723,
+   "revenue_estimate": 3895483880.0
+  },
+  {
+   "symbol": "ORCL",
+   "date": "2027-03-11",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 2.0695,
+   "revenue_estimate": 23833286250.0
+  },
+  {
+   "symbol": "MU",
+   "date": "2027-03-24",
+   "date_is_estimate": true,
+   "time": "after the close",
+   "eps_estimate": 43.5917,
+   "revenue_estimate": 68548971780.0
+  }
+ ],
+ "no_earnings_date_yet": [
+  "ANT"
+ ],
+ "dividends": [
+  {
+   "symbol": "MU",
+   "ex_date": "2026-10-14",
+   "pay_date": "2027-01-13"
+  },
+  {
+   "symbol": "AVGO",
+   "ex_date": "2026-12-21",
+   "pay_date": "2026-12-31"
+  },
+  {
+   "symbol": "VST",
+   "ex_date": "2026-12-22",
+   "pay_date": "2026-12-31"
+  },
+  {
+   "symbol": "MRVL",
+   "ex_date": "2027-01-08",
+   "pay_date": "2027-01-28"
+  },
+  {
+   "symbol": "ORCL",
+   "ex_date": "2027-01-08",
+   "pay_date": "2027-01-25"
+  },
+  {
+   "symbol": "GEV",
+   "ex_date": "2027-01-12",
+   "pay_date": "2027-02-09"
+  },
+  {
+   "symbol": "TSM",
+   "ex_date": "2027-03-11",
+   "pay_date": "2027-04-08"
+  }
+ ],
+ "splits": [],
+ "ipos": [
+  {
+   "date": "2026-12-28",
+   "symbol": "AXMVV",
+   "company": "Axiom Solutions International, Inc. Common Stock When Issued",
+   "exchange": "Nasdaq",
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2026-12-28",
+   "symbol": "FLEXV",
+   "company": "Flex Ltd. Ex Distribution When Issued Ordinary Shares",
+   "exchange": "Nasdaq",
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2026-12-29",
+   "symbol": "CBIF",
+   "company": "Manning & Napier Funds Trust",
+   "exchange": "NYSEArca",
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2026-12-29",
+   "symbol": "SPDI",
+   "company": "SP Funds Trust",
+   "exchange": null,
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2026-12-29",
+   "symbol": "SPUR",
+   "company": "SP Funds Trust",
+   "exchange": null,
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2027-01-04",
+   "symbol": "EQF",
+   "company": "Equitable Financial, Inc. (to be renamed from \u201cMountain Holding, Inc.\u201d)",
+   "exchange": "NYSE",
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2027-01-04",
+   "symbol": "TZIC",
+   "company": "Trinzic, Inc.",
+   "exchange": "NYSE",
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  }
+ ],
+ "market_holidays": [
+  {
+   "date": "2026-12-24",
+   "market": "closes 1 PM ET",
+   "why": "half day"
+  },
+  {
+   "date": "2026-12-25",
+   "market": "closed",
+   "why": "Christmas Day"
+  },
+  {
+   "date": "2027-01-01",
+   "market": "closed",
+   "why": "New Year's Day"
+  },
+  {
+   "date": "2027-01-18",
+   "market": "closed",
+   "why": "Martin Luther King Jr. Day"
+  },
+  {
+   "date": "2027-02-15",
+   "market": "closed",
+   "why": "Washington's Birthday"
+  }
+ ]
+}

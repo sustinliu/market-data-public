@@ -1,6 +1,12 @@
 {
- "pulled_at_utc": "2026-12-25T01:32:28+00:00",
- "pulled_at_vancouver": "2026-12-24 18:32",
+ "pulled_at_utc": "2026-12-25T02:05:57+00:00",
+ "pulled_at_vancouver": "2026-12-24 19:05",
+ "market": {
+  "session_today": true,
+  "open_now": false,
+  "next_session": "2026-12-28",
+  "next_session_half_day": false
+ },
  "quotes": {
   "NVDA": {
    "last": 141.83,
@@ -9,11 +15,17 @@
    "high": 143.5684,
    "low": 139.885,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 140.86,
    "bid": 140.0,
    "ask": 149.0,
    "regularMarketPrice": 141.83,
-   "name": "NVDA"
+   "check_source": "cnbc",
+   "check_last": 141.83,
+   "sources_gap_pct": 0.0,
+   "name": "NVDA",
+   "vwap": 142.2004,
+   "vwap_date": "2026-12-24"
   },
   "ANT": {
    "last": 157.05,
@@ -22,11 +34,17 @@
    "high": 161.87,
    "low": 154.52,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 157.861,
    "bid": 156.4,
    "ask": 160.35,
    "regularMarketPrice": 157.05,
-   "name": "ANT"
+   "check_source": "cnbc",
+   "check_last": 157.05,
+   "sources_gap_pct": 0.0,
+   "name": "ANT",
+   "vwap": 158.5663,
+   "vwap_date": "2026-12-24"
   },
   "NBIS": {
    "last": 95.17,
@@ -35,11 +53,17 @@
    "high": 97.6,
    "low": 94.5201,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 94.87,
    "bid": 81.7,
    "ask": 110.81,
    "regularMarketPrice": 95.17,
-   "name": "NBIS"
+   "check_source": "cnbc",
+   "check_last": 95.17,
+   "sources_gap_pct": 0.0,
+   "name": "NBIS",
+   "vwap": 96.3875,
+   "vwap_date": "2026-12-24"
   },
   "IREN": {
    "last": 13.74,
@@ -48,11 +72,17 @@
    "high": 13.96,
    "low": 12.42,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 13.66,
    "bid": 12.1,
    "ask": 13.36,
    "regularMarketPrice": 13.74,
-   "name": "IREN"
+   "check_source": "cnbc",
+   "check_last": 13.74,
+   "sources_gap_pct": 0.0,
+   "name": "IREN",
+   "vwap": 13.4953,
+   "vwap_date": "2026-12-24"
   },
   "BE": {
    "last": 212.42,
@@ -61,11 +91,17 @@
    "high": 220.74,
    "low": 211.3503,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:02+00:00",
    "postMarketPrice": 211.9,
    "bid": 212.0,
    "ask": 212.09,
    "regularMarketPrice": 212.42,
-   "name": "BE"
+   "check_source": "cnbc",
+   "check_last": 212.42,
+   "sources_gap_pct": 0.0,
+   "name": "BE",
+   "vwap": 216.8082,
+   "vwap_date": "2026-12-24"
   },
   "EOSE": {
    "last": 1.72,
@@ -74,11 +110,17 @@
    "high": 1.76,
    "low": 1.45,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 1.74,
    "bid": 1.17,
    "ask": 2.08,
    "regularMarketPrice": 1.72,
-   "name": "EOSE"
+   "check_source": "cnbc",
+   "check_last": 1.72,
+   "sources_gap_pct": 0.0,
+   "name": "EOSE",
+   "vwap": 1.6818,
+   "vwap_date": "2026-12-24"
   },
   "AMD": {
    "last": 481.1,
@@ -87,11 +129,17 @@
    "high": 492.1695,
    "low": 478.03,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 479.7,
    "bid": 486.89,
    "ask": 487.24,
    "regularMarketPrice": 481.1,
-   "name": "AMD"
+   "check_source": "cnbc",
+   "check_last": 481.1,
+   "sources_gap_pct": 0.0,
+   "name": "AMD",
+   "vwap": 486.9619,
+   "vwap_date": "2026-12-24"
   },
   "MU": {
    "last": 760.19,
@@ -100,11 +148,17 @@
    "high": 783.1237,
    "low": 755.34,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 757.34,
    "bid": 765.58,
    "ask": 815.93,
    "regularMarketPrice": 760.19,
-   "name": "MU"
+   "check_source": "cnbc",
+   "check_last": 760.19,
+   "sources_gap_pct": 0.0,
+   "name": "MU",
+   "vwap": 773.2153,
+   "vwap_date": "2026-12-24"
   },
   "SNDK": {
    "last": 87.46,
@@ -113,11 +167,17 @@
    "high": 91.51,
    "low": 86.44,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 87.33,
    "bid": 89.21,
    "ask": 88.65,
    "regularMarketPrice": 87.46,
-   "name": "SNDK"
+   "check_source": "cnbc",
+   "check_last": 87.46,
+   "sources_gap_pct": 0.0,
+   "name": "SNDK",
+   "vwap": 89.2542,
+   "vwap_date": "2026-12-24"
   },
   "TSLA": {
    "last": 393.52,
@@ -126,11 +186,17 @@
    "high": 399.41,
    "low": 393.03,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 392.14,
    "bid": 391.73,
    "ask": 396.09,
    "regularMarketPrice": 393.52,
-   "name": "TSLA"
+   "check_source": "cnbc",
+   "check_last": 393.52,
+   "sources_gap_pct": 0.0,
+   "name": "TSLA",
+   "vwap": 395.0088,
+   "vwap_date": "2026-12-24"
   },
   "SPCX": {
    "last": 155.15,
@@ -139,11 +205,17 @@
    "high": 157.2,
    "low": 154.897,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 154.9899,
    "bid": 154.28,
    "ask": 155.86,
    "regularMarketPrice": 155.15,
-   "name": "SPCX"
+   "check_source": "cnbc",
+   "check_last": 155.15,
+   "sources_gap_pct": 0.0,
+   "name": "SPCX",
+   "vwap": 156.0,
+   "vwap_date": "2026-12-24"
   },
   "PLTR": {
    "last": 208.16,
@@ -152,11 +224,17 @@
    "high": 209.55,
    "low": 206.94,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 207.41,
    "bid": 192.11,
    "ask": 225.68,
    "regularMarketPrice": 208.16,
-   "name": "PLTR"
+   "check_source": "cnbc",
+   "check_last": 208.16,
+   "sources_gap_pct": 0.0,
+   "name": "PLTR",
+   "vwap": 208.3088,
+   "vwap_date": "2026-12-24"
   },
   "CRWV": {
    "last": 57.05,
@@ -165,11 +243,17 @@
    "high": 58.08,
    "low": 54.9,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 56.6749,
    "bid": 51.8,
    "ask": 55.54,
    "regularMarketPrice": 57.05,
-   "name": "CRWV"
+   "check_source": "cnbc",
+   "check_last": 57.05,
+   "sources_gap_pct": 0.0,
+   "name": "CRWV",
+   "vwap": 57.083,
+   "vwap_date": "2026-12-24"
   },
   "MSTR": {
    "last": 65.9,
@@ -178,11 +262,17 @@
    "high": 66.325,
    "low": 62.51,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 64.98,
    "bid": 59.0,
    "ask": 64.45,
    "regularMarketPrice": 65.9,
-   "name": "MSTR"
+   "check_source": "cnbc",
+   "check_last": 65.9,
+   "sources_gap_pct": 0.0,
+   "name": "MSTR",
+   "vwap": 65.5492,
+   "vwap_date": "2026-12-24"
   },
   "AVGO": {
    "last": 398.38,
@@ -191,11 +281,17 @@
    "high": 401.18,
    "low": 396.3201,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 396.79,
    "bid": 397.8,
    "ask": 402.0,
    "regularMarketPrice": 398.38,
-   "name": "AVGO"
+   "check_source": "cnbc",
+   "check_last": 398.38,
+   "sources_gap_pct": 0.0,
+   "name": "AVGO",
+   "vwap": 399.181,
+   "vwap_date": "2026-12-24"
   },
   "TSM": {
    "last": 348.11,
@@ -204,11 +300,17 @@
    "high": 352.8093,
    "low": 346.88,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:02+00:00",
    "postMarketPrice": 347.1,
    "bid": 347.1,
    "ask": 347.78,
    "regularMarketPrice": 348.11,
-   "name": "TSM"
+   "check_source": "cnbc",
+   "check_last": 348.11,
+   "sources_gap_pct": 0.0,
+   "name": "TSM",
+   "vwap": 350.0748,
+   "vwap_date": "2026-12-24"
   },
   "MRVL": {
    "last": 160.61,
@@ -217,11 +319,17 @@
    "high": 164.0101,
    "low": 159.33,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 159.89,
    "bid": 154.45,
    "ask": 163.99,
    "regularMarketPrice": 160.61,
-   "name": "MRVL"
+   "check_source": "cnbc",
+   "check_last": 160.61,
+   "sources_gap_pct": 0.0,
+   "name": "MRVL",
+   "vwap": 162.1335,
+   "vwap_date": "2026-12-24"
   },
   "SKHY": {
    "last": 124.43,
@@ -230,11 +338,17 @@
    "high": 127.5999,
    "low": 123.4,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 124.45,
    "bid": 90.37,
    "ask": 158.95,
    "regularMarketPrice": 124.43,
-   "name": "SKHY"
+   "check_source": "cnbc",
+   "check_last": 124.43,
+   "sources_gap_pct": 0.0,
+   "name": "SKHY",
+   "vwap": 125.8273,
+   "vwap_date": "2026-12-24"
   },
   "ORCL": {
    "last": 120.04,
@@ -243,11 +357,17 @@
    "high": 120.81,
    "low": 118.9,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:02:00+00:00",
    "postMarketPrice": 119.12,
    "bid": 119.82,
    "ask": 119.12,
    "regularMarketPrice": 120.04,
-   "name": "ORCL"
+   "check_source": "cnbc",
+   "check_last": 120.04,
+   "sources_gap_pct": 0.0,
+   "name": "ORCL",
+   "vwap": 119.9157,
+   "vwap_date": "2026-12-24"
   },
   "LITE": {
    "last": 632.33,
@@ -256,11 +376,17 @@
    "high": 646.01,
    "low": 628.6,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 628.5,
    "bid": 686.29,
    "ask": 692.84,
    "regularMarketPrice": 632.33,
-   "name": "LITE"
+   "check_source": "cnbc",
+   "check_last": 632.33,
+   "sources_gap_pct": 0.0,
+   "name": "LITE",
+   "vwap": 639.2627,
+   "vwap_date": "2026-12-24"
   },
   "COHR": {
    "last": 257.4,
@@ -269,11 +395,17 @@
    "high": 262.26,
    "low": 254.0601,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:02+00:00",
    "postMarketPrice": 255.35,
    "bid": 257.69,
    "ask": 256.37,
    "regularMarketPrice": 257.4,
-   "name": "COHR"
+   "check_source": "cnbc",
+   "check_last": 257.4,
+   "sources_gap_pct": 0.0,
+   "name": "COHR",
+   "vwap": 259.5624,
+   "vwap_date": "2026-12-24"
   },
   "GEV": {
    "last": 813.74,
@@ -282,11 +414,17 @@
    "high": 822.77,
    "low": 810.01,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:02+00:00",
    "postMarketPrice": 813.61,
    "bid": 812.15,
    "ask": 813.0,
    "regularMarketPrice": 813.74,
-   "name": "GEV"
+   "check_source": "cnbc",
+   "check_last": 813.74,
+   "sources_gap_pct": 0.0,
+   "name": "GEV",
+   "vwap": 818.3972,
+   "vwap_date": "2026-12-24"
   },
   "CEG": {
    "last": 280.655,
@@ -295,11 +433,17 @@
    "high": 282.9315,
    "low": 280.03,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 279.4193,
    "bid": 277.0,
    "ask": 229.79,
    "regularMarketPrice": 280.655,
-   "name": "CEG"
+   "check_source": "cnbc",
+   "check_last": 280.66,
+   "sources_gap_pct": 0.0,
+   "name": "CEG",
+   "vwap": 280.833,
+   "vwap_date": "2026-12-24"
   },
   "VST": {
    "last": 148.74,
@@ -308,11 +452,17 @@
    "high": 149.69,
    "low": 147.02,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:02+00:00",
    "postMarketPrice": 148.85,
    "bid": 148.55,
    "ask": 148.85,
    "regularMarketPrice": 148.74,
-   "name": "VST"
+   "check_source": "cnbc",
+   "check_last": 148.74,
+   "sources_gap_pct": 0.0,
+   "name": "VST",
+   "vwap": 148.8284,
+   "vwap_date": "2026-12-24"
   },
   "COIN": {
    "last": 101.72,
@@ -321,11 +471,17 @@
    "high": 102.96,
    "low": 99.06,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 100.8329,
    "bid": 94.32,
    "ask": 109.08,
    "regularMarketPrice": 101.72,
-   "name": "COIN"
+   "check_source": "cnbc",
+   "check_last": 101.72,
+   "sources_gap_pct": 0.0,
+   "name": "COIN",
+   "vwap": 101.5467,
+   "vwap_date": "2026-12-24"
   },
   "APLD": {
    "last": 11.76,
@@ -334,11 +490,17 @@
    "high": 11.86,
    "low": 11.41,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 11.6711,
    "bid": 10.88,
    "ask": 12.54,
    "regularMarketPrice": 11.76,
-   "name": "APLD"
+   "check_source": "cnbc",
+   "check_last": 11.76,
+   "sources_gap_pct": 0.0,
+   "name": "APLD",
+   "vwap": 11.6757,
+   "vwap_date": "2026-12-24"
   },
   "NVDL": {
    "last": 11.67,
@@ -347,13 +509,19 @@
    "high": 11.9651,
    "low": 11.37,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 11.5299,
    "bid": 25.7,
    "ask": 43.86,
    "regularMarketPrice": 11.67,
+   "check_source": "cnbc",
+   "check_last": 11.67,
+   "sources_gap_pct": 0.0,
    "spread_pct": 41.4,
    "warning": "wide bid/ask 41.4%: last price may be stale",
-   "name": "NVDL"
+   "name": "NVDL",
+   "vwap": 11.7192,
+   "vwap_date": "2026-12-24"
   },
   "NVD": {
    "last": 4.67,
@@ -362,13 +530,19 @@
    "high": 4.79,
    "low": 4.5401,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 4.7284,
    "bid": 3.06,
    "ask": 5.22,
    "regularMarketPrice": 4.67,
+   "check_source": "cnbc",
+   "check_last": 4.67,
+   "sources_gap_pct": 0.0,
    "spread_pct": 41.38,
    "warning": "wide bid/ask 41.4%: last price may be stale",
-   "name": "NVD"
+   "name": "NVD",
+   "vwap": 4.635,
+   "vwap_date": "2026-12-24"
   },
   "ANTC": {
    "last": 56.39,
@@ -377,9 +551,15 @@
    "high": 59.5099,
    "low": 54.79,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 55.98,
    "regularMarketPrice": 56.39,
-   "name": "ANTC"
+   "check_source": "cnbc",
+   "check_last": 56.39,
+   "sources_gap_pct": 0.0,
+   "name": "ANTC",
+   "vwap": 57.286,
+   "vwap_date": "2026-12-24"
   },
   "ANUU": {
    "last": 42.42,
@@ -388,12 +568,18 @@
    "high": 44.72,
    "low": 41.145,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 42.57,
    "bid": 42.25,
    "ask": 42.51,
    "regularMarketPrice": 42.42,
+   "check_source": "cnbc",
+   "check_last": 42.42,
+   "sources_gap_pct": 0.0,
    "spread_pct": 0.61,
-   "name": "ANUU"
+   "name": "ANUU",
+   "vwap": 42.8992,
+   "vwap_date": "2026-12-24"
   },
   "ANDD": {
    "last": 3.47,
@@ -402,12 +588,18 @@
    "high": 3.57,
    "low": 3.23,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 3.42,
    "bid": 3.43,
    "ask": 3.44,
    "regularMarketPrice": 3.47,
+   "check_source": "cnbc",
+   "check_last": 3.47,
+   "sources_gap_pct": 0.0,
    "spread_pct": 0.29,
-   "name": "ANDD"
+   "name": "ANDD",
+   "vwap": 3.3667,
+   "vwap_date": "2026-12-24"
   },
   "NBIL": {
    "last": 2.65,
@@ -416,13 +608,19 @@
    "high": 2.7999,
    "low": 2.63,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 2.65,
    "bid": 21.27,
    "ask": 33.89,
    "regularMarketPrice": 2.65,
+   "check_source": "cnbc",
+   "check_last": 2.65,
+   "sources_gap_pct": 0.0,
    "spread_pct": 37.24,
    "warning": "wide bid/ask 37.2%: last price may be stale",
-   "name": "NBIL"
+   "name": "NBIL",
+   "vwap": 2.7202,
+   "vwap_date": "2026-12-24"
   },
   "NBIZ": {
    "last": 35.15,
@@ -431,12 +629,18 @@
    "high": 35.75,
    "low": 33.6301,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 35.989,
    "bid": 35.6,
    "ask": 35.82,
    "regularMarketPrice": 35.15,
+   "check_source": "cnbc",
+   "check_last": 35.15,
+   "sources_gap_pct": 0.0,
    "spread_pct": 0.61,
-   "name": "NBIZ"
+   "name": "NBIZ",
+   "vwap": 34.548,
+   "vwap_date": "2026-12-24"
   },
   "IRE": {
    "last": 18.04,
@@ -445,13 +649,19 @@
    "high": 18.42,
    "low": 15.0,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 17.65,
    "bid": 17.25,
    "ask": 17.9,
    "regularMarketPrice": 18.04,
+   "check_source": "cnbc",
+   "check_last": 18.04,
+   "sources_gap_pct": 0.0,
    "spread_pct": 3.63,
    "warning": "wide bid/ask 3.6%: last price may be stale",
-   "name": "IRE"
+   "name": "IRE",
+   "vwap": 17.1182,
+   "vwap_date": "2026-12-24"
   },
   "IREZ": {
    "last": 21.23,
@@ -460,12 +670,18 @@
    "high": 26.4,
    "low": 20.45,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 21.4001,
    "bid": 21.8,
    "ask": 22.1,
    "regularMarketPrice": 21.23,
+   "check_source": "cnbc",
+   "check_last": 21.23,
+   "sources_gap_pct": 0.0,
    "spread_pct": 1.36,
-   "name": "IREZ"
+   "name": "IREZ",
+   "vwap": 21.6988,
+   "vwap_date": "2026-12-24"
   },
   "BEX": {
    "last": 15.0,
@@ -474,12 +690,18 @@
    "high": 16.09,
    "low": 14.815,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 14.88,
    "bid": 14.64,
    "ask": 14.88,
    "regularMarketPrice": 15.0,
+   "check_source": "cnbc",
+   "check_last": 15.0,
+   "sources_gap_pct": 0.0,
    "spread_pct": 1.61,
-   "name": "BEX"
+   "name": "BEX",
+   "vwap": 15.5428,
+   "vwap_date": "2026-12-24"
   },
   "BEZ": {
    "last": 2.835,
@@ -488,27 +710,39 @@
    "high": 2.8599,
    "low": 2.64,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 2.84,
    "bid": 2.82,
    "ask": 2.9,
    "regularMarketPrice": 2.835,
+   "check_source": "cnbc",
+   "check_last": 2.84,
+   "sources_gap_pct": 0.18,
    "spread_pct": 2.76,
    "warning": "wide bid/ask 2.8%: last price may be stale",
-   "name": "BEZ"
+   "name": "BEZ",
+   "vwap": 2.7153,
+   "vwap_date": "2026-12-24"
   },
   "EOSU": {
-   "last": 0.854,
+   "last": 0.8543,
    "prev_close": 0.64,
    "open": 0.6539,
    "high": 0.867,
    "low": 0.6539,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 0.8428,
    "bid": 0.8252,
    "ask": 0.84,
    "regularMarketPrice": 0.8543,
+   "check_source": "cnbc",
+   "check_last": 0.8543,
+   "sources_gap_pct": 0.0,
    "spread_pct": 1.76,
-   "name": "EOSU"
+   "name": "EOSU",
+   "vwap": 0.7827,
+   "vwap_date": "2026-12-24"
   },
   "AMDL": {
    "last": 36.86,
@@ -517,13 +751,19 @@
    "high": 38.4872,
    "low": 36.33,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 36.71,
    "bid": 39.58,
    "ask": 66.91,
    "regularMarketPrice": 36.86,
+   "check_source": "cnbc",
+   "check_last": 36.86,
+   "sources_gap_pct": 0.0,
    "spread_pct": 40.85,
    "warning": "wide bid/ask 40.8%: last price may be stale",
-   "name": "AMDL"
+   "name": "AMDL",
+   "vwap": 37.6545,
+   "vwap_date": "2026-12-24"
   },
   "DAMD": {
    "last": 7.4,
@@ -532,12 +772,18 @@
    "high": 7.4775,
    "low": 7.08,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 7.43,
    "bid": 7.4,
    "ask": 7.41,
    "regularMarketPrice": 7.4,
+   "check_source": "cnbc",
+   "check_last": 7.4,
+   "sources_gap_pct": 0.0,
    "spread_pct": 0.13,
-   "name": "DAMD"
+   "name": "DAMD",
+   "vwap": 7.1809,
+   "vwap_date": "2026-12-24"
   },
   "MUU": {
    "last": 13.49,
@@ -546,13 +792,19 @@
    "high": 14.32,
    "low": 13.32,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 13.39,
    "bid": 21.3,
    "ask": 34.77,
    "regularMarketPrice": 13.49,
+   "check_source": "cnbc",
+   "check_last": 13.49,
+   "sources_gap_pct": 0.0,
    "spread_pct": 38.74,
    "warning": "wide bid/ask 38.7%: last price may be stale",
-   "name": "MUU"
+   "name": "MUU",
+   "vwap": 13.9025,
+   "vwap_date": "2026-12-24"
   },
   "MUD": {
    "last": 10.31,
@@ -561,12 +813,18 @@
    "high": 10.3801,
    "low": 10.0299,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 10.36,
    "bid": 11.28,
    "ask": 11.36,
    "regularMarketPrice": 10.31,
+   "check_source": "cnbc",
+   "check_last": 10.31,
+   "sources_gap_pct": 0.0,
    "spread_pct": 0.7,
-   "name": "MUD"
+   "name": "MUD",
+   "vwap": 10.2059,
+   "vwap_date": "2026-12-24"
   },
   "SNXX": {
    "last": 14.84,
@@ -575,12 +833,18 @@
    "high": 16.25,
    "low": 14.555,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 14.81,
    "bid": 14.96,
    "ask": 14.92,
    "regularMarketPrice": 14.84,
+   "check_source": "cnbc",
+   "check_last": 14.84,
+   "sources_gap_pct": 0.0,
    "spread_pct": -0.27,
-   "name": "SNXX"
+   "name": "SNXX",
+   "vwap": 15.5083,
+   "vwap_date": "2026-12-24"
   },
   "SNDQ": {
    "last": 25.66,
@@ -589,12 +853,18 @@
    "high": 26.14,
    "low": 23.218,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 25.68,
    "bid": 25.68,
    "ask": 25.8,
    "regularMarketPrice": 25.66,
+   "check_source": "cnbc",
+   "check_last": 25.66,
+   "sources_gap_pct": 0.0,
    "spread_pct": 0.47,
-   "name": "SNDQ"
+   "name": "SNDQ",
+   "vwap": 24.4717,
+   "vwap_date": "2026-12-24"
   },
   "TSLL": {
    "last": 9.94,
@@ -603,12 +873,18 @@
    "high": 10.25,
    "low": 9.93,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 9.8807,
    "bid": 7.78,
    "ask": 7.8,
    "regularMarketPrice": 9.94,
+   "check_source": "cnbc",
+   "check_last": 9.94,
+   "sources_gap_pct": 0.0,
    "spread_pct": 0.26,
-   "name": "TSLL"
+   "name": "TSLL",
+   "vwap": 10.0667,
+   "vwap_date": "2026-12-24"
   },
   "TSLQ": {
    "last": 11.03,
@@ -617,12 +893,18 @@
    "high": 11.0391,
    "low": 10.69,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 11.0844,
    "bid": 25.2,
    "ask": 25.3,
    "regularMarketPrice": 11.03,
+   "check_source": "cnbc",
+   "check_last": 11.03,
+   "sources_gap_pct": 0.0,
    "spread_pct": 0.4,
-   "name": "TSLQ"
+   "name": "TSLQ",
+   "vwap": 10.8771,
+   "vwap_date": "2026-12-24"
   },
   "SPCH": {
    "last": 9.29,
@@ -631,12 +913,18 @@
    "high": 9.535,
    "low": 9.27,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 9.28,
    "bid": 9.28,
    "ask": 9.25,
    "regularMarketPrice": 9.29,
+   "check_source": "cnbc",
+   "check_last": 9.29,
+   "sources_gap_pct": 0.0,
    "spread_pct": -0.32,
-   "name": "SPCH"
+   "name": "SPCH",
+   "vwap": 9.4069,
+   "vwap_date": "2026-12-24"
   },
   "SSPC": {
    "last": 6.395,
@@ -645,12 +933,18 @@
    "high": 6.4086,
    "low": 6.225,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 6.39,
    "bid": 6.39,
    "ask": 6.42,
    "regularMarketPrice": 6.395,
+   "check_source": "cnbc",
+   "check_last": 6.4,
+   "sources_gap_pct": 0.08,
    "spread_pct": 0.47,
-   "name": "SSPC"
+   "name": "SSPC",
+   "vwap": 6.3113,
+   "vwap_date": "2026-12-24"
   },
   "PLTU": {
    "last": 62.74,
@@ -659,13 +953,19 @@
    "high": 63.5349,
    "low": 62.34,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 62.01,
    "bid": 33.34,
    "ask": 43.78,
    "regularMarketPrice": 62.74,
+   "check_source": "cnbc",
+   "check_last": 62.74,
+   "sources_gap_pct": 0.0,
    "spread_pct": 23.85,
    "warning": "wide bid/ask 23.8%: last price may be stale",
-   "name": "PLTU"
+   "name": "PLTU",
+   "vwap": 62.9718,
+   "vwap_date": "2026-12-24"
   },
   "PLTZ": {
    "last": 4.99,
@@ -674,13 +974,19 @@
    "high": 5.04,
    "low": 4.93,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 5.0302,
    "bid": 8.98,
    "ask": 12.51,
    "regularMarketPrice": 4.99,
+   "check_source": "cnbc",
+   "check_last": 4.99,
+   "sources_gap_pct": 0.0,
    "spread_pct": 28.22,
    "warning": "wide bid/ask 28.2%: last price may be stale",
-   "name": "PLTZ"
+   "name": "PLTZ",
+   "vwap": 4.9883,
+   "vwap_date": "2026-12-24"
   },
   "CWVX": {
    "last": 35.01,
@@ -689,12 +995,18 @@
    "high": 36.0208,
    "low": 33.145,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 34.5,
    "bid": 35.49,
    "ask": 35.63,
    "regularMarketPrice": 35.01,
+   "check_source": "cnbc",
+   "check_last": 35.01,
+   "sources_gap_pct": 0.0,
    "spread_pct": 0.39,
-   "name": "CWVX"
+   "name": "CWVX",
+   "vwap": 34.5311,
+   "vwap_date": "2026-12-24"
   },
   "CORD": {
    "last": 1.99,
@@ -703,13 +1015,19 @@
    "high": 2.1588,
    "low": 1.92,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 2.01,
    "bid": 1.94,
    "ask": 2.02,
    "regularMarketPrice": 1.99,
+   "check_source": "cnbc",
+   "check_last": 1.99,
+   "sources_gap_pct": 0.0,
    "spread_pct": 3.96,
    "warning": "wide bid/ask 4.0%: last price may be stale",
-   "name": "CORD"
+   "name": "CORD",
+   "vwap": 1.9721,
+   "vwap_date": "2026-12-24"
   },
   "MSTU": {
    "last": 5.625,
@@ -718,12 +1036,18 @@
    "high": 5.7,
    "low": 5.1,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 5.4802,
    "bid": 5.48,
    "ask": 5.5,
    "regularMarketPrice": 5.625,
+   "check_source": "cnbc",
+   "check_last": 5.63,
+   "sources_gap_pct": 0.09,
    "spread_pct": 0.36,
-   "name": "MSTU"
+   "name": "MSTU",
+   "vwap": 5.4611,
+   "vwap_date": "2026-12-24"
   },
   "MSTZ": {
    "last": 8.5,
@@ -732,12 +1056,18 @@
    "high": 9.54,
    "low": 8.32,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 8.7,
    "bid": 8.7,
    "ask": 8.75,
    "regularMarketPrice": 8.5,
+   "check_source": "cnbc",
+   "check_last": 8.5,
+   "sources_gap_pct": 0.0,
    "spread_pct": 0.57,
-   "name": "MSTZ"
+   "name": "MSTZ",
+   "vwap": 8.8534,
+   "vwap_date": "2026-12-24"
   },
   "SPY": {
    "last": 740.23,
@@ -746,11 +1076,17 @@
    "high": 740.46,
    "low": 736.28,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 739.841,
    "bid": 739.83,
    "ask": 739.89,
    "regularMarketPrice": 740.23,
-   "name": "SPY"
+   "check_source": "cnbc",
+   "check_last": 740.23,
+   "sources_gap_pct": 0.0,
+   "name": "SPY",
+   "vwap": 739.2042,
+   "vwap_date": "2026-12-24"
   },
   "QQQ": {
    "last": 680.84,
@@ -759,11 +1095,17 @@
    "high": 683.475,
    "low": 678.54,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 679.749,
    "bid": 717.24,
    "ask": 717.49,
    "regularMarketPrice": 680.84,
-   "name": "QQQ"
+   "check_source": "cnbc",
+   "check_last": 680.84,
+   "sources_gap_pct": 0.0,
+   "name": "QQQ",
+   "vwap": 682.373,
+   "vwap_date": "2026-12-24"
   },
   "SMH": {
    "last": 448.65,
@@ -772,58 +1114,80 @@
    "high": 454.3652,
    "low": 445.68,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 447.46,
    "bid": 560.34,
    "ask": 591.49,
    "regularMarketPrice": 448.65,
-   "name": "SMH"
+   "check_source": "cnbc",
+   "check_last": 448.65,
+   "sources_gap_pct": 0.0,
+   "name": "SMH",
+   "vwap": 450.9806,
+   "vwap_date": "2026-12-24"
   },
   "^GSPC": {
-   "last": 7430.9302,
+   "last": 7430.93,
    "prev_close": 7378.4399,
-   "open": 7396.3501,
-   "high": 7436.5898,
-   "low": 7393.8701,
+   "open": 7396.35,
+   "high": 7436.59,
+   "low": 7393.87,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:41:06+00:00",
    "bid": 7365.0,
    "ask": 7448.62,
    "regularMarketPrice": 7430.93,
+   "check_source": "cnbc",
+   "check_last": 7430.93,
+   "sources_gap_pct": 0.0,
    "name": "S&P 500"
   },
   "^NDX": {
-   "last": 28003.5117,
+   "last": 28003.512,
    "prev_close": 27865.0391,
    "open": 27945.748,
-   "high": 28118.4531,
-   "low": 27938.3379,
+   "high": 28118.453,
+   "low": 27938.338,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T19:15:59+00:00",
    "bid": 0.0,
    "ask": 0.0,
    "regularMarketPrice": 28003.512,
+   "check_source": "cnbc",
+   "check_last": 28003.512,
+   "sources_gap_pct": 0.0,
    "name": "Nasdaq-100"
   },
   "^IXIC": {
-   "last": 25187.1504,
+   "last": 25187.15,
    "prev_close": 25028.9609,
-   "open": 25111.0488,
-   "high": 25258.4141,
-   "low": 25108.7188,
+   "open": 25111.049,
+   "high": 25258.414,
+   "low": 25108.719,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T19:15:59+00:00",
    "bid": 0.0,
    "ask": 0.0,
    "regularMarketPrice": 25187.15,
+   "check_source": "cnbc",
+   "check_last": 25187.151,
+   "sources_gap_pct": 0.0,
    "name": "Nasdaq Composite"
   },
   "EURUSD=X": {
-   "last": 1.0704,
+   "last": 1.0705,
    "prev_close": 1.0675,
    "open": 1.0708,
    "high": 1.0714,
    "low": 1.0699,
    "source": "yahoo",
+   "last_time_utc": "2026-12-25T02:06:09+00:00",
    "bid": 1.0669,
    "ask": 1.0663,
-   "regularMarketPrice": 1.0704,
+   "regularMarketPrice": 1.0705,
+   "check_source": "cnbc",
+   "check_last": 1.0699,
+   "sources_gap_pct": 0.06,
    "name": "Euro / US dollar"
   },
   "USDCAD=X": {
@@ -833,21 +1197,29 @@
    "high": 1.434,
    "low": 1.4322,
    "source": "yahoo",
+   "last_time_utc": "2026-12-25T02:06:35+00:00",
    "bid": 1.4419,
    "ask": 1.4424,
    "regularMarketPrice": 1.4333,
+   "check_source": "cnbc",
+   "check_last": 1.4335,
+   "sources_gap_pct": 0.01,
    "name": "US dollar / Canadian dollar"
   },
   "USDJPY=X": {
-   "last": 161.916,
+   "last": 161.896,
    "prev_close": 161.809,
    "open": 161.934,
    "high": 161.981,
    "low": 161.83,
    "source": "yahoo",
+   "last_time_utc": "2026-12-25T02:06:49+00:00",
    "bid": 161.779,
    "ask": 161.807,
-   "regularMarketPrice": 161.916,
+   "regularMarketPrice": 161.896,
+   "check_source": "cnbc",
+   "check_last": 161.88,
+   "sources_gap_pct": 0.01,
    "name": "US dollar / yen"
   },
   "DX-Y.NYB": {
@@ -857,29 +1229,41 @@
    "high": 106.356,
    "low": 105.974,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T23:04:34+00:00",
    "bid": 0.0,
    "ask": 0.0,
    "regularMarketPrice": 106.064,
+   "check_source": "cnbc",
+   "check_last": 106.064,
+   "sources_gap_pct": 0.0,
    "name": "US dollar index"
   },
   "BTC-USD": {
-   "last": 49320.5391,
+   "last": 49589.27,
    "prev_close": 46998.7852,
-   "open": 49192.8125,
-   "high": 49489.4297,
-   "low": 49099.4258,
+   "open": 49192.812,
+   "high": 49521.39,
+   "low": 49099.426,
    "source": "yahoo",
-   "regularMarketPrice": 49320.54,
+   "last_time_utc": "2026-12-25T02:06:49+00:00",
+   "regularMarketPrice": 49589.27,
+   "check_source": "cnbc",
+   "check_last": 49564.5,
+   "sources_gap_pct": 0.05,
    "name": "Bitcoin"
   },
   "ETH-USD": {
-   "last": 1562.58,
+   "last": 1570.35,
    "prev_close": 1524.1122,
    "open": 1560.1012,
-   "high": 1566.4341,
+   "high": 1568.7189,
    "low": 1555.7148,
    "source": "yahoo",
-   "regularMarketPrice": 1562.58,
+   "last_time_utc": "2026-12-25T02:06:52+00:00",
+   "regularMarketPrice": 1570.35,
+   "check_source": "cnbc",
+   "check_last": 1570.45,
+   "sources_gap_pct": 0.01,
    "name": "Ether"
   },
   "CL=F": {
@@ -889,21 +1273,29 @@
    "high": 81.43,
    "low": 80.24,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:44:59+00:00",
    "bid": 80.56,
    "ask": 80.58,
    "regularMarketPrice": 80.93,
+   "check_source": "cnbc",
+   "check_last": 80.63,
+   "sources_gap_pct": 0.37,
    "name": "WTI crude oil"
   },
   "GC=F": {
    "last": 3646.7,
    "prev_close": 3618.6001,
-   "open": 3641.6001,
-   "high": 3677.6001,
-   "low": 3621.3999,
+   "open": 3641.6,
+   "high": 3677.6,
+   "low": 3621.4,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:44:57+00:00",
    "bid": 3649.5,
    "ask": 3659.9,
    "regularMarketPrice": 3646.7,
+   "check_source": "cnbc",
+   "check_last": 3651.5,
+   "sources_gap_pct": 0.13,
    "name": "Gold"
   },
   "HG=F": {
@@ -913,9 +1305,13 @@
    "high": 5.548,
    "low": 5.473,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:44:55+00:00",
    "bid": 5.5,
    "ask": 5.508,
    "regularMarketPrice": 5.5135,
+   "check_source": "cnbc",
+   "check_last": 5.5125,
+   "sources_gap_pct": 0.02,
    "name": "Copper"
   },
   "^TNX": {
@@ -925,10 +1321,14 @@
    "high": 5.036,
    "low": 5.018,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T19:59:54+00:00",
    "bid": 0.0,
    "ask": 0.0,
    "regularMarketPrice": 5.028,
-   "name": "US 10-year yield (x10)"
+   "check_source": "cnbc",
+   "check_last": 5.028,
+   "sources_gap_pct": 0.0,
+   "name": "US 10-year yield, percent"
   },
   "^VIX": {
    "last": 14.82,
@@ -937,9 +1337,13 @@
    "high": 15.69,
    "low": 14.69,
    "source": "yahoo",
+   "last_time_utc": "2026-12-24T18:15:00+00:00",
    "bid": 0.0,
    "ask": 0.0,
    "regularMarketPrice": 14.82,
+   "check_source": "cnbc",
+   "check_last": 14.82,
+   "sources_gap_pct": 0.0,
    "name": "VIX"
   }
  },
@@ -1001,7 +1405,5 @@
    "2027-01-08"
   ]
  },
- "errors": [
-  "nasdaq quote NVDA: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=8)"
- ]
+ "errors": []
 }

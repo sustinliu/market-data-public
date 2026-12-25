@@ -1,0 +1,871 @@
+{
+ "pulled_at_vancouver": "2026-12-24 19:05",
+ "source": "Yahoo daily bars, last 2 years",
+ "note": "new_shares_per_old: 10 is a 10-for-1 split, 0.1 a 1-for-10 reverse split. Prices in this data are already adjusted for splits.",
+ "symbols": {
+  "NVDA": {
+   "dividends": [
+    {
+     "ex_date": "2025-03-12",
+     "amount": 0.01
+    },
+    {
+     "ex_date": "2025-06-11",
+     "amount": 0.01
+    },
+    {
+     "ex_date": "2025-09-11",
+     "amount": 0.01
+    },
+    {
+     "ex_date": "2025-12-04",
+     "amount": 0.01
+    },
+    {
+     "ex_date": "2026-03-11",
+     "amount": 0.01
+    },
+    {
+     "ex_date": "2026-06-04",
+     "amount": 0.25
+    },
+    {
+     "ex_date": "2026-09-10",
+     "amount": 0.25
+    },
+    {
+     "ex_date": "2026-12-02",
+     "amount": 0.25
+    }
+   ],
+   "splits": []
+  },
+  "ANT": {
+   "dividends": [],
+   "splits": []
+  },
+  "NBIS": {
+   "dividends": [],
+   "splits": []
+  },
+  "IREN": {
+   "dividends": [],
+   "splits": []
+  },
+  "BE": {
+   "dividends": [],
+   "splits": []
+  },
+  "EOSE": {
+   "dividends": [],
+   "splits": []
+  },
+  "AMD": {
+   "dividends": [],
+   "splits": []
+  },
+  "MU": {
+   "dividends": [
+    {
+     "ex_date": "2024-12-30",
+     "amount": 0.115
+    },
+    {
+     "ex_date": "2025-03-31",
+     "amount": 0.115
+    },
+    {
+     "ex_date": "2025-07-07",
+     "amount": 0.115
+    },
+    {
+     "ex_date": "2025-10-03",
+     "amount": 0.115
+    },
+    {
+     "ex_date": "2025-12-29",
+     "amount": 0.115
+    },
+    {
+     "ex_date": "2026-03-30",
+     "amount": 0.15
+    },
+    {
+     "ex_date": "2026-07-06",
+     "amount": 0.15
+    },
+    {
+     "ex_date": "2026-10-14",
+     "amount": 0.15
+    }
+   ],
+   "splits": []
+  },
+  "SNDK": {
+   "dividends": [],
+   "splits": [
+    {
+     "date": "2026-11-20",
+     "new_shares_per_old": 8.0
+    }
+   ]
+  },
+  "TSLA": {
+   "dividends": [],
+   "splits": []
+  },
+  "SPCX": {
+   "dividends": [],
+   "splits": []
+  },
+  "PLTR": {
+   "dividends": [],
+   "splits": []
+  },
+  "CRWV": {
+   "dividends": [],
+   "splits": []
+  },
+  "MSTR": {
+   "dividends": [],
+   "splits": []
+  },
+  "AVGO": {
+   "dividends": [
+    {
+     "ex_date": "2025-03-20",
+     "amount": 0.59
+    },
+    {
+     "ex_date": "2025-06-20",
+     "amount": 0.59
+    },
+    {
+     "ex_date": "2025-09-22",
+     "amount": 0.59
+    },
+    {
+     "ex_date": "2025-12-22",
+     "amount": 0.65
+    },
+    {
+     "ex_date": "2026-03-23",
+     "amount": 0.65
+    },
+    {
+     "ex_date": "2026-06-22",
+     "amount": 0.65
+    },
+    {
+     "ex_date": "2026-09-21",
+     "amount": 0.65
+    },
+    {
+     "ex_date": "2026-12-21",
+     "amount": 0.72
+    }
+   ],
+   "splits": []
+  },
+  "TSM": {
+   "dividends": [
+    {
+     "ex_date": "2025-03-18",
+     "amount": 0.684
+    },
+    {
+     "ex_date": "2025-06-12",
+     "amount": 0.78
+    },
+    {
+     "ex_date": "2025-09-16",
+     "amount": 0.822
+    },
+    {
+     "ex_date": "2025-12-11",
+     "amount": 0.835
+    },
+    {
+     "ex_date": "2026-03-17",
+     "amount": 0.956
+    },
+    {
+     "ex_date": "2026-06-11",
+     "amount": 0.955
+    },
+    {
+     "ex_date": "2026-09-16",
+     "amount": 1.107
+    },
+    {
+     "ex_date": "2026-12-10",
+     "amount": 1.06
+    }
+   ],
+   "splits": []
+  },
+  "MRVL": {
+   "dividends": [
+    {
+     "ex_date": "2025-01-10",
+     "amount": 0.06
+    },
+    {
+     "ex_date": "2025-04-11",
+     "amount": 0.06
+    },
+    {
+     "ex_date": "2025-07-11",
+     "amount": 0.06
+    },
+    {
+     "ex_date": "2025-10-10",
+     "amount": 0.06
+    },
+    {
+     "ex_date": "2026-01-09",
+     "amount": 0.06
+    },
+    {
+     "ex_date": "2026-04-10",
+     "amount": 0.06
+    },
+    {
+     "ex_date": "2026-07-10",
+     "amount": 0.06
+    },
+    {
+     "ex_date": "2026-10-09",
+     "amount": 0.06
+    }
+   ],
+   "splits": []
+  },
+  "SKHY": {
+   "dividends": [],
+   "splits": []
+  },
+  "ORCL": {
+   "dividends": [
+    {
+     "ex_date": "2025-01-10",
+     "amount": 0.4
+    },
+    {
+     "ex_date": "2025-04-10",
+     "amount": 0.5
+    },
+    {
+     "ex_date": "2025-07-10",
+     "amount": 0.5
+    },
+    {
+     "ex_date": "2025-10-09",
+     "amount": 0.5
+    },
+    {
+     "ex_date": "2026-01-09",
+     "amount": 0.5
+    },
+    {
+     "ex_date": "2026-04-09",
+     "amount": 0.5
+    },
+    {
+     "ex_date": "2026-07-10",
+     "amount": 0.5
+    },
+    {
+     "ex_date": "2026-10-09",
+     "amount": 0.5
+    }
+   ],
+   "splits": []
+  },
+  "LITE": {
+   "dividends": [],
+   "splits": []
+  },
+  "COHR": {
+   "dividends": [],
+   "splits": []
+  },
+  "GEV": {
+   "dividends": [
+    {
+     "ex_date": "2025-04-17",
+     "amount": 0.25
+    },
+    {
+     "ex_date": "2025-07-21",
+     "amount": 0.25
+    },
+    {
+     "ex_date": "2025-10-20",
+     "amount": 0.25
+    },
+    {
+     "ex_date": "2026-01-05",
+     "amount": 0.5
+    },
+    {
+     "ex_date": "2026-03-17",
+     "amount": 0.5
+    },
+    {
+     "ex_date": "2026-06-16",
+     "amount": 0.5
+    },
+    {
+     "ex_date": "2026-10-27",
+     "amount": 0.5
+    }
+   ],
+   "splits": []
+  },
+  "CEG": {
+   "dividends": [
+    {
+     "ex_date": "2025-03-07",
+     "amount": 0.388
+    },
+    {
+     "ex_date": "2025-05-16",
+     "amount": 0.388
+    },
+    {
+     "ex_date": "2025-08-18",
+     "amount": 0.388
+    },
+    {
+     "ex_date": "2025-11-17",
+     "amount": 0.388
+    },
+    {
+     "ex_date": "2026-03-09",
+     "amount": 0.427
+    },
+    {
+     "ex_date": "2026-05-15",
+     "amount": 0.427
+    },
+    {
+     "ex_date": "2026-08-18",
+     "amount": 0.427
+    },
+    {
+     "ex_date": "2026-11-16",
+     "amount": 0.427
+    }
+   ],
+   "splits": []
+  },
+  "VST": {
+   "dividends": [
+    {
+     "ex_date": "2025-03-20",
+     "amount": 0.224
+    },
+    {
+     "ex_date": "2025-06-18",
+     "amount": 0.225
+    },
+    {
+     "ex_date": "2025-09-19",
+     "amount": 0.226
+    },
+    {
+     "ex_date": "2025-12-22",
+     "amount": 0.227
+    },
+    {
+     "ex_date": "2026-03-20",
+     "amount": 0.228
+    },
+    {
+     "ex_date": "2026-06-22",
+     "amount": 0.229
+    },
+    {
+     "ex_date": "2026-09-21",
+     "amount": 0.23
+    },
+    {
+     "ex_date": "2026-12-22",
+     "amount": 0.231
+    }
+   ],
+   "splits": []
+  },
+  "COIN": {
+   "dividends": [],
+   "splits": []
+  },
+  "APLD": {
+   "dividends": [],
+   "splits": []
+  },
+  "NVDL": {
+   "dividends": [],
+   "splits": [
+    {
+     "date": "2026-06-26",
+     "new_shares_per_old": 3.0
+    }
+   ]
+  },
+  "NVD": {
+   "dividends": [
+    {
+     "ex_date": "2024-12-27",
+     "amount": 2.608
+    },
+    {
+     "ex_date": "2025-12-29",
+     "amount": 0.846
+    }
+   ],
+   "splits": []
+  },
+  "ANTC": {
+   "dividends": [],
+   "splits": []
+  },
+  "ANUU": {
+   "dividends": [],
+   "splits": []
+  },
+  "ANDD": {
+   "dividends": [],
+   "splits": []
+  },
+  "NBIL": {
+   "dividends": [],
+   "splits": []
+  },
+  "NBIZ": {
+   "dividends": [],
+   "splits": [
+    {
+     "date": "2026-06-03",
+     "new_shares_per_old": 0.1
+    },
+    {
+     "date": "2026-07-21",
+     "new_shares_per_old": 0.3333
+    },
+    {
+     "date": "2026-09-22",
+     "new_shares_per_old": 0.25
+    }
+   ]
+  },
+  "IRE": {
+   "dividends": [],
+   "splits": [
+    {
+     "date": "2026-03-20",
+     "new_shares_per_old": 0.25
+    },
+    {
+     "date": "2026-12-23",
+     "new_shares_per_old": 0.0333
+    }
+   ]
+  },
+  "IREZ": {
+   "dividends": [],
+   "splits": [
+    {
+     "date": "2026-07-21",
+     "new_shares_per_old": 0.3333
+    }
+   ]
+  },
+  "BEX": {
+   "dividends": [],
+   "splits": []
+  },
+  "BEZ": {
+   "dividends": [],
+   "splits": [
+    {
+     "date": "2026-06-03",
+     "new_shares_per_old": 0.1
+    }
+   ]
+  },
+  "EOSU": {
+   "dividends": [],
+   "splits": [
+    {
+     "date": "2026-04-15",
+     "new_shares_per_old": 0.04
+    }
+   ]
+  },
+  "AMDL": {
+   "dividends": [],
+   "splits": []
+  },
+  "DAMD": {
+   "dividends": [],
+   "splits": [
+    {
+     "date": "2026-09-10",
+     "new_shares_per_old": 0.1
+    }
+   ]
+  },
+  "MUU": {
+   "dividends": [
+    {
+     "ex_date": "2025-03-25",
+     "amount": 0.0062
+    },
+    {
+     "ex_date": "2025-06-24",
+     "amount": 0.0052
+    },
+    {
+     "ex_date": "2025-09-23",
+     "amount": 0.0032
+    },
+    {
+     "ex_date": "2025-12-10",
+     "amount": 0.1816
+    },
+    {
+     "ex_date": "2025-12-23",
+     "amount": 0.0188
+    },
+    {
+     "ex_date": "2026-03-24",
+     "amount": 0.0338
+    },
+    {
+     "ex_date": "2026-06-23",
+     "amount": 0.1023
+    },
+    {
+     "ex_date": "2026-09-22",
+     "amount": 0.203
+    },
+    {
+     "ex_date": "2026-12-10",
+     "amount": 0.5
+    }
+   ],
+   "splits": [
+    {
+     "date": "2026-07-15",
+     "new_shares_per_old": 20.0
+    }
+   ]
+  },
+  "MUD": {
+   "dividends": [
+    {
+     "ex_date": "2025-03-25",
+     "amount": 22.3
+    },
+    {
+     "ex_date": "2025-06-24",
+     "amount": 20.6
+    },
+    {
+     "ex_date": "2025-09-23",
+     "amount": 7.1
+    },
+    {
+     "ex_date": "2025-12-23",
+     "amount": 3.8
+    },
+    {
+     "ex_date": "2026-03-24",
+     "amount": 0.272
+    },
+    {
+     "ex_date": "2026-06-23",
+     "amount": 0.051
+    },
+    {
+     "ex_date": "2026-09-22",
+     "amount": 0.148
+    }
+   ],
+   "splits": [
+    {
+     "date": "2026-03-05",
+     "new_shares_per_old": 0.1
+    },
+    {
+     "date": "2026-03-10",
+     "new_shares_per_old": 0.1
+    }
+   ]
+  },
+  "SNXX": {
+   "dividends": [],
+   "splits": [
+    {
+     "date": "2026-06-03",
+     "new_shares_per_old": 8.0
+    },
+    {
+     "date": "2026-12-08",
+     "new_shares_per_old": 0.125
+    }
+   ]
+  },
+  "SNDQ": {
+   "dividends": [],
+   "splits": [
+    {
+     "date": "2026-07-21",
+     "new_shares_per_old": 0.1
+    }
+   ]
+  },
+  "TSLL": {
+   "dividends": [
+    {
+     "ex_date": "2025-03-25",
+     "amount": 0.084
+    },
+    {
+     "ex_date": "2025-06-24",
+     "amount": 0.09
+    },
+    {
+     "ex_date": "2025-09-23",
+     "amount": 0.089
+    },
+    {
+     "ex_date": "2025-12-10",
+     "amount": 0.579
+    },
+    {
+     "ex_date": "2025-12-23",
+     "amount": 0.112
+    },
+    {
+     "ex_date": "2026-03-24",
+     "amount": 0.099
+    },
+    {
+     "ex_date": "2026-06-23",
+     "amount": 0.105
+    },
+    {
+     "ex_date": "2026-09-22",
+     "amount": 0.071
+    }
+   ],
+   "splits": []
+  },
+  "TSLQ": {
+   "dividends": [
+    {
+     "ex_date": "2025-12-22",
+     "amount": 1.918
+    },
+    {
+     "ex_date": "2026-12-21",
+     "amount": 1.77
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-10-21",
+     "new_shares_per_old": 0.3333
+    }
+   ]
+  },
+  "SPCH": {
+   "dividends": [],
+   "splits": []
+  },
+  "SSPC": {
+   "dividends": [],
+   "splits": []
+  },
+  "PLTU": {
+   "dividends": [
+    {
+     "ex_date": "2025-03-25",
+     "amount": 0.112
+    },
+    {
+     "ex_date": "2025-06-24",
+     "amount": 0.317
+    },
+    {
+     "ex_date": "2025-09-23",
+     "amount": 0.362
+    },
+    {
+     "ex_date": "2025-12-10",
+     "amount": 15.776
+    },
+    {
+     "ex_date": "2025-12-23",
+     "amount": 0.558
+    },
+    {
+     "ex_date": "2026-03-24",
+     "amount": 0.358
+    },
+    {
+     "ex_date": "2026-06-23",
+     "amount": 0.22
+    },
+    {
+     "ex_date": "2026-09-22",
+     "amount": 0.22
+    }
+   ],
+   "splits": []
+  },
+  "PLTZ": {
+   "dividends": [],
+   "splits": [
+    {
+     "date": "2025-12-09",
+     "new_shares_per_old": 0.25
+    }
+   ]
+  },
+  "CWVX": {
+   "dividends": [
+    {
+     "ex_date": "2025-12-26",
+     "amount": 3.672
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-12-02",
+     "new_shares_per_old": 0.2
+    },
+    {
+     "date": "2026-12-08",
+     "new_shares_per_old": 0.125
+    }
+   ]
+  },
+  "CORD": {
+   "dividends": [],
+   "splits": []
+  },
+  "MSTU": {
+   "dividends": [
+    {
+     "ex_date": "2026-08-25",
+     "amount": 0.288
+    }
+   ],
+   "splits": [
+    {
+     "date": "2025-12-03",
+     "new_shares_per_old": 0.1
+    },
+    {
+     "date": "2026-08-24",
+     "new_shares_per_old": 0.1
+    }
+   ]
+  },
+  "MSTZ": {
+   "dividends": [],
+   "splits": []
+  },
+  "SPY": {
+   "dividends": [
+    {
+     "ex_date": "2025-03-21",
+     "amount": 1.696
+    },
+    {
+     "ex_date": "2025-06-20",
+     "amount": 1.761
+    },
+    {
+     "ex_date": "2025-09-19",
+     "amount": 1.831
+    },
+    {
+     "ex_date": "2025-12-19",
+     "amount": 1.993
+    },
+    {
+     "ex_date": "2026-03-20",
+     "amount": 1.797
+    },
+    {
+     "ex_date": "2026-06-18",
+     "amount": 1.904
+    },
+    {
+     "ex_date": "2026-09-18",
+     "amount": 1.889
+    },
+    {
+     "ex_date": "2026-12-18",
+     "amount": 2.337
+    }
+   ],
+   "splits": []
+  },
+  "QQQ": {
+   "dividends": [
+    {
+     "ex_date": "2025-03-24",
+     "amount": 0.716
+    },
+    {
+     "ex_date": "2025-06-23",
+     "amount": 0.591
+    },
+    {
+     "ex_date": "2025-09-22",
+     "amount": 0.694
+    },
+    {
+     "ex_date": "2025-12-22",
+     "amount": 0.794
+    },
+    {
+     "ex_date": "2026-03-23",
+     "amount": 0.733
+    },
+    {
+     "ex_date": "2026-06-22",
+     "amount": 0.813
+    },
+    {
+     "ex_date": "2026-09-21",
+     "amount": 0.751
+    },
+    {
+     "ex_date": "2026-12-21",
+     "amount": 1.181
+    }
+   ],
+   "splits": []
+  },
+  "SMH": {
+   "dividends": [
+    {
+     "ex_date": "2025-12-22",
+     "amount": 1.105
+    },
+    {
+     "ex_date": "2026-12-21",
+     "amount": 1.242
+    }
+   ],
+   "splits": []
+  }
+ }
+}
