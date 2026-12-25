@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-25 13:29",
+ "scored_at_vancouver": "2026-12-25 13:34",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.177,
+   "avg_score": 0.207,
    "label": "positive",
    "items": [
     {
@@ -13,6 +13,13 @@
      "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
      "score": 0.382,
      "url": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html"
+    },
+    {
+     "published": "2026-12-25T20:28:02Z",
+     "source": "Motley Fool",
+     "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+     "score": 0.0,
+     "url": "https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/"
     },
     {
      "published": "2026-12-25T20:11:01Z",
@@ -69,13 +76,6 @@
      "title": "The 3 Best Stocks to Buy Before the New Year",
      "score": 0.637,
      "url": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/"
-    },
-    {
-     "published": "2026-12-25T18:47:00Z",
-     "source": "TheStreet",
-     "title": "Michael Burry is buying a chip supplier to Google",
-     "score": -0.296,
-     "url": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier"
     }
    ]
   },

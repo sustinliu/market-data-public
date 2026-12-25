@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-25 13:29",
+ "pulled_at_vancouver": "2026-12-25 13:34",
  "notes": "`period` is what each number covers. CPI and payrolls get revised. Treasury yields are end-of-day; ^TNX in latest.json is the live 10-year.",
  "indicators": {
   "cpi_yoy": {
