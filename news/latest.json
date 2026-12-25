@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-24 19:08",
+ "scored_at_vancouver": "2026-12-25 00:02",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.019,
+   "avg_score": 0.106,
    "label": "mixed/neutral",
    "items": [
     {
@@ -57,47 +57,33 @@
      "url": "https://finance.yahoo.com/video/dow-back-above-50k-huang-returns-to-the-public-eye-bridging-the-gap-between-ai-and-main-st-150721877.html"
     },
     {
-     "published": "2026-12-24T15:00:00Z",
-     "source": "Yahoo Finance Video",
-     "title": "Is Nvidia's Jensen Huang camera-ready after his controversial return?",
-     "score": 0.361,
-     "url": "https://finance.yahoo.com/video/is-nvidias-jensen-huang-camera-ready-after-his-controversial-return-162743033.html"
+     "published": "2026-12-25T06:31:02Z",
+     "source": "Motley Fool",
+     "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+     "score": 0.691,
+     "url": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/"
     },
     {
-     "published": "2026-12-24T14:57:02Z",
-     "source": "Yahoo Finance Video",
-     "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
+     "published": "2026-12-25T04:50:01Z",
+     "source": "Motley Fool",
+     "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
      "score": 0.557,
-     "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html"
+     "url": "https://www.fool.com/investing/2026/12/24/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen/"
     },
     {
-     "published": "2026-12-24T14:45:00Z",
-     "source": "Yahoo Finance",
-     "title": "Nvidia's Jensen Huang lost the crown as Apple's boring business keeps printing money",
-     "score": 0.052,
-     "url": "https://finance.yahoo.com/markets/stocks/article/nvidias-jensen-huang-lost-the-crown-as-apples-boring-business-keeps-printing-money-144500356.html"
+     "published": "2026-12-25T04:22:05Z",
+     "source": "Investing.com",
+     "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
+     "score": 0.599,
+     "url": "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html"
     }
    ]
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": 0.233,
+   "avg_score": 0.255,
    "label": "positive",
    "items": [
-    {
-     "published": "2026-12-24T14:39:11Z",
-     "source": "Yahoo Finance Video",
-     "title": "METR report finds Anthropic struggling to monitor its AI agents",
-     "score": -0.421,
-     "url": "https://finance.yahoo.com/video/metr-report-finds-anthropic-struggling-to-monitor-its-ai-agents-143911291.html"
-    },
-    {
-     "published": "2026-12-24T12:00:00Z",
-     "source": "Yahoo Finance Video",
-     "title": "The 10 biggest AI moments of 2026, ranked",
-     "score": 0.153,
-     "url": "https://finance.yahoo.com/video/10-biggest-ai-moments-2026-120000276.html"
-    },
     {
      "published": "2026-12-24T22:15:00Z",
      "source": "Unchained",
@@ -153,6 +139,20 @@
      "title": "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today",
      "score": 0.459,
      "url": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today"
+    },
+    {
+     "published": "2026-12-24T17:56:02Z",
+     "source": "Motley Fool",
+     "title": "Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap)",
+     "score": 0.402,
+     "url": "https://www.fool.com/investing/2026/12/24/how-much-alphabet-stake-spacex-anthropic-worth-now-significant-part-of-market-cap/"
+    },
+    {
+     "published": "2026-12-24T17:46:54Z",
+     "source": "24/7 Wall St.",
+     "title": "Buy Anthropic Near $153: Jefferies Calls for $165 After an 11% Pop \u2014 Scale In Above $140, Trim Near $185",
+     "score": -0.45,
+     "url": "https://247wallst.com/investing/2026/12/24/buy-anthropic-near-153-jefferies-calls-for-165-after-an-11-pop-scale-in-above-140-trim-near-185/"
     }
    ]
   },
@@ -389,9 +389,16 @@
   },
   "EOSE": {
    "headlines": 10,
-   "avg_score": 0.362,
+   "avg_score": 0.384,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-25T02:24:58Z",
+     "source": "Motley Fool",
+     "title": "Why Eos Energy Enterprises  Stock Soared 17% Higher Today",
+     "score": 0.382,
+     "url": "https://www.fool.com/investing/2026/12/24/why-eos-energy-stock-soared-17-higher-today/"
+    },
     {
      "published": "2026-12-23T22:00:56Z",
      "source": "Trefis",
@@ -454,13 +461,6 @@
      "title": "Eos Energy Enterprises (EOSE) Stock Looks Fully Priced After Revenue Jump",
      "score": 0.878,
      "url": "https://finance.yahoo.com/markets/stocks/articles/eos-energy-enterprises-eose-stock-131808170.html"
-    },
-    {
-     "published": "2026-11-06T07:11:28Z",
-     "source": "GuruFocus.com",
-     "title": "Eos Energy Enterprises Inc (EOSE) Q3 2026 Earnings Call Highlights: Record Revenue and Margin ...",
-     "score": 0.166,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/eos-energy-enterprises-inc-eose-071128915.html"
     }
    ]
   },
@@ -543,7 +543,7 @@
   },
   "MU": {
    "headlines": 10,
-   "avg_score": 0.225,
+   "avg_score": 0.201,
    "label": "positive",
    "items": [
     {
@@ -554,11 +554,11 @@
      "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html"
     },
     {
-     "published": "2026-12-24T13:00:00Z",
-     "source": "Yahoo Finance",
-     "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-     "score": 0.511,
-     "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
+     "published": "2026-12-25T05:37:01Z",
+     "source": "Motley Fool",
+     "title": "Do Longer Contracts Make Micron Stock a Buy?",
+     "score": 0.273,
+     "url": "https://www.fool.com/investing/2026/12/25/do-longer-contracts-make-micron-stock-a-buy/"
     },
     {
      "published": "2026-12-24T22:36:22Z",
@@ -624,13 +624,6 @@
    "label": "mixed/neutral",
    "items": [
     {
-     "published": "2026-12-24T13:00:00Z",
-     "source": "Yahoo Finance",
-     "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-     "score": 0.511,
-     "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
-    },
-    {
      "published": "2026-12-25T01:35:02Z",
      "source": "Motley Fool",
      "title": "Where Will Sandisk Stock Be by the End of 2027?",
@@ -687,6 +680,13 @@
      "url": "https://finance.yahoo.com/technology/articles/micron-sandisk-sk-hynix-stocks-145702617.html"
     },
     {
+     "published": "2026-12-24T13:00:00Z",
+     "source": "Yahoo Finance",
+     "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+     "score": 0.511,
+     "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html"
+    },
+    {
      "published": "2026-12-24T12:51:02Z",
      "source": "Motley Fool",
      "title": "Micron, Sandisk, or SK Hynix? Here's the 1 Memory Stock I'd Buy for 2027.",
@@ -697,7 +697,7 @@
   },
   "TSLA": {
    "headlines": 10,
-   "avg_score": 0.307,
+   "avg_score": 0.229,
    "label": "positive",
    "items": [
     {
@@ -722,18 +722,25 @@
      "url": "https://finance.yahoo.com/video/teslas-cybercab-turns-a-29990-car-into-recurring-revenue-151357054.html"
     },
     {
-     "published": "2026-12-24T14:57:02Z",
-     "source": "Yahoo Finance Video",
-     "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-     "score": 0.557,
-     "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html"
+     "published": "2026-12-25T03:05:01Z",
+     "source": "Motley Fool",
+     "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
+     "score": 0.077,
+     "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/"
     },
     {
-     "published": "2026-12-24T14:15:47Z",
-     "source": "Yahoo Finance Video",
-     "title": "Who is responsible when a car with no steering wheel crashes?",
-     "score": 0.026,
-     "url": "https://finance.yahoo.com/video/who-is-responsible-when-a-car-with-no-steering-wheel-crashes-141547820.html"
+     "published": "2026-12-25T02:37:00Z",
+     "source": "TheStreet",
+     "title": "Uber founder sends Elon Musk a rare message",
+     "score": 0.0,
+     "url": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab"
+    },
+    {
+     "published": "2026-12-25T01:30:04Z",
+     "source": "Benzinga",
+     "title": "Tesla Plans Thousands of New Jobs in Germany\u2019s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
+     "score": 0.103,
+     "url": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html"
     },
     {
      "published": "2026-12-24T21:45:20Z",
@@ -762,19 +769,12 @@
      "title": "Tesla Delivers First $29,990 Cybercab to Private Customer",
      "score": 0.421,
      "url": "https://finance.yahoo.com/technology/articles/tesla-delivers-first-29-990-173834283.html"
-    },
-    {
-     "published": "2026-12-24T17:38:30Z",
-     "source": "GuruFocus.com",
-     "title": "Elon Musk Delivers on Major Tesla Promise Before 2027",
-     "score": 0.377,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-delivers-major-tesla-173830009.html"
     }
    ]
   },
   "SPCX": {
    "headlines": 10,
-   "avg_score": 0.257,
+   "avg_score": 0.341,
    "label": "positive",
    "items": [
     {
@@ -783,20 +783,6 @@
      "title": "US-China extend trade truce, SK Hynix commits $10B to AI, SpaceX admits slowing Ukraine Starlink",
      "score": 0.727,
      "url": "https://finance.yahoo.com/video/us-china-extend-trade-truce-sk-hynix-commits-10b-to-ai-spacex-admits-slowing-ukraine-starlink-144212130.html"
-    },
-    {
-     "published": "2026-12-24T14:57:02Z",
-     "source": "Yahoo Finance Video",
-     "title": "Magnificent 7 stocks need this to go right in 2027 to get their magic back",
-     "score": 0.557,
-     "url": "https://finance.yahoo.com/video/magnificent-7-stocks-need-this-to-go-right-in-2027-to-get-their-magic-back-145702556.html"
-    },
-    {
-     "published": "2026-12-24T14:01:41Z",
-     "source": "Yahoo Finance Video",
-     "title": "How Starship is rapidly becoming SpaceX's 'secret weapon'",
-     "score": -0.296,
-     "url": "https://finance.yahoo.com/video/how-starship-is-rapidly-becoming-spacexs-secret-weapon-140141797.html"
     },
     {
      "published": "2026-12-24T23:48:01Z",
@@ -846,6 +832,20 @@
      "title": "Nvidia Reportedly Gave SpaceX Bigger Rebates in Some Quarters Than All Other Customers Combined. So What\u2019s Left for Nvidia\u2019s Margins?",
      "score": 0.0,
      "url": "https://www.tikr.com/blog/nvidia-reportedly-gave-spacex-bigger-rebates-in-some-quarters-than-all-other-customers-combined-so-whats-left-for-nvidias-margins?ref=yahoofinance&tlnk=yf-261224-fc69w7w4"
+    },
+    {
+     "published": "2026-12-24T18:14:57Z",
+     "source": "Barchart",
+     "title": "SpaceX Stock: Inside Elon Musk\u2019s Huge Bet on Nvidia Chips",
+     "score": 0.318,
+     "url": "https://www.barchart.com/story/news/9430980/spacex-stock-inside-elon-musks-huge-bet-on-nvidia-chips"
+    },
+    {
+     "published": "2026-12-24T18:06:23Z",
+     "source": "TIKR",
+     "title": "Forget Nvidia: Super Micro Has More Riding on SpaceX\u2019s $250 Billion Chip Plan",
+     "score": 0.784,
+     "url": "https://www.tikr.com/blog/forget-nvidia-super-micro-has-more-riding-on-spacexs-250-billion-chip-plan?ref=yahoofinance&tlnk=yf-261224-qjj4cm72"
     }
    ]
   },
@@ -1082,9 +1082,16 @@
   },
   "AVGO": {
    "headlines": 10,
-   "avg_score": 0.301,
+   "avg_score": 0.296,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-25T06:31:02Z",
+     "source": "Motley Fool",
+     "title": "Michael Burry Just Bought Broadcom Stock and Got Out of Nvidia. Here's What I Think About Broadcom.",
+     "score": 0.691,
+     "url": "https://www.fool.com/investing/2026/12/25/michael-burry-just-bought-broadcom-stock-and-got-out-of-nvidia-here-s-what-i-think-about-broadcom/"
+    },
     {
      "published": "2026-12-24T22:36:22Z",
      "source": "Stocktwits",
@@ -1147,21 +1154,28 @@
      "title": "Michael Burry Bets Big on Broadcom Stock After Rival Exit",
      "score": -0.103,
      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-bets-big-broadcom-173847280.html"
-    },
-    {
-     "published": "2026-12-24T17:37:00Z",
-     "source": "GuruFocus.com",
-     "title": "Michael Burry Buys Broadcom Stock, Calling It a 'Natural Winner' in AI",
-     "score": 0.743,
-     "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-buys-broadcom-stock-173700473.html"
     }
    ]
   },
   "TSM": {
    "headlines": 10,
-   "avg_score": 0.367,
+   "avg_score": 0.541,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-25T03:43:02Z",
+     "source": "Insider Monkey",
+     "title": "5 Best Long-Term Stocks To Buy According to English Capital Management",
+     "score": 0.848,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-long-term-stocks-034302708.html"
+    },
+    {
+     "published": "2026-12-25T02:10:21Z",
+     "source": "Insider Monkey",
+     "title": "5 Stocks That Will Make You Rich Over the Next 5 Years",
+     "score": 0.939,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/5-stocks-rich-over-next-021021479.html"
+    },
     {
      "published": "2026-12-24T22:10:06Z",
      "source": "TipRanks",
@@ -1217,20 +1231,6 @@
      "title": "TSMC Is 28% Below Its High. A Vice President and Another Executive\u2019s Spouse Just Bought $171,000 of Stock",
      "score": 0.296,
      "url": "https://www.tikr.com/blog/tsmc-is-28-below-its-high-a-vice-president-and-another-executives-spouse-just-bought-171000-of-stock?ref=yahoofinance&tlnk=yf-261224-jq5ffqf6"
-    },
-    {
-     "published": "2026-12-24T13:06:33Z",
-     "source": "TIKR",
-     "title": "\u201cJust Two Stocks,\u201d Micron and Nvidia, Drive About Half of Expected S&P Earnings Growth, Sonders Says. Index Funds Ride Them",
-     "score": 0.7,
-     "url": "https://www.tikr.com/blog/just-two-stocks-micron-and-nvidia-drive-about-half-of-expected-sp-earnings-growth-sonders-says-index-funds-ride-them?ref=yahoofinance&tlnk=yf-261224-79vmrg7c"
-    },
-    {
-     "published": "2026-12-24T13:01:09Z",
-     "source": "TIKR",
-     "title": "China Curbs Are \u201cEconomically Irrelevant for Nvidia at Worst,\u201d per Gavin Baker. It Will Sell Every Rubin It Can Make",
-     "score": -0.66,
-     "url": "https://www.tikr.com/blog/china-curbs-are-economically-irrelevant-for-nvidia-at-worst-per-gavin-baker-it-will-sell-every-rubin-it-can-make?ref=yahoofinance&tlnk=yf-261224-4543jp4j"
     }
    ]
   },
@@ -1313,7 +1313,7 @@
   },
   "SKHY": {
    "headlines": 10,
-   "avg_score": 0.544,
+   "avg_score": 0.531,
    "label": "positive",
    "items": [
     {
@@ -1322,13 +1322,6 @@
      "title": "US-China extend trade truce, SK Hynix commits $10B to AI, SpaceX admits slowing Ukraine Starlink",
      "score": 0.727,
      "url": "https://finance.yahoo.com/video/us-china-extend-trade-truce-sk-hynix-commits-10b-to-ai-spacex-admits-slowing-ukraine-starlink-144212130.html"
-    },
-    {
-     "published": "2026-12-24T13:57:39Z",
-     "source": "Yahoo Finance Video",
-     "title": "SK Hynix commits $10B in 2027 to chip and AI ventures fund",
-     "score": 0.103,
-     "url": "https://finance.yahoo.com/video/sk-hynix-commits-10b-in-2027-to-chip-and-ai-ventures-fund-135739862.html"
     },
     {
      "published": "2026-12-24T19:17:54Z",
@@ -1385,6 +1378,13 @@
      "title": "SK Hynix Put $10 Billion Into AI the Same Day the SK Chairman\u2019s $706 Million Divorce Bill Became Final",
      "score": 0.572,
      "url": "https://247wallst.com/investing/2026/12/24/sk-hynix-put-10-billion-into-ai-the-same-day-the-sk-chairmans-706-million-divorce-bill-became-final/"
+    },
+    {
+     "published": "2026-12-24T15:06:41Z",
+     "source": "TIKR",
+     "title": "Micron Can \u201cHave People Deal With More Problems Rather Than Have More People,\u201d Says Its CFO. Profits Should Outrun Headcount",
+     "score": -0.024,
+     "url": "https://www.tikr.com/blog/micron-can-have-people-deal-with-more-problems-rather-than-have-more-people-says-its-cfo-profits-should-outrun-headcount?ref=yahoofinance&tlnk=yf-261224-jrpxwwpg"
     }
    ]
   },
@@ -1852,16 +1852,9 @@
   },
   "COIN": {
    "headlines": 10,
-   "avg_score": 0.202,
+   "avg_score": 0.262,
    "label": "positive",
    "items": [
-    {
-     "published": "2026-12-24T11:00:00Z",
-     "source": "Yahoo Finance Video",
-     "title": "Former CFTC Chair: Nothing you do with money is private anymore",
-     "score": 0.324,
-     "url": "https://finance.yahoo.com/video/former-cftc-chair-nothing-money-110000149.html"
-    },
     {
      "published": "2026-12-24T22:10:38Z",
      "source": "Simply Wall St.",
@@ -1924,6 +1917,13 @@
      "title": "Michael Saylor\u2019s Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week",
      "score": -0.026,
      "url": "https://247wallst.com/investing/2026/12/24/michael-saylors-strategy-kept-buying-bitcoin-this-week-today-the-stock-is-rising-7-and-is-up-23-in-a-week/"
+    },
+    {
+     "published": "2026-12-24T16:43:59Z",
+     "source": "BeInCrypto",
+     "title": "Meet the BeInCrypto Traders' Choice Awards 2026 Winners",
+     "score": 0.927,
+     "url": "https://beincrypto.com/meet-the-beincrypto-traders-choice-awards-2026-winners/?utm_source=yahoo&utm_medium=syndication"
     }
    ]
   },
