@@ -1,5 +1,5 @@
 {
- "scored_at_vancouver": "2026-12-25 12:27",
+ "scored_at_vancouver": "2026-12-25 12:29",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
