@@ -1,6 +1,6 @@
 {
- "pulled_at_utc": "2026-12-24T22:30:38+00:00",
- "pulled_at_vancouver": "2026-12-24 15:30",
+ "pulled_at_utc": "2026-12-25T01:20:40+00:00",
+ "pulled_at_vancouver": "2026-12-24 18:20",
  "quotes": {
   "NVDA": {
    "last": 141.83,
@@ -61,7 +61,7 @@
    "high": 220.74,
    "low": 211.3503,
    "source": "yahoo",
-   "postMarketPrice": 212.0,
+   "postMarketPrice": 211.9,
    "bid": 212.0,
    "ask": 212.09,
    "regularMarketPrice": 212.42,
@@ -98,7 +98,7 @@
    "prev_close": 771.03,
    "open": 764.835,
    "high": 783.1237,
-   "low": 755.28,
+   "low": 755.34,
    "source": "yahoo",
    "postMarketPrice": 757.34,
    "bid": 765.58,
@@ -110,7 +110,7 @@
    "last": 87.46,
    "prev_close": 87.315,
    "open": 86.46,
-   "high": 91.5,
+   "high": 91.51,
    "low": 86.44,
    "source": "yahoo",
    "postMarketPrice": 87.33,
@@ -124,7 +124,7 @@
    "prev_close": 394.02,
    "open": 399.0,
    "high": 399.41,
-   "low": 393.0,
+   "low": 393.03,
    "source": "yahoo",
    "postMarketPrice": 392.14,
    "bid": 391.73,
@@ -497,7 +497,7 @@
    "name": "BEZ"
   },
   "EOSU": {
-   "last": 0.8543,
+   "last": 0.854,
    "prev_close": 0.64,
    "open": 0.6539,
    "high": 0.867,
@@ -730,7 +730,7 @@
    "prev_close": 9.89,
    "open": 9.13,
    "high": 9.54,
-   "low": 8.325,
+   "low": 8.32,
    "source": "yahoo",
    "postMarketPrice": 8.7,
    "bid": 8.7,
@@ -743,7 +743,7 @@
    "last": 740.23,
    "prev_close": 734.44,
    "open": 736.62,
-   "high": 740.47,
+   "high": 740.46,
    "low": 736.28,
    "source": "yahoo",
    "postMarketPrice": 739.841,
@@ -815,39 +815,39 @@
    "name": "Nasdaq Composite"
   },
   "EURUSD=X": {
-   "last": 1.07,
-   "prev_close": 1.0703,
-   "open": 1.0679,
-   "high": 1.0719,
-   "low": 1.0676,
+   "last": 1.0702,
+   "prev_close": 1.0675,
+   "open": 1.0708,
+   "high": 1.0714,
+   "low": 1.0699,
    "source": "yahoo",
    "bid": 1.0669,
    "ask": 1.0663,
-   "regularMarketPrice": 1.07,
+   "regularMarketPrice": 1.0702,
    "name": "Euro / US dollar"
   },
   "USDCAD=X": {
-   "last": 1.434,
-   "prev_close": 1.4343,
-   "open": 1.4365,
-   "high": 1.4369,
-   "low": 1.4305,
+   "last": 1.4333,
+   "prev_close": 1.4367,
+   "open": 1.4339,
+   "high": 1.434,
+   "low": 1.4322,
    "source": "yahoo",
    "bid": 1.4419,
    "ask": 1.4424,
-   "regularMarketPrice": 1.434,
+   "regularMarketPrice": 1.4333,
    "name": "US dollar / Canadian dollar"
   },
   "USDJPY=X": {
-   "last": 161.954,
-   "prev_close": 161.609,
-   "open": 161.767,
-   "high": 162.034,
-   "low": 161.705,
+   "last": 161.908,
+   "prev_close": 161.809,
+   "open": 161.934,
+   "high": 161.981,
+   "low": 161.83,
    "source": "yahoo",
    "bid": 161.779,
    "ask": 161.807,
-   "regularMarketPrice": 161.954,
+   "regularMarketPrice": 161.908,
    "name": "US dollar / yen"
   },
   "DX-Y.NYB": {
@@ -863,23 +863,23 @@
    "name": "US dollar index"
   },
   "BTC-USD": {
-   "last": 49430.4883,
+   "last": 49408.5312,
    "prev_close": 46998.7852,
-   "open": 47000.4688,
-   "high": 49840.7656,
-   "low": 46905.8398,
+   "open": 49192.8125,
+   "high": 49489.4297,
+   "low": 49099.4258,
    "source": "yahoo",
-   "regularMarketPrice": 49430.49,
+   "regularMarketPrice": 49408.53,
    "name": "Bitcoin"
   },
   "ETH-USD": {
-   "last": 1567.05,
+   "last": 1564.03,
    "prev_close": 1524.1122,
-   "open": 1524.0959,
-   "high": 1598.8585,
-   "low": 1520.5728,
+   "open": 1560.1012,
+   "high": 1566.4341,
+   "low": 1555.7148,
    "source": "yahoo",
-   "regularMarketPrice": 1567.05,
+   "regularMarketPrice": 1564.03,
    "name": "Ether"
   },
   "CL=F": {
@@ -910,7 +910,7 @@
    "last": 5.5135,
    "prev_close": 5.411,
    "open": 5.5005,
-   "high": 5.5475,
+   "high": 5.548,
    "low": 5.473,
    "source": "yahoo",
    "bid": 5.5,
@@ -945,60 +945,60 @@
  },
  "options_saved": {
   "NVDA": [
-   "2026-12-24",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-30"
   ],
   "ANT": [
-   "2026-12-24",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-08"
   ],
   "NBIS": [
-   "2026-12-24",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-08"
   ],
   "IREN": [
-   "2026-12-24",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-08"
   ],
   "BE": [
-   "2026-12-24",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-08"
   ],
   "EOSE": [
-   "2026-12-24",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-08"
   ],
   "AMD": [
-   "2026-12-24",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-30"
   ],
   "MU": [
-   "2026-12-24",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-30"
   ],
   "SNDK": [
-   "2026-12-24",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-08"
   ],
   "TSLA": [
-   "2026-12-24",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-30"
   ],
   "SPCX": [
-   "2026-12-24",
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-30"
   ],
   "PLTR": [
-   "2026-12-24",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-08"
   ],
   "CRWV": [
-   "2026-12-24",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-08"
   ],
   "MSTR": [
-   "2026-12-24",
-   "2026-12-31"
+   "2026-12-31",
+   "2027-01-08"
   ]
  },
  "errors": [
