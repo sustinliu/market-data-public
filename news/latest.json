@@ -1,5 +1,5 @@
 {
- "scored_at_vancouver": "2026-12-25 23:43",
+ "scored_at_vancouver": "2026-12-26 00:10",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
@@ -52,16 +52,16 @@
     {
      "published": "2026-12-25T22:25:01Z",
      "source": "Motley Fool",
-     "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-     "score": 0.382,
-     "url": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/"
+     "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+     "score": 0.599,
+     "url": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/"
     },
     {
      "published": "2026-12-25T22:25:01Z",
      "source": "Motley Fool",
-     "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
-     "score": 0.599,
-     "url": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/"
+     "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+     "score": 0.382,
+     "url": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/"
     },
     {
      "published": "2026-12-25T21:02:45Z",
@@ -543,9 +543,16 @@
   },
   "MU": {
    "headlines": 10,
-   "avg_score": 0.174,
+   "avg_score": 0.24,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-26T06:51:19Z",
+     "source": "IntelliNews",
+     "title": "South Korea's chipmakers turn their Big Tech customers into lenders - IntelliNews Lambda",
+     "score": 0.273,
+     "url": "http://www.intellinews.com/south-koreas-chipmakers-turn-their-big-tech-customers-into-lenders-intellinews-lambda/"
+    },
     {
      "published": "2026-12-26T02:30:07Z",
      "source": "Benzinga",
@@ -608,13 +615,6 @@
      "title": "Lam Research Is Down 10% in a Week. What Will It Take to Get LRCX Stock Back to $195?",
      "score": 0.0,
      "url": "https://www.tikr.com/blog/lam-research-is-down-10-in-a-week-what-will-it-take-to-get-lrcx-stock-back-to-195?ref=yahoofinance&tlnk=yf-261225-q5h7r6m4"
-    },
-    {
-     "published": "2026-12-25T15:09:41Z",
-     "source": "24/7 Wall St.",
-     "title": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
-     "score": -0.382,
-     "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/"
     }
    ]
   },
@@ -1313,9 +1313,16 @@
   },
   "SKHY": {
    "headlines": 10,
-   "avg_score": 0.288,
+   "avg_score": 0.283,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-26T06:51:19Z",
+     "source": "IntelliNews",
+     "title": "South Korea's chipmakers turn their Big Tech customers into lenders - IntelliNews Lambda",
+     "score": 0.273,
+     "url": "http://www.intellinews.com/south-koreas-chipmakers-turn-their-big-tech-customers-into-lenders-intellinews-lambda/"
+    },
     {
      "published": "2026-12-25T15:09:41Z",
      "source": "24/7 Wall St.",
@@ -1378,13 +1385,6 @@
      "title": "SK Hynix Takes Its AI Ambitions in an Unexpected Direction",
      "score": 0.382,
      "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-takes-ai-ambitions-163347146.html"
-    },
-    {
-     "published": "2026-12-24T15:56:02Z",
-     "source": "24/7 Wall St.",
-     "title": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800?",
-     "score": 0.329,
-     "url": "https://247wallst.com/investing/2026/12/24/micron-has-soared-171-this-year-but-memory-fears-linger-what-will-it-take-to-get-mu-stock-back-to-800/"
     }
    ]
   },
