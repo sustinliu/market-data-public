@@ -1,12 +1,12 @@
 {
- "pulled_at_utc": "2026-12-26T01:29:00+00:00",
- "pulled_at_vancouver": "2026-12-25 18:29",
+ "pulled_at_utc": "2026-12-26T06:42:35+00:00",
+ "pulled_at_vancouver": "2026-12-25 23:42",
  "market": {
   "session_today": false,
   "open_now": false,
   "next_session": "2026-12-28",
   "next_session_half_day": false,
-  "closed_today": "Christmas Day"
+  "closed_today": "Saturday"
  },
  "quotes": {
   "NVDA": {
@@ -1195,16 +1195,15 @@
    "last": 1.4341,
    "prev_close": 1.4367,
    "open": 1.4339,
-   "high": 1.4348,
-   "low": 1.4322,
+   "high": 1.4341,
+   "low": 1.4339,
    "source": "yahoo",
-   "last_time_utc": "2026-12-26T00:00:01+00:00",
+   "last_time_utc": "2026-12-26T05:20:23+00:00",
    "bid": 1.4419,
    "ask": 1.4424,
    "regularMarketPrice": 1.4341,
    "check_source": "cnbc",
    "check_last": 1.4341,
-   "sources_gap_pct": 0.0,
    "name": "US dollar / Canadian dollar"
   },
   "USDJPY=X": {
@@ -1240,31 +1239,31 @@
    "name": "US dollar index"
   },
   "BTC-USD": {
-   "last": 49974.16,
+   "last": 48965.89,
    "prev_close": 49187.4961,
    "open": 49857.883,
-   "high": 49965.8,
-   "low": 49705.94,
+   "high": 50038.78,
+   "low": 48758.344,
    "source": "yahoo",
-   "last_time_utc": "2026-12-26T01:29:38+00:00",
-   "regularMarketPrice": 49974.16,
+   "last_time_utc": "2026-12-26T06:43:27+00:00",
+   "regularMarketPrice": 48965.89,
    "check_source": "cnbc",
-   "check_last": 49974.25,
+   "check_last": 48965.89,
    "sources_gap_pct": 0.0,
    "name": "Bitcoin"
   },
   "ETH-USD": {
-   "last": 1589.49,
+   "last": 1557.52,
    "prev_close": 1559.9957,
    "open": 1587.8922,
-   "high": 1590.8057,
-   "low": 1582.0345,
+   "high": 1592.502,
+   "low": 1552.1602,
    "source": "yahoo",
-   "last_time_utc": "2026-12-26T01:29:42+00:00",
-   "regularMarketPrice": 1589.49,
+   "last_time_utc": "2026-12-26T06:43:22+00:00",
+   "regularMarketPrice": 1557.52,
    "check_source": "cnbc",
-   "check_last": 1589.86,
-   "sources_gap_pct": 0.02,
+   "check_last": 1557.52,
+   "sources_gap_pct": 0.0,
    "name": "Ether"
   },
   "CL=F": {

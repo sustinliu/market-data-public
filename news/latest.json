@@ -1,18 +1,32 @@
 {
- "scored_at_vancouver": "2026-12-25 18:30",
+ "scored_at_vancouver": "2026-12-25 23:43",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.211,
+   "avg_score": 0.289,
    "label": "positive",
    "items": [
     {
-     "published": "2026-12-25T14:00:00Z",
-     "source": "Yahoo Finance",
-     "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
-     "score": 0.382,
-     "url": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html"
+     "published": "2026-12-26T05:24:02Z",
+     "source": "Motley Fool",
+     "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+     "score": 0.511,
+     "url": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/"
+    },
+    {
+     "published": "2026-12-26T04:12:02Z",
+     "source": "Motley Fool",
+     "title": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
+     "score": 0.402,
+     "url": "https://www.fool.com/investing/2026/12/25/corning-hasn-t-raised-its-dividend-since-2023-here-s-what-i-expect-in-2027/"
+    },
+    {
+     "published": "2026-12-26T01:51:02Z",
+     "source": "Motley Fool",
+     "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+     "score": 0.751,
+     "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/"
     },
     {
      "published": "2026-12-26T01:20:02Z",
@@ -38,16 +52,16 @@
     {
      "published": "2026-12-25T22:25:01Z",
      "source": "Motley Fool",
-     "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
-     "score": 0.599,
-     "url": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/"
+     "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+     "score": 0.382,
+     "url": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/"
     },
     {
      "published": "2026-12-25T22:25:01Z",
      "source": "Motley Fool",
-     "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
-     "score": 0.382,
-     "url": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/"
+     "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+     "score": 0.599,
+     "url": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/"
     },
     {
      "published": "2026-12-25T21:02:45Z",
@@ -62,26 +76,12 @@
      "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
      "score": -0.796,
      "url": "https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/"
-    },
-    {
-     "published": "2026-12-25T19:50:02Z",
-     "source": "Motley Fool",
-     "title": "Warren Buffett Said This Is the Best Investment for Most People, and It Could Turn $500 per Month Into $1.7 Million",
-     "score": 0.772,
-     "url": "https://www.fool.com/investing/2026/12/25/warren-buffett-said-this-is-the-best-investment-for-most-people-and-it-could-turn-usd500-per-month-into-usd1-7-million/"
-    },
-    {
-     "published": "2026-12-25T19:26:02Z",
-     "source": "Motley Fool",
-     "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
-     "score": -0.273,
-     "url": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/"
     }
    ]
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": 0.47,
+   "avg_score": 0.519,
    "label": "positive",
    "items": [
     {
@@ -90,6 +90,13 @@
      "title": "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
      "score": 0.782,
      "url": "https://finance.yahoo.com/technology/ai/articles/billionaire-alex-karp-says-americans-000005610.html"
+    },
+    {
+     "published": "2026-12-25T22:15:00Z",
+     "source": "Unchained",
+     "title": "Why This Cryptographer Says Claude\u2019s 222 Notes \u2018Throw Things at the Wall\u2019",
+     "score": 0.34,
+     "url": "https://unchainedcrypto.com/why-this-cryptographer-says-claudes-222-notes-throw-things-at-the-wall/"
     },
     {
      "published": "2026-12-25T18:00:04Z",
@@ -146,13 +153,6 @@
      "title": "Anthropic Just Gained 92% in a Month. Aschenbrenner\u2019s Fund Sees Run-Rate Revenue \u201cPlausibly Approaching $1T.\u201d Take Profits, or Buy More?",
      "score": 0.796,
      "url": "https://www.tikr.com/blog/anthropic-just-gained-92-in-a-month-aschenbrenners-fund-sees-run-rate-revenue-plausibly-approaching-1t-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261225-4625g3gf"
-    },
-    {
-     "published": "2026-12-25T14:07:53Z",
-     "source": "TIKR",
-     "title": "Musk on Anthropic\u2019s AI Agents: \u201cDoesn\u2019t Sound Like the Humans Are Fully in Control.\u201d That\u2019s a Regulatory Risk for Anthropic",
-     "score": -0.153,
-     "url": "https://www.tikr.com/blog/musk-on-anthropics-ai-agents-doesnt-sound-like-the-humans-are-fully-in-control-thats-a-regulatory-risk-for-anthropic?ref=yahoofinance&tlnk=yf-261225-m64mchfr"
     }
    ]
   },
@@ -543,9 +543,23 @@
   },
   "MU": {
    "headlines": 10,
-   "avg_score": 0.14,
-   "label": "mixed/neutral",
+   "avg_score": 0.174,
+   "label": "positive",
    "items": [
+    {
+     "published": "2026-12-26T02:30:07Z",
+     "source": "Benzinga",
+     "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+     "score": 0.421,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html"
+    },
+    {
+     "published": "2026-12-26T02:06:05Z",
+     "source": "Simply Wall St.",
+     "title": "Micron Technology (MU) Commits $3 Billion To Secure Rare Earth Supplies",
+     "score": 0.66,
+     "url": "https://finance.yahoo.com/technology/articles/micron-technology-mu-commits-3-020605029.html"
+    },
     {
      "published": "2026-12-25T20:02:34Z",
      "source": "24/7 Wall St.",
@@ -601,20 +615,6 @@
      "title": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
      "score": -0.382,
      "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/"
-    },
-    {
-     "published": "2026-12-25T14:37:17Z",
-     "source": "TIKR",
-     "title": "Opinion: Buy \u201cthe Best Memory,\u201d Not the Whole AI Basket, per Stuart Kaiser. So Which Memory Stock Makes the Cut?",
-     "score": 0.296,
-     "url": "https://www.tikr.com/blog/opinion-buy-the-best-memory-not-the-whole-ai-basket-per-stuart-kaiser-so-which-memory-stock-makes-the-cut?ref=yahoofinance&tlnk=yf-261225-wpx68qhr"
-    },
-    {
-     "published": "2026-12-25T14:37:14Z",
-     "source": "TIKR",
-     "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide",
-     "score": 0.44,
-     "url": "https://www.tikr.com/blog/micron-now-holds-a-9-6-stake-in-wolfspeed-after-its-600-million-deal-memory-profits-are-buying-into-silicon-carbide?ref=yahoofinance&tlnk=yf-261225-j5v5vj23"
     }
    ]
   },
@@ -697,9 +697,37 @@
   },
   "TSLA": {
    "headlines": 10,
-   "avg_score": 0.123,
+   "avg_score": 0.106,
    "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2026-12-26T03:08:25Z",
+     "source": "Simply Wall St.",
+     "title": "Tesla (TSLA) Could Top 500,000 Deliveries In Q4 2026",
+     "score": -0.273,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-top-500-030825077.html"
+    },
+    {
+     "published": "2026-12-26T03:03:00Z",
+     "source": "TheStreet",
+     "title": "Lucid sends Elon Musk a 35,000-car message",
+     "score": 0.0,
+     "url": "https://www.thestreet.com/automotive/lucid-scaling-robotaxi-faster-sends-elon-musk-tesla-message"
+    },
+    {
+     "published": "2026-12-26T02:30:07Z",
+     "source": "Benzinga",
+     "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+     "score": 0.421,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html"
+    },
+    {
+     "published": "2026-12-26T01:51:02Z",
+     "source": "Motley Fool",
+     "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+     "score": 0.751,
+     "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/"
+    },
     {
      "published": "2026-12-25T19:03:00Z",
      "source": "TheStreet",
@@ -741,42 +769,21 @@
      "title": "Tesla \u201cHas Not Assumed Product Liability\u201d for Privately Owned Cybercabs, per Jim Chanos. So Who Pays When One Crashes?",
      "score": -0.052,
      "url": "https://www.tikr.com/blog/tesla-has-not-assumed-product-liability-for-privately-owned-cybercabs-per-jim-chanos-so-who-pays-when-one-crashes?ref=yahoofinance&tlnk=yf-261225-mww66473"
-    },
-    {
-     "published": "2026-12-25T09:30:02Z",
-     "source": "Motley Fool",
-     "title": "1 \"Magnificent Seven\" Stock to Buy Ahead of 2027, and 1 to Sell",
-     "score": 0.888,
-     "url": "https://www.fool.com/investing/2026/12/25/1-magnificent-seven-stock-buy-ahead-of-2027-1-to-sell/"
-    },
-    {
-     "published": "2026-12-25T03:05:01Z",
-     "source": "Motley Fool",
-     "title": "Wall Street Expects Tesla to Deliver About 479,600 Vehicles in Q4. This Is the Number That Would Make 2026 a Record Year.",
-     "score": 0.077,
-     "url": "https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/"
-    },
-    {
-     "published": "2026-12-25T02:37:00Z",
-     "source": "TheStreet",
-     "title": "Uber founder sends Elon Musk a rare message",
-     "score": 0.0,
-     "url": "https://www.thestreet.com/automotive/uber-founder-sends-elon-musk-message-tesla-cybercab"
-    },
-    {
-     "published": "2026-12-25T01:30:04Z",
-     "source": "Benzinga",
-     "title": "Tesla Plans Thousands of New Jobs in Germany\u2019s Giga Berlin Facility as Elon Musk Ramps Up Cybercab Ambitions",
-     "score": 0.103,
-     "url": "https://finance.yahoo.com/technology/articles/tesla-plans-thousands-jobs-germany-013004664.html"
     }
    ]
   },
   "SPCX": {
    "headlines": 10,
-   "avg_score": 0.364,
+   "avg_score": 0.348,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-26T02:30:07Z",
+     "source": "Benzinga",
+     "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+     "score": 0.421,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html"
+    },
     {
      "published": "2026-12-26T00:20:02Z",
      "source": "Motley Fool",
@@ -839,13 +846,6 @@
      "title": "SpaceX Has Been Public for 6 Months. Here's What a $1,000 IPO Investment Is Worth Now -- and What Comes Next.",
      "score": -0.064,
      "url": "https://www.fool.com/investing/2026/12/25/spacex-public-6-months-what-1000-ipo-investment-worth-now-what-comes-next/"
-    },
-    {
-     "published": "2026-12-25T14:22:52Z",
-     "source": "24/7 Wall St.",
-     "title": "Buy Alphabet Stock and You Get $364 Billion of SpaceX and Anthropic Thrown In",
-     "score": 0.586,
-     "url": "https://247wallst.com/investing/2026/12/25/buy-alphabet-stock-and-you-get-364-billion-of-spacex-and-anthropic-thrown-in/"
     }
    ]
   },
@@ -1082,9 +1082,16 @@
   },
   "AVGO": {
    "headlines": 10,
-   "avg_score": 0.346,
+   "avg_score": 0.356,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-26T04:20:02Z",
+     "source": "Motley Fool",
+     "title": "2027 Is About to Be a Banner Year for Broadcom. The Time to Buy Is Now.",
+     "score": 0.382,
+     "url": "https://www.fool.com/investing/2026/12/25/2027-is-about-to-be-a-banner-year-for-broadcom-the-time-to-buy-is-now/"
+    },
     {
      "published": "2026-12-25T23:09:04Z",
      "source": "Simply Wall St.",
@@ -1147,13 +1154,6 @@
      "title": "The Brutal Choice Between Intel and Broadcom: Burn $20B in Concrete or Print $45.3B in Cash",
      "score": -0.077,
      "url": "https://247wallst.com/investing/2026/12/25/the-brutal-choice-between-intel-and-broadcom-burn-20b-in-concrete-or-print-45-3b-in-cash/"
-    },
-    {
-     "published": "2026-12-25T12:37:30Z",
-     "source": "24/7 Wall St.",
-     "title": "Marvell Still Down 38% Over 3 Months Despite Recent Rebound: KeyBanc Analyst Expects 120% Gains Within 12 Months",
-     "score": 0.276,
-     "url": "https://247wallst.com/investing/2026/12/25/marvell-still-down-38-over-3-months-despite-recent-rebound-keybanc-analyst-expects-120-gains-within-12-months/"
     }
    ]
   },
@@ -1236,9 +1236,16 @@
   },
   "MRVL": {
    "headlines": 10,
-   "avg_score": 0.423,
+   "avg_score": 0.385,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-26T02:30:07Z",
+     "source": "Benzinga",
+     "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+     "score": 0.421,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html"
+    },
     {
      "published": "2026-12-25T16:33:31Z",
      "source": "24/7 Wall St.",
@@ -1301,13 +1308,6 @@
      "title": "Top Stock Reports for NextEra Energy, Union Pacific & Lockheed Martin",
      "score": 0.915,
      "url": "https://finance.yahoo.com/markets/stocks/articles/top-stock-reports-nextera-energy-183100154.html"
-    },
-    {
-     "published": "2026-12-24T18:26:07Z",
-     "source": "Reuters",
-     "title": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains",
-     "score": 0.807,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-edge-higher-104241217.html"
     }
    ]
   },
@@ -1467,9 +1467,16 @@
   },
   "LITE": {
    "headlines": 10,
-   "avg_score": 0.41,
+   "avg_score": 0.452,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-26T02:30:07Z",
+     "source": "Benzinga",
+     "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+     "score": 0.421,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html"
+    },
     {
      "published": "2026-12-25T14:06:54Z",
      "source": "TIKR",
@@ -1532,13 +1539,6 @@
      "title": "Lumentum Is Up 75% in 2026 and Marvell Is Up 94%: Take Profits, or Hold On?",
      "score": 0.761,
      "url": "https://www.tikr.com/blog/lumentum-is-up-75-in-2026-and-marvell-is-up-94-take-profits-or-hold-on?ref=yahoofinance&tlnk=yf-261224-24r93c66"
-    },
-    {
-     "published": "2026-12-24T01:50:23Z",
-     "source": "TIKR",
-     "title": "24% Upside for Coherent After the Chip-Curb Selloff? Bank of America Thinks So, and Here\u2019s How",
-     "score": 0.0,
-     "url": "https://www.tikr.com/blog/24-upside-for-coherent-after-the-chip-curb-selloff-bank-of-america-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261224-g8w7wv3m"
     }
    ]
   },
