@@ -20,10 +20,12 @@ Read without signing in, for example:
 | `dividends_splits/latest.json` | Dividends and splits of the last 2 years |
 | `news/latest.json` | Recent headlines per stock with a rough sentiment score |
 | `earnings/SYM.json` | Earnings dates, estimates and surprises |
+| `company/SYM.json` | Everything saved about one stock in one file: ratios, analysts, segments, earnings, SEC financials, insider trades and filings, fund holdings, House members' trades |
+| `congress/latest.json` | Trades reported by members of the US House in the last 90 days |
 | `options/SYM_EXPIRY.csv` | Newest saved chains, nearest 2 expiries (`options/DATE.txt` says which day) |
 | `intraday/SYM.csv` | 1-minute bars for the newest saved day, Vancouver time (`intraday/DATE.txt` says which day; `older_files` in the manifest lists any from an earlier day) |
 | `grades/summary.md` | Running score of the up/down calls (total, by day, calls waiting for the close, calls not accepted) |
 | `grades/graded.csv` | One row per call: date, symbol, call, prices, RIGHT/WRONG, or why it isn't graded |
 
 Sources: Yahoo Finance (yfinance), CNBC's and Nasdaq's public quote feeds, SEC EDGAR, BLS, BEA,
-US Treasury, New York Fed, FRED. Prices can be late or wrong.
+US Treasury, New York Fed, FRED, Clerk of the US House. Prices can be late or wrong.

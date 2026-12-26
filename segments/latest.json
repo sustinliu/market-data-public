@@ -1,5 +1,5 @@
 {
- "checked_at_vancouver": "2026-12-25 18:12",
+ "checked_at_vancouver": "2026-12-26 01:33",
  "source": "SEC EDGAR, XBRL in each company's newest filing",
  "notes": "Revenue in the currency shown, for the newest filed quarter (or year, for 10-K and 20-F). share_pct is the share of total revenue. Rows can include subtotals, and segments can be shown before sales between segments are taken out, so rows may add up to more than the total. `missing`: no tagged SEC filing yet (new listings), or it couldn't be read.",
  "stocks": {

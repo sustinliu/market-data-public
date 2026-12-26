@@ -1,7 +1,7 @@
 {
  "symbol": "VST",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-25 18:12",
+ "pulled_at_vancouver": "2026-12-26 01:33",
  "dates": [
   {
    "Earnings Date": "2027-02-25T13:00:00.000Z",
@@ -17,9 +17,9 @@
   },
   {
    "Earnings Date": "2026-08-10T10:00:00.000Z",
-   "EPS Estimate": 1.63,
+   "EPS Estimate": 1.66,
    "Reported EPS": 0.76,
-   "Surprise(%)": -53.4
+   "Surprise(%)": -54.2
   },
   {
    "Earnings Date": "2026-05-08T10:00:00.000Z",
@@ -35,15 +35,15 @@
   },
   {
    "Earnings Date": "2025-11-07T11:00:00.000Z",
-   "EPS Estimate": 1.4,
-   "Reported EPS": 1.38,
-   "Surprise(%)": -1.32
+   "EPS Estimate": 1.96,
+   "Reported EPS": 1.75,
+   "Surprise(%)": -10.54
   },
   {
    "Earnings Date": "2025-08-08T10:00:00.000Z",
-   "EPS Estimate": 1.05,
-   "Reported EPS": 0.71,
-   "Surprise(%)": -32.46
+   "EPS Estimate": 0.9,
+   "Reported EPS": 0.81,
+   "Surprise(%)": -9.77
   },
   {
    "Earnings Date": "2025-05-08T10:00:00.000Z",
@@ -65,15 +65,15 @@
   },
   {
    "Earnings Date": "2024-08-09T10:00:00.000Z",
-   "EPS Estimate": -0.94,
-   "Reported EPS": 0.8,
-   "Surprise(%)": 185.39
+   "EPS Estimate": 1.38,
+   "Reported EPS": 0.9,
+   "Surprise(%)": -34.85
   },
   {
    "Earnings Date": "2024-05-10T10:00:00.000Z",
-   "EPS Estimate": 0.97,
-   "Reported EPS": 0.24,
-   "Surprise(%)": -74.89
+   "EPS Estimate": 0.27,
+   "Reported EPS": -0.24,
+   "Surprise(%)": -189.21
   }
  ],
  "eps_estimate": [

@@ -1,7 +1,7 @@
 {
  "symbol": "MU",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-25 18:12",
+ "pulled_at_vancouver": "2026-12-26 01:33",
  "dates": [
   {
    "Earnings Date": "2027-03-24T20:00:00.000Z",
@@ -188,20 +188,20 @@
   {
    "period": "0y",
    "current": 180.21565,
-   "7daysAgo": 175.04932,
-   "30daysAgo": 175.58372,
+   "7daysAgo": 174.96713,
+   "30daysAgo": 175.08318,
    "60daysAgo": 175.46297,
-   "90daysAgo": 159.66069,
+   "90daysAgo": 160.04182,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1y",
    "current": 205.7411,
-   "7daysAgo": 203.7682,
-   "30daysAgo": 208.82883,
+   "7daysAgo": 203.60982,
+   "30daysAgo": 204.98972,
    "60daysAgo": 206.89381,
-   "90daysAgo": 179.30592,
+   "90daysAgo": 179.51343,
    "currency": "USD",
    "methodology": "normalized"
   }

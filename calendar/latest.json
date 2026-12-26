@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-25 18:12",
+ "pulled_at_vancouver": "2026-12-26 01:33",
  "source": "Yahoo (yfinance); holidays from NYSE",
  "notes": "Dates move. `date_is_estimate` true means the company has not confirmed the date. Revenue estimates for TSM and SKHY are in their home currency.",
  "earnings": [
@@ -324,12 +324,49 @@
    "shares": null
   }
  ],
- "market_holidays": [
+ "us_events_this_week": [
   {
-   "date": "2026-12-25",
-   "market": "closed",
-   "why": "Christmas Day"
+   "title": "CB Consumer Confidence",
+   "country": "USD",
+   "date": "2026-12-22T10:00:00-05:00",
+   "impact": "Medium",
+   "forecast": "101.6",
+   "previous": "103.3"
   },
+  {
+   "title": "Core PCE Price Index m/m",
+   "country": "USD",
+   "date": "2026-12-23T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "title": "Final GDP q/q",
+   "country": "USD",
+   "date": "2026-12-23T08:30:00-05:00",
+   "impact": "High",
+   "forecast": "4.3%",
+   "previous": "4.3%"
+  },
+  {
+   "title": "Final GDP Price Index q/q",
+   "country": "USD",
+   "date": "2026-12-23T08:30:00-05:00",
+   "impact": "Medium",
+   "forecast": "1.9%",
+   "previous": "1.9%"
+  },
+  {
+   "title": "Bank Holiday",
+   "country": "USD",
+   "date": "2026-12-25T08:00:00-05:00",
+   "impact": "Holiday",
+   "forecast": "",
+   "previous": ""
+  }
+ ],
+ "market_holidays": [
   {
    "date": "2027-01-01",
    "market": "closed",
@@ -344,6 +381,11 @@
    "date": "2027-02-15",
    "market": "closed",
    "why": "Washington's Birthday"
+  },
+  {
+   "date": "2027-03-26",
+   "market": "closed",
+   "why": "Good Friday"
   }
  ]
 }
