@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-25 18:12",
+ "scored_at_vancouver": "2026-12-25 18:30",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.249,
+   "avg_score": 0.211,
    "label": "positive",
    "items": [
     {
@@ -13,6 +13,13 @@
      "title": "My Christmas message to investors: Jensen Huang isn't your investment strategy",
      "score": 0.382,
      "url": "https://finance.yahoo.com/markets/stocks/article/my-christmas-message-to-investors-jensen-huang-isnt-your-investment-strategy-140000647.html"
+    },
+    {
+     "published": "2026-12-26T01:20:02Z",
+     "source": "Motley Fool",
+     "title": "If Wall Street\u2019s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027",
+     "score": 0.0,
+     "url": "https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/"
     },
     {
      "published": "2026-12-26T00:20:02Z",
@@ -69,13 +76,6 @@
      "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
      "score": -0.273,
      "url": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/"
-    },
-    {
-     "published": "2026-12-25T19:20:02Z",
-     "source": "Motley Fool",
-     "title": "1 Bold Prediction for GE Vernova in 2027",
-     "score": 0.382,
-     "url": "https://www.fool.com/investing/2026/12/25/1-bold-prediction-for-ge-vernova-in-2027/"
     }
    ]
   },
@@ -620,9 +620,16 @@
   },
   "SNDK": {
    "headlines": 10,
-   "avg_score": 0.27,
+   "avg_score": 0.235,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-26T01:06:03Z",
+     "source": "Simply Wall St.",
+     "title": "Nvidia Stock News Is Sending Investors Toward AI Infrastructure Leaders",
+     "score": -0.026,
+     "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-stock-news-sending-investors-010603422.html"
+    },
     {
      "published": "2026-12-25T20:02:34Z",
      "source": "24/7 Wall St.",
@@ -685,13 +692,6 @@
      "title": "Among Memory Makers, \u201cNAND Might Be the Most at Risk\u201d From China Chip Curbs. Sandisk Has Nowhere to Hide",
      "score": 0.133,
      "url": "https://www.tikr.com/blog/among-memory-makers-nand-might-be-the-most-at-risk-from-china-chip-curbs-sandisk-has-nowhere-to-hide?ref=yahoofinance&tlnk=yf-261224-jjqgj4wr"
-    },
-    {
-     "published": "2026-12-24T15:56:02Z",
-     "source": "24/7 Wall St.",
-     "title": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800?",
-     "score": 0.329,
-     "url": "https://247wallst.com/investing/2026/12/24/micron-has-soared-171-this-year-but-memory-fears-linger-what-will-it-take-to-get-mu-stock-back-to-800/"
     }
    ]
   },
