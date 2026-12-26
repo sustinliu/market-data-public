@@ -1,7 +1,7 @@
 {
  "symbol": "MSTR",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-24 19:08",
+ "pulled_at_vancouver": "2026-12-25 18:12",
  "dates": [
   {
    "Earnings Date": "2027-02-04T21:00:00.000Z",
@@ -41,15 +41,15 @@
   },
   {
    "Earnings Date": "2025-07-31T20:00:00.000Z",
-   "EPS Estimate": 6.76,
-   "Reported EPS": 32.6,
-   "Surprise(%)": 382.49
+   "EPS Estimate": 21.48,
+   "Reported EPS": 32.52,
+   "Surprise(%)": 51.4
   },
   {
    "Earnings Date": "2025-05-01T20:00:00.000Z",
-   "EPS Estimate": -0.11,
-   "Reported EPS": -16.49,
-   "Surprise(%)": -14890.91
+   "EPS Estimate": -0.02,
+   "Reported EPS": -16.53,
+   "Surprise(%)": -70752.98
   },
   {
    "Earnings Date": "2025-02-05T21:00:00.000Z",
@@ -59,15 +59,15 @@
   },
   {
    "Earnings Date": "2024-10-30T20:00:00.000Z",
-   "EPS Estimate": -0.12,
-   "Reported EPS": -1.72,
-   "Surprise(%)": -1298.37
+   "EPS Estimate": -0.02,
+   "Reported EPS": -1.56,
+   "Surprise(%)": -9354.55
   },
   {
    "Earnings Date": "2024-08-01T20:00:00.000Z",
-   "EPS Estimate": -0.11,
-   "Reported EPS": -0.57,
-   "Surprise(%)": -419.46
+   "EPS Estimate": -0.02,
+   "Reported EPS": -0.76,
+   "Surprise(%)": -3444.19
   },
   {
    "Earnings Date": "2024-04-29T20:00:00.000Z",

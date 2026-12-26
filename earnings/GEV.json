@@ -1,7 +1,7 @@
 {
  "symbol": "GEV",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-24 19:08",
+ "pulled_at_vancouver": "2026-12-25 18:12",
  "dates": [
   {
    "Earnings Date": "2027-01-27T13:00:00.000Z",
@@ -23,15 +23,15 @@
   },
   {
    "Earnings Date": "2026-04-22T10:00:00.000Z",
-   "EPS Estimate": 2.0,
-   "Reported EPS": 17.44,
-   "Surprise(%)": 771.56
+   "EPS Estimate": 1.67,
+   "Reported EPS": 2.01,
+   "Surprise(%)": 20.38
   },
   {
    "Earnings Date": "2026-01-28T11:00:00.000Z",
-   "EPS Estimate": 3.22,
-   "Reported EPS": 13.39,
-   "Surprise(%)": 316.08
+   "EPS Estimate": 3.14,
+   "Reported EPS": 12.91,
+   "Surprise(%)": 310.91
   },
   {
    "Earnings Date": "2025-10-22T10:00:00.000Z",
@@ -53,9 +53,9 @@
   },
   {
    "Earnings Date": "2025-01-22T11:00:00.000Z",
-   "EPS Estimate": 2.49,
-   "Reported EPS": 1.73,
-   "Surprise(%)": -30.6
+   "EPS Estimate": 2.37,
+   "Reported EPS": 1.33,
+   "Surprise(%)": -43.95
   },
   {
    "Earnings Date": "2024-10-23T10:00:00.000Z",
@@ -65,15 +65,15 @@
   },
   {
    "Earnings Date": "2024-07-24T10:00:00.000Z",
-   "EPS Estimate": 0.82,
-   "Reported EPS": 4.65,
-   "Surprise(%)": 468.84
+   "EPS Estimate": 0.74,
+   "Reported EPS": 1.02,
+   "Surprise(%)": 38.98
   },
   {
    "Earnings Date": "2024-04-25T10:00:00.000Z",
-   "EPS Estimate": -0.13,
-   "Reported EPS": -0.47,
-   "Surprise(%)": -254.72
+   "EPS Estimate": -0.22,
+   "Reported EPS": -0.41,
+   "Surprise(%)": -82.8
   }
  ],
  "eps_estimate": [

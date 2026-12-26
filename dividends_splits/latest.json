@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-24 19:05",
+ "pulled_at_vancouver": "2026-12-25 18:11",
  "source": "Yahoo daily bars, last 2 years",
  "note": "new_shares_per_old: 10 is a 10-for-1 split, 0.1 a 1-for-10 reverse split. Prices in this data are already adjusted for splits.",
  "symbols": {

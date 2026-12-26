@@ -1,7 +1,7 @@
 {
  "symbol": "MU",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-24 19:08",
+ "pulled_at_vancouver": "2026-12-25 18:12",
  "dates": [
   {
    "Earnings Date": "2027-03-24T20:00:00.000Z",
@@ -242,7 +242,7 @@
  ],
  "calendar": {
   "Dividend Date": "2027-01-13",
-  "Ex-Dividend Date": "2026-10-14",
+  "Ex-Dividend Date": "2026-12-28",
   "Earnings Date": [
    "2027-03-24"
   ],

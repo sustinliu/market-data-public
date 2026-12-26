@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-24 19:08",
+ "pulled_at_vancouver": "2026-12-25 18:12",
  "source": "Yahoo (yfinance); holidays from NYSE",
  "notes": "Dates move. `date_is_estimate` true means the company has not confirmed the date. Revenue estimates for TSM and SKHY are in their home currency.",
  "earnings": [
@@ -209,11 +209,6 @@
  ],
  "dividends": [
   {
-   "symbol": "MU",
-   "ex_date": "2026-10-14",
-   "pay_date": "2027-01-13"
-  },
-  {
    "symbol": "AVGO",
    "ex_date": "2026-12-21",
    "pay_date": "2026-12-31"
@@ -222,6 +217,11 @@
    "symbol": "VST",
    "ex_date": "2026-12-22",
    "pay_date": "2026-12-31"
+  },
+  {
+   "symbol": "MU",
+   "ex_date": "2026-12-28",
+   "pay_date": "2027-01-13"
   },
   {
    "symbol": "MRVL",
@@ -325,11 +325,6 @@
   }
  ],
  "market_holidays": [
-  {
-   "date": "2026-12-24",
-   "market": "closes 1 PM ET",
-   "why": "half day"
-  },
   {
    "date": "2026-12-25",
    "market": "closed",

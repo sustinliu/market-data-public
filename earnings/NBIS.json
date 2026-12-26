@@ -1,7 +1,7 @@
 {
  "symbol": "NBIS",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-24 19:08",
+ "pulled_at_vancouver": "2026-12-25 18:12",
  "dates": [
   {
    "Earnings Date": "2027-02-11T13:00:00.000Z",
@@ -35,15 +35,15 @@
   },
   {
    "Earnings Date": "2025-11-11T13:00:00.000Z",
-   "EPS Estimate": -0.39,
-   "Reported EPS": -0.47,
-   "Surprise(%)": -20.25
+   "EPS Estimate": -0.52,
+   "Reported EPS": -0.4,
+   "Surprise(%)": 23.33
   },
   {
    "Earnings Date": "2025-08-07T12:00:00.000Z",
-   "EPS Estimate": -0.41,
-   "Reported EPS": 2.45,
-   "Surprise(%)": 697.12
+   "EPS Estimate": -0.42,
+   "Reported EPS": -0.38,
+   "Surprise(%)": 8.74
   },
   {
    "Earnings Date": "2025-05-20T16:00:00.000Z",

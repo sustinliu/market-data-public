@@ -1,6 +1,6 @@
 {
- "pulled_at_utc": "2026-12-25T20:33:28+00:00",
- "pulled_at_vancouver": "2026-12-25 13:33",
+ "pulled_at_utc": "2026-12-26T01:11:09+00:00",
+ "pulled_at_vancouver": "2026-12-25 18:11",
  "market": {
   "session_today": false,
   "open_now": false,
@@ -25,7 +25,7 @@
    "check_last": 141.83,
    "sources_gap_pct": 0.0,
    "name": "NVDA",
-   "vwap": 142.2004,
+   "vwap": 142.2822,
    "vwap_date": "2026-12-24"
   },
   "ANT": {
@@ -63,7 +63,7 @@
    "check_last": 95.17,
    "sources_gap_pct": 0.0,
    "name": "NBIS",
-   "vwap": 96.3875,
+   "vwap": 96.3874,
    "vwap_date": "2026-12-24"
   },
   "IREN": {
@@ -93,7 +93,7 @@
    "low": 211.3503,
    "source": "yahoo",
    "last_time_utc": "2026-12-24T18:00:02+00:00",
-   "postMarketPrice": 211.9,
+   "postMarketPrice": 212.0,
    "bid": 212.0,
    "ask": 212.09,
    "regularMarketPrice": 212.42,
@@ -101,7 +101,7 @@
    "check_last": 212.42,
    "sources_gap_pct": 0.0,
    "name": "BE",
-   "vwap": 216.8082,
+   "vwap": 216.7328,
    "vwap_date": "2026-12-24"
   },
   "EOSE": {
@@ -139,7 +139,7 @@
    "check_last": 481.1,
    "sources_gap_pct": 0.0,
    "name": "AMD",
-   "vwap": 486.9619,
+   "vwap": 486.9614,
    "vwap_date": "2026-12-24"
   },
   "MU": {
@@ -147,7 +147,7 @@
    "prev_close": 760.19,
    "open": 764.835,
    "high": 783.1237,
-   "low": 755.34,
+   "low": 755.28,
    "source": "yahoo",
    "last_time_utc": "2026-12-24T18:00:01+00:00",
    "postMarketPrice": 757.34,
@@ -158,14 +158,14 @@
    "check_last": 760.19,
    "sources_gap_pct": 0.0,
    "name": "MU",
-   "vwap": 773.2153,
+   "vwap": 771.2647,
    "vwap_date": "2026-12-24"
   },
   "SNDK": {
    "last": 87.46,
    "prev_close": 87.46,
    "open": 86.46,
-   "high": 91.51,
+   "high": 91.5,
    "low": 86.44,
    "source": "yahoo",
    "last_time_utc": "2026-12-24T18:00:00+00:00",
@@ -177,7 +177,7 @@
    "check_last": 87.46,
    "sources_gap_pct": 0.0,
    "name": "SNDK",
-   "vwap": 89.2542,
+   "vwap": 89.2544,
    "vwap_date": "2026-12-24"
   },
   "TSLA": {
@@ -185,7 +185,7 @@
    "prev_close": 393.52,
    "open": 399.0,
    "high": 399.41,
-   "low": 393.03,
+   "low": 393.0,
    "source": "yahoo",
    "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 392.14,
@@ -196,7 +196,7 @@
    "check_last": 393.52,
    "sources_gap_pct": 0.0,
    "name": "TSLA",
-   "vwap": 395.0088,
+   "vwap": 394.637,
    "vwap_date": "2026-12-24"
   },
   "SPCX": {
@@ -215,7 +215,7 @@
    "check_last": 155.15,
    "sources_gap_pct": 0.0,
    "name": "SPCX",
-   "vwap": 156.0,
+   "vwap": 156.1065,
    "vwap_date": "2026-12-24"
   },
   "PLTR": {
@@ -272,7 +272,7 @@
    "check_last": 65.9,
    "sources_gap_pct": 0.0,
    "name": "MSTR",
-   "vwap": 65.5492,
+   "vwap": 65.0995,
    "vwap_date": "2026-12-24"
   },
   "AVGO": {
@@ -291,7 +291,7 @@
    "check_last": 398.38,
    "sources_gap_pct": 0.0,
    "name": "AVGO",
-   "vwap": 399.181,
+   "vwap": 399.1809,
    "vwap_date": "2026-12-24"
   },
   "TSM": {
@@ -310,7 +310,7 @@
    "check_last": 348.11,
    "sources_gap_pct": 0.0,
    "name": "TSM",
-   "vwap": 350.0748,
+   "vwap": 350.7237,
    "vwap_date": "2026-12-24"
   },
   "MRVL": {
@@ -367,7 +367,7 @@
    "check_last": 120.04,
    "sources_gap_pct": 0.0,
    "name": "ORCL",
-   "vwap": 119.9157,
+   "vwap": 119.9487,
    "vwap_date": "2026-12-24"
   },
   "LITE": {
@@ -386,7 +386,7 @@
    "check_last": 632.33,
    "sources_gap_pct": 0.0,
    "name": "LITE",
-   "vwap": 639.2627,
+   "vwap": 639.2628,
    "vwap_date": "2026-12-24"
   },
   "COHR": {
@@ -405,7 +405,7 @@
    "check_last": 257.4,
    "sources_gap_pct": 0.0,
    "name": "COHR",
-   "vwap": 259.5624,
+   "vwap": 259.5673,
    "vwap_date": "2026-12-24"
   },
   "GEV": {
@@ -424,7 +424,7 @@
    "check_last": 813.74,
    "sources_gap_pct": 0.0,
    "name": "GEV",
-   "vwap": 818.3972,
+   "vwap": 818.3973,
    "vwap_date": "2026-12-24"
   },
   "CEG": {
@@ -443,7 +443,7 @@
    "check_last": 280.66,
    "sources_gap_pct": 0.0,
    "name": "CEG",
-   "vwap": 280.833,
+   "vwap": 280.8342,
    "vwap_date": "2026-12-24"
   },
   "VST": {
@@ -462,7 +462,7 @@
    "check_last": 148.74,
    "sources_gap_pct": 0.0,
    "name": "VST",
-   "vwap": 148.8284,
+   "vwap": 148.8282,
    "vwap_date": "2026-12-24"
   },
   "COIN": {
@@ -481,7 +481,7 @@
    "check_last": 101.72,
    "sources_gap_pct": 0.0,
    "name": "COIN",
-   "vwap": 101.5467,
+   "vwap": 101.5386,
    "vwap_date": "2026-12-24"
   },
   "APLD": {
@@ -521,7 +521,7 @@
    "spread_pct": 41.4,
    "warning": "wide bid/ask 41.4%: last price may be stale",
    "name": "NVDL",
-   "vwap": 11.7192,
+   "vwap": 11.6696,
    "vwap_date": "2026-12-24"
   },
   "NVD": {
@@ -559,7 +559,7 @@
    "check_last": 56.39,
    "sources_gap_pct": 0.0,
    "name": "ANTC",
-   "vwap": 57.286,
+   "vwap": 57.2857,
    "vwap_date": "2026-12-24"
   },
   "ANUU": {
@@ -579,7 +579,7 @@
    "sources_gap_pct": 0.0,
    "spread_pct": 0.61,
    "name": "ANUU",
-   "vwap": 42.8992,
+   "vwap": 43.0682,
    "vwap_date": "2026-12-24"
   },
   "ANDD": {
@@ -661,7 +661,7 @@
    "spread_pct": 3.63,
    "warning": "wide bid/ask 3.6%: last price may be stale",
    "name": "IRE",
-   "vwap": 17.1182,
+   "vwap": 17.118,
    "vwap_date": "2026-12-24"
   },
   "IREZ": {
@@ -681,7 +681,7 @@
    "sources_gap_pct": 0.0,
    "spread_pct": 1.36,
    "name": "IREZ",
-   "vwap": 21.6988,
+   "vwap": 21.8007,
    "vwap_date": "2026-12-24"
   },
   "BEX": {
@@ -701,7 +701,7 @@
    "sources_gap_pct": 0.0,
    "spread_pct": 1.61,
    "name": "BEX",
-   "vwap": 15.5428,
+   "vwap": 15.5863,
    "vwap_date": "2026-12-24"
   },
   "BEZ": {
@@ -722,7 +722,7 @@
    "spread_pct": 2.76,
    "warning": "wide bid/ask 2.8%: last price may be stale",
    "name": "BEZ",
-   "vwap": 2.7153,
+   "vwap": 2.7187,
    "vwap_date": "2026-12-24"
   },
   "EOSU": {
@@ -742,7 +742,7 @@
    "sources_gap_pct": 0.0,
    "spread_pct": 1.76,
    "name": "EOSU",
-   "vwap": 0.7827,
+   "vwap": 0.7825,
    "vwap_date": "2026-12-24"
   },
   "AMDL": {
@@ -783,7 +783,7 @@
    "sources_gap_pct": 0.0,
    "spread_pct": 0.13,
    "name": "DAMD",
-   "vwap": 7.1809,
+   "vwap": 7.2193,
    "vwap_date": "2026-12-24"
   },
   "MUU": {
@@ -824,7 +824,7 @@
    "sources_gap_pct": 0.0,
    "spread_pct": 0.7,
    "name": "MUD",
-   "vwap": 10.2059,
+   "vwap": 10.206,
    "vwap_date": "2026-12-24"
   },
   "SNXX": {
@@ -844,7 +844,7 @@
    "sources_gap_pct": 0.0,
    "spread_pct": -0.27,
    "name": "SNXX",
-   "vwap": 15.5083,
+   "vwap": 15.5253,
    "vwap_date": "2026-12-24"
   },
   "SNDQ": {
@@ -864,7 +864,7 @@
    "sources_gap_pct": 0.0,
    "spread_pct": 0.47,
    "name": "SNDQ",
-   "vwap": 24.4717,
+   "vwap": 24.4716,
    "vwap_date": "2026-12-24"
   },
   "TSLL": {
@@ -944,7 +944,7 @@
    "sources_gap_pct": 0.08,
    "spread_pct": 0.47,
    "name": "SSPC",
-   "vwap": 6.3113,
+   "vwap": 6.3277,
    "vwap_date": "2026-12-24"
   },
   "PLTU": {
@@ -1006,7 +1006,7 @@
    "sources_gap_pct": 0.0,
    "spread_pct": 0.39,
    "name": "CWVX",
-   "vwap": 34.5311,
+   "vwap": 34.5091,
    "vwap_date": "2026-12-24"
   },
   "CORD": {
@@ -1027,7 +1027,7 @@
    "spread_pct": 3.96,
    "warning": "wide bid/ask 4.0%: last price may be stale",
    "name": "CORD",
-   "vwap": 1.9721,
+   "vwap": 2.0108,
    "vwap_date": "2026-12-24"
   },
   "MSTU": {
@@ -1055,7 +1055,7 @@
    "prev_close": 8.5,
    "open": 9.13,
    "high": 9.54,
-   "low": 8.32,
+   "low": 8.325,
    "source": "yahoo",
    "last_time_utc": "2026-12-24T18:00:00+00:00",
    "postMarketPrice": 8.7,
@@ -1067,14 +1067,14 @@
    "sources_gap_pct": 0.0,
    "spread_pct": 0.57,
    "name": "MSTZ",
-   "vwap": 8.8534,
+   "vwap": 8.8336,
    "vwap_date": "2026-12-24"
   },
   "SPY": {
    "last": 740.23,
    "prev_close": 740.23,
    "open": 736.62,
-   "high": 740.46,
+   "high": 740.47,
    "low": 736.28,
    "source": "yahoo",
    "last_time_utc": "2026-12-24T18:00:00+00:00",
@@ -1086,7 +1086,7 @@
    "check_last": 740.23,
    "sources_gap_pct": 0.0,
    "name": "SPY",
-   "vwap": 739.2042,
+   "vwap": 739.2043,
    "vwap_date": "2026-12-24"
   },
   "QQQ": {
@@ -1105,7 +1105,7 @@
    "check_last": 680.84,
    "sources_gap_pct": 0.0,
    "name": "QQQ",
-   "vwap": 682.373,
+   "vwap": 682.2762,
    "vwap_date": "2026-12-24"
   },
   "SMH": {
@@ -1124,7 +1124,7 @@
    "check_last": 448.65,
    "sources_gap_pct": 0.0,
    "name": "SMH",
-   "vwap": 450.9806,
+   "vwap": 450.9807,
    "vwap_date": "2026-12-24"
   },
   "^GSPC": {
@@ -1176,19 +1176,19 @@
    "name": "Nasdaq Composite"
   },
   "EURUSD=X": {
-   "last": 1.0716,
+   "last": 1.0704,
    "prev_close": 1.0675,
    "open": 1.0708,
    "high": 1.0716,
    "low": 1.0697,
    "source": "yahoo",
-   "last_time_utc": "2026-12-25T07:49:10+00:00",
+   "last_time_utc": "2026-12-25T22:29:10+00:00",
    "bid": 1.0669,
    "ask": 1.0663,
-   "regularMarketPrice": 1.0716,
+   "regularMarketPrice": 1.0704,
    "check_source": "cnbc",
    "check_last": 1.0696,
-   "sources_gap_pct": 0.19,
+   "sources_gap_pct": 0.07,
    "name": "Euro / US dollar"
   },
   "USDCAD=X": {
@@ -1198,7 +1198,7 @@
    "high": 1.4348,
    "low": 1.4322,
    "source": "yahoo",
-   "last_time_utc": "2026-12-25T20:00:31+00:00",
+   "last_time_utc": "2026-12-26T00:00:01+00:00",
    "bid": 1.4419,
    "ask": 1.4424,
    "regularMarketPrice": 1.4341,
@@ -1240,31 +1240,31 @@
    "name": "US dollar index"
   },
   "BTC-USD": {
-   "last": 49256.25,
+   "last": 49768.64,
    "prev_close": 49187.4961,
-   "open": 49192.812,
-   "high": 50582.84,
-   "low": 49099.426,
+   "open": 49857.883,
+   "high": 49904.906,
+   "low": 49705.94,
    "source": "yahoo",
-   "last_time_utc": "2026-12-25T20:34:01+00:00",
-   "regularMarketPrice": 49256.25,
+   "last_time_utc": "2026-12-26T01:11:49+00:00",
+   "regularMarketPrice": 49768.64,
    "check_source": "cnbc",
-   "check_last": 49259.5,
-   "sources_gap_pct": 0.01,
+   "check_last": 49768.65,
+   "sources_gap_pct": 0.0,
    "name": "Bitcoin"
   },
   "ETH-USD": {
-   "last": 1572.01,
+   "last": 1584.09,
    "prev_close": 1559.9957,
-   "open": 1560.1012,
-   "high": 1621.7766,
-   "low": 1555.7148,
+   "open": 1587.8922,
+   "high": 1588.1127,
+   "low": 1582.0345,
    "source": "yahoo",
-   "last_time_utc": "2026-12-25T20:34:01+00:00",
-   "regularMarketPrice": 1572.01,
+   "last_time_utc": "2026-12-26T01:11:50+00:00",
+   "regularMarketPrice": 1584.09,
    "check_source": "cnbc",
-   "check_last": 1572.01,
-   "sources_gap_pct": 0.0,
+   "check_last": 1584.47,
+   "sources_gap_pct": 0.02,
    "name": "Ether"
   },
   "CL=F": {
@@ -1303,7 +1303,7 @@
    "last": 5.5135,
    "prev_close": 5.455,
    "open": 5.5005,
-   "high": 5.548,
+   "high": 5.5475,
    "low": 5.473,
    "source": "yahoo",
    "last_time_utc": "2026-12-24T18:44:55+00:00",
