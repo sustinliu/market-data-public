@@ -1,12 +1,19 @@
 {
- "scored_at_vancouver": "2026-12-28 16:31",
+ "scored_at_vancouver": "2026-12-28 16:46",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": -0.117,
+   "avg_score": -0.112,
    "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2026-12-28T22:50:34Z",
+     "source": "Yahoo Finance Video",
+     "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+     "score": -0.077,
+     "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html"
+    },
     {
      "published": "2026-12-28T21:16:19Z",
      "source": "Yahoo Finance Video",
@@ -69,19 +76,12 @@
      "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
      "score": -0.153,
      "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
-    },
-    {
-     "published": "2026-12-28T15:06:36Z",
-     "source": "Yahoo Finance Video",
-     "title": "2027 expectations in markets, AI, and healthcare",
-     "score": -0.133,
-     "url": "https://finance.yahoo.com/video/2027-expectations-in-markets-ai-and-healthcare-150636042.html"
     }
    ]
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": 0.387,
+   "avg_score": 0.318,
    "label": "positive",
    "items": [
     {
@@ -120,6 +120,13 @@
      "url": "https://finance.yahoo.com/technology/article/google-follows-anthropic-in-blocking-ai-from-breaking-widely-used-cryptography-141222884.html"
     },
     {
+     "published": "2026-12-28T22:50:34Z",
+     "source": "Yahoo Finance Video",
+     "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+     "score": -0.077,
+     "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html"
+    },
+    {
      "published": "2026-12-28T22:43:06Z",
      "source": "TIKR",
      "title": "Musk Admits SpaceX\u2019s Deeper Grok Looping Code Doesn\u2019t \u201cYet Show Confidence.\u201d Grok 3.6T\u2019s Payoff Rides on the Fix",
@@ -146,13 +153,6 @@
      "title": "Barclays Sees Anthropic\u2019s Revenue Growth Slowing to 14%",
      "score": 0.421,
      "url": "https://app.moby.co/home/news/news-barclays-sees-anthropics-revenue-growth-slowing-to-14?utm_source=yahoo_finance&utm_medium=rss"
-    },
-    {
-     "published": "2026-12-28T19:30:03Z",
-     "source": "Trefis",
-     "title": "Amazon-Backed Anthropic's Lock-Up Is A Calendar, Not A Cliff",
-     "score": 0.612,
-     "url": "https://www.trefis.com/stock/amzn/articles/638961/amazon-backed-anthropic-s-lock-up-is-a-calendar-not-a-cliff/2026-12-28"
     }
    ]
   },
@@ -1159,7 +1159,7 @@
   },
   "TSM": {
    "headlines": 10,
-   "avg_score": -0.01,
+   "avg_score": 0.017,
    "label": "mixed/neutral",
    "items": [
     {
@@ -1175,6 +1175,13 @@
      "title": "Chip stocks fall as Trump lets AI chip export limits on China become law",
      "score": -0.153,
      "url": "https://finance.yahoo.com/markets/stocks/article/chip-stocks-fall-as-trump-lets-ai-chip-export-limits-on-china-become-law-152101656.html"
+    },
+    {
+     "published": "2026-12-28T22:50:34Z",
+     "source": "Yahoo Finance Video",
+     "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+     "score": -0.077,
+     "url": "https://finance.yahoo.com/video/us-chip-controls-are-at-a-crossroads-is-washington-ready-for-whats-next-225034759.html"
     },
     {
      "published": "2026-12-28T20:36:21Z",
@@ -1224,13 +1231,6 @@
      "title": "Cathie Wood\u2019s Flagship ARK Fund Boosted Its Taiwan Semiconductor Stake 29% in Two Weeks. The Stock Is Up 15% This Year",
      "score": 0.691,
      "url": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-boosted-its-taiwan-semiconductor-stake-29-in-two-weeks-the-stock-is-up-15-this-year/"
-    },
-    {
-     "published": "2026-12-28T16:03:19Z",
-     "source": "24/7 Wall St.",
-     "title": "Cathie Wood\u2019s Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount",
-     "score": -0.34,
-     "url": "https://247wallst.com/investing/2026/12/28/cathie-woods-flagship-ark-fund-sold-about-half-its-nvidia-stake-in-two-weeks-the-stock-is-down-25-this-year-as-chip-export-fears-mount/"
     }
    ]
   },
