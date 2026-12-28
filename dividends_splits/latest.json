@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-26 01:31",
+ "pulled_at_vancouver": "2026-12-28 16:29",
  "source": "Yahoo daily bars, last 2 years",
  "note": "new_shares_per_old: 10 is a 10-for-1 split, 0.1 a 1-for-10 reverse split. Prices in this data are already adjusted for splits.",
  "symbols": {
@@ -416,10 +416,6 @@
   },
   "NVD": {
    "dividends": [
-    {
-     "ex_date": "2024-12-27",
-     "amount": 2.608
-    },
     {
      "ex_date": "2025-12-29",
      "amount": 0.846
