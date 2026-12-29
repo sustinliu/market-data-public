@@ -1,11 +1,11 @@
 {
- "scored_at_vancouver": "2026-12-29 00:43",
+ "scored_at_vancouver": "2026-12-29 01:07",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": -0.164,
-   "label": "negative",
+   "avg_score": -0.025,
+   "label": "mixed/neutral",
    "items": [
     {
      "published": "2026-12-28T22:50:34Z",
@@ -64,11 +64,11 @@
      "url": "https://finance.yahoo.com/video/why-2028-gop-hopefuls-are-going-after-nvidia-over-china-chip-sales-161529844.html"
     },
     {
-     "published": "2026-12-28T16:01:57Z",
-     "source": "Yahoo Finance Video",
-     "title": "Singapore charges Megaspeed over Nvidia chips: Why this probe 'will continue to unravel' in Congress",
-     "score": -0.681,
-     "url": "https://finance.yahoo.com/video/singapore-charges-megaspeed-over-nvidia-chips-why-this-probe-will-continue-to-unravel-in-congress-160157936.html"
+     "published": "2026-12-29T07:50:02Z",
+     "source": "Motley Fool",
+     "title": "Bloom Energy Stock Soared 150% in 2026. Here's Why I'd Still Buy It in 2027.",
+     "score": 0.71,
+     "url": "https://www.fool.com/investing/2026/12/29/bloom-energy-stock-soared-150-in-2026-here-s-why-id-still-buy-it-in-2027/"
     },
     {
      "published": "2026-12-29T05:29:16Z",
@@ -81,7 +81,7 @@
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": 0.313,
+   "avg_score": 0.338,
    "label": "positive",
    "items": [
     {
@@ -104,13 +104,6 @@
      "title": "Anthropic, Nvidia soar \u2014 but OpenAI growth stalls and AI risk warnings mount",
      "score": 0.735,
      "url": "https://finance.yahoo.com/video/anthropic-nvidia-soar--but-openai-growth-stalls-and-ai-risk-warnings-mount-171822045.html"
-    },
-    {
-     "published": "2026-12-28T15:44:36Z",
-     "source": "Yahoo Finance",
-     "title": "Anthropic stock has been soaring, while OpenAI has a $20 billion problem",
-     "score": 0.557,
-     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-has-been-soaring-while-openai-has-a-20-billion-problem-154436873.html"
     },
     {
      "published": "2026-12-29T06:23:50Z",
@@ -153,6 +146,13 @@
      "title": "Musk Admits SpaceX\u2019s Deeper Grok Looping Code Doesn\u2019t \u201cYet Show Confidence.\u201d Grok 3.6T\u2019s Payoff Rides on the Fix",
      "score": 0.791,
      "url": "https://www.tikr.com/blog/musk-admits-spacexs-deeper-grok-looping-code-doesnt-yet-show-confidence-grok-3-6ts-payoff-rides-on-the-fix?ref=yahoofinance&tlnk=yf-261228-3j5ph6h8"
+    },
+    {
+     "published": "2026-12-28T21:44:23Z",
+     "source": "Barchart",
+     "title": "AMZN Stock Alert: What to Know as Claude Forecasts Amazon Layoffs in 2027",
+     "score": 0.802,
+     "url": "https://www.barchart.com/story/news/9458183/amzn-stock-alert-what-to-know-as-claude-forecasts-amazon-layoffs-in-2027"
     }
    ]
   },
@@ -312,9 +312,16 @@
   },
   "BE": {
    "headlines": 10,
-   "avg_score": 0.289,
+   "avg_score": 0.357,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-29T07:50:02Z",
+     "source": "Motley Fool",
+     "title": "Bloom Energy Stock Soared 150% in 2026. Here's Why I'd Still Buy It in 2027.",
+     "score": 0.71,
+     "url": "https://www.fool.com/investing/2026/12/29/bloom-energy-stock-soared-150-in-2026-here-s-why-id-still-buy-it-in-2027/"
+    },
     {
      "published": "2026-12-28T21:55:30Z",
      "source": "Stocktwits",
@@ -377,13 +384,6 @@
      "title": "How Far Can GE Vernova Stock Fall?",
      "score": -0.626,
      "url": "https://www.trefis.com/stock/gev/articles/639148/how-far-can-ge-vernova-stock-fall/2026-12-28"
-    },
-    {
-     "published": "2026-12-28T12:49:33Z",
-     "source": "Investing.com",
-     "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
-     "score": 0.026,
-     "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-says-company-backbone-2027-124933725.html"
     }
    ]
   },
@@ -543,8 +543,8 @@
   },
   "MU": {
    "headlines": 10,
-   "avg_score": 0.172,
-   "label": "positive",
+   "avg_score": 0.147,
+   "label": "mixed/neutral",
    "items": [
     {
      "published": "2026-12-28T17:08:20Z",
@@ -552,13 +552,6 @@
      "title": "Chip stocks are booming, but are they predictable?",
      "score": -0.262,
      "url": "https://finance.yahoo.com/video/chip-stocks-are-booming-but-are-they-predictable-170820886.html"
-    },
-    {
-     "published": "2026-12-28T16:05:09Z",
-     "source": "Yahoo Finance",
-     "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
-     "score": 0.128,
-     "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html"
     },
     {
      "published": "2026-12-29T06:17:06Z",
@@ -615,6 +608,13 @@
      "title": "Micron Stock Price Forecast \u2014 What Financial Analysts Expect in 2027",
      "score": 0.881,
      "url": "https://finance.yahoo.com/markets/stocks/articles/micron-stock-price-forecast-financial-222944784.html"
+    },
+    {
+     "published": "2026-12-28T21:56:45Z",
+     "source": "MT Newswires",
+     "title": "Update: US Equities Fall on China Chip Export Curbs, Cuba Strike",
+     "score": -0.128,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/us-equities-fall-china-chip-215645713.html"
     }
    ]
   },
@@ -1313,16 +1313,9 @@
   },
   "SKHY": {
    "headlines": 10,
-   "avg_score": 0.178,
+   "avg_score": 0.166,
    "label": "positive",
    "items": [
-    {
-     "published": "2026-12-28T16:05:09Z",
-     "source": "Yahoo Finance",
-     "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
-     "score": 0.128,
-     "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html"
-    },
     {
      "published": "2026-12-29T05:04:25Z",
      "source": "Investing.com",
@@ -1385,6 +1378,13 @@
      "title": "SK hynix Stock Falls 3.7% With Its 20 Trillion Won Buyback Finished",
      "score": 0.863,
      "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-falls-3-174217288.html"
+    },
+    {
+     "published": "2026-12-28T16:58:49Z",
+     "source": "Motley Fool",
+     "title": "Why Sandisk Stock Dropped on Monday",
+     "score": 0.0,
+     "url": "https://www.fool.com/investing/2026/12/28/why-sandisk-stock-dropped-on-monday/"
     }
    ]
   },
