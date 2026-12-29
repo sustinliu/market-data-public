@@ -1,6 +1,6 @@
 {
- "published_from_pull_vancouver": "2026-12-28 16:44",
- "published_from_pull_utc": "2026-12-28T23:44:54+00:00",
+ "published_from_pull_vancouver": "2026-12-28 17:07",
+ "published_from_pull_utc": "2026-12-29T00:07:25+00:00",
  "files": [
   "latest.json",
   "indicators/latest.json",
@@ -14,7 +14,7 @@
   "congress/latest.json",
   "earnings/ (26 files)",
   "company/ (26 files)",
-  "options/ (28 files, 2026-12-28)",
+  "options/ (33 files, 2026-12-28)",
   "intraday/ (60 files, 2026-12-28)",
   "grades/summary.md",
   "grades/graded.csv"
