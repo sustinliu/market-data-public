@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-29 14:47",
+ "scored_at_vancouver": "2026-12-29 14:52",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": -0.045,
+   "avg_score": 0.089,
    "label": "mixed/neutral",
    "items": [
     {
@@ -57,6 +57,13 @@
      "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html"
     },
     {
+     "published": "2026-12-29T21:47:57Z",
+     "source": "TipRanks",
+     "title": "Baidu (BIDU) Stock Slides Nearly 4% as Trump\u2019s Chip Decision Puts AI Growth at Risk",
+     "score": 0.542,
+     "url": "https://finance.yahoo.com/technology/ai/articles/baidu-bidu-stock-slides-nearly-214757290.html"
+    },
+    {
      "published": "2026-12-29T21:33:04Z",
      "source": "GuruFocus.com",
      "title": "Michael Burry Warns on Nvidia as Its Guarantees Reach $118 Billion",
@@ -69,13 +76,6 @@
      "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
      "score": -0.318,
      "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html"
-    },
-    {
-     "published": "2026-12-29T21:23:01Z",
-     "source": "Reuters",
-     "title": "Equities end lower as AI worries, rising yields stir caution",
-     "score": -0.802,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
     }
    ]
   },
