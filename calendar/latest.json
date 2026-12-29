@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-26 01:33",
+ "pulled_at_vancouver": "2026-12-28 20:44",
  "source": "Yahoo (yfinance); holidays from NYSE",
  "notes": "Dates move. `date_is_estimate` true means the company has not confirmed the date. Revenue estimates for TSM and SKHY are in their home currency.",
  "earnings": [
@@ -281,6 +281,17 @@
   },
   {
    "date": "2026-12-29",
+   "symbol": "GLTK",
+   "company": "GlobalTech Corporation Common Stock",
+   "exchange": "Nasdaq",
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2026-12-29",
    "symbol": "SPDI",
    "company": "SP Funds Trust",
    "exchange": null,
@@ -294,6 +305,28 @@
    "date": "2026-12-29",
    "symbol": "SPUR",
    "company": "SP Funds Trust",
+   "exchange": null,
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "NTEN",
+   "company": null,
+   "exchange": null,
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2026-12-30",
+   "symbol": "TBFB",
+   "company": "ETF Series Solutions",
    "exchange": null,
    "status": "Expected",
    "price": null,
