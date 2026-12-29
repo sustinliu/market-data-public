@@ -1,5 +1,5 @@
 {
- "scored_at_vancouver": "2026-12-28 20:44",
+ "scored_at_vancouver": "2026-12-28 20:55",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
@@ -81,7 +81,7 @@
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": 0.34,
+   "avg_score": 0.339,
    "label": "positive",
    "items": [
     {
@@ -141,18 +141,18 @@
      "url": "https://www.tikr.com/blog/musk-admits-spacexs-deeper-grok-looping-code-doesnt-yet-show-confidence-grok-3-6ts-payoff-rides-on-the-fix?ref=yahoofinance&tlnk=yf-261228-3j5ph6h8"
     },
     {
+     "published": "2026-12-28T21:44:23Z",
+     "source": "Barchart",
+     "title": "AMZN Stock Alert: What to Know as Claude Forecasts Amazon Layoffs in 2027",
+     "score": 0.802,
+     "url": "https://www.barchart.com/story/news/9458183/amzn-stock-alert-what-to-know-as-claude-forecasts-amazon-layoffs-in-2027"
+    },
+    {
      "published": "2026-12-28T20:50:20Z",
      "source": "TIKR",
      "title": "\u201cThey Need the Money\u201d: OpenAI\u2019s Reported Q4 Miss Tests AMD\u2019s Up-to-6-Gigawatt Deal",
      "score": 0.477,
      "url": "https://www.tikr.com/blog/they-need-the-money-openais-reported-q4-miss-tests-amds-up-to-6-gigawatt-deal?ref=yahoofinance&tlnk=yf-261228-2jvqqq87"
-    },
-    {
-     "published": "2026-12-28T20:33:01Z",
-     "source": "TechCrunch",
-     "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-     "score": 0.813,
-     "url": "https://finance.yahoo.com/technology/ai/articles/openai-ships-roadmap-5-lessons-203301361.html"
     }
    ]
   },
