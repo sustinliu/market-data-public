@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-29 14:11",
+ "scored_at_vancouver": "2026-12-29 14:47",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.068,
+   "avg_score": -0.045,
    "label": "mixed/neutral",
    "items": [
     {
@@ -57,31 +57,31 @@
      "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html"
     },
     {
-     "published": "2026-12-29T20:44:42Z",
-     "source": "Moby",
-     "title": "Casino\u2019s Reinvention Is Taking It Off the Stock Market",
-     "score": -0.361,
-     "url": "https://app.moby.co/home/news/news-casinos-reinvention-is-taking-it-off-the-stock-market?utm_source=yahoo_finance&utm_medium=rss"
+     "published": "2026-12-29T21:33:04Z",
+     "source": "GuruFocus.com",
+     "title": "Michael Burry Warns on Nvidia as Its Guarantees Reach $118 Billion",
+     "score": 0.557,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-warns-nvidia-guarantees-213304110.html"
     },
     {
-     "published": "2026-12-29T20:36:01Z",
-     "source": "Motley Fool",
-     "title": "Tesla's Optimus vs. Agility's Digit: Only 1 Humanoid Robot Has Paying Customers Today",
-     "score": 0.691,
-     "url": "https://www.fool.com/investing/2026/12/29/teslas-optimus-vs-agilitys-digit-only-1-humanoid-robot-has-paying-customers-today/"
+     "published": "2026-12-29T21:30:03Z",
+     "source": "Investing.com",
+     "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+     "score": -0.318,
+     "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html"
     },
     {
-     "published": "2026-12-29T20:36:01Z",
-     "source": "Motley Fool",
-     "title": "What Would It Take for a $10,000 Investment in Nvidia Stock to Double by 2030?",
-     "score": 0.238,
-     "url": "https://www.fool.com/investing/2026/12/29/what-would-it-take-for-a-usd10-000-investment-in-nvidia-stock-to-double-by-2030/"
+     "published": "2026-12-29T21:23:01Z",
+     "source": "Reuters",
+     "title": "Equities end lower as AI worries, rising yields stir caution",
+     "score": -0.802,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
     }
    ]
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": 0.221,
+   "avg_score": 0.177,
    "label": "positive",
    "items": [
     {
@@ -120,6 +120,13 @@
      "url": "https://finance.yahoo.com/video/ai-flags-mit-presidents-cancer-120000941.html"
     },
     {
+     "published": "2026-12-29T21:13:08Z",
+     "source": "Yahoo Finance Video",
+     "title": "What the cyberattack on Google's Gemini 4 code means for frontier AI models",
+     "score": 0.402,
+     "url": "https://finance.yahoo.com/video/what-the-cyberattack-on-googles-gemini-4-code-means-for-frontier-ai-models-211308902.html"
+    },
+    {
      "published": "2026-12-29T21:02:42Z",
      "source": "GuruFocus.com",
      "title": "Anthropic Faces an Unexpected Challenge Heading Into 2027",
@@ -146,13 +153,6 @@
      "title": "Musk: Grok 4.8 Is \u201cJust Beta Testing Within SpaceX, Tesla and Trusted Partners.\u201d Anthropic Gets a Little More Time",
      "score": 0.836,
      "url": "https://www.tikr.com/blog/musk-grok-4-8-is-just-beta-testing-within-spacex-tesla-and-trusted-partners-anthropic-gets-a-little-more-time?ref=yahoofinance&tlnk=yf-261229-wghg6v27"
-    },
-    {
-     "published": "2026-12-29T20:13:00Z",
-     "source": "TheStreet",
-     "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
-     "score": 0.848,
-     "url": "https://www.thestreet.com/investing/stocks/jim-cramer-stunning-verdict-spacex-anthropic-stocks"
     }
    ]
   },
@@ -466,7 +466,7 @@
   },
   "AMD": {
    "headlines": 10,
-   "avg_score": 0.115,
+   "avg_score": 0.094,
    "label": "mixed/neutral",
    "items": [
     {
@@ -475,6 +475,20 @@
      "title": "The biggest stock winners of 2026",
      "score": 0.735,
      "url": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html"
+    },
+    {
+     "published": "2026-12-29T21:30:03Z",
+     "source": "Investing.com",
+     "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+     "score": -0.318,
+     "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html"
+    },
+    {
+     "published": "2026-12-29T21:12:47Z",
+     "source": "Yahoo Finance Video",
+     "title": "Google\u2019s reported hack raises risk in the AI race",
+     "score": -0.077,
+     "url": "https://finance.yahoo.com/video/googles-reported-hack-raises-risk-in-the-ai-race-211749766.html"
     },
     {
      "published": "2026-12-29T20:55:33Z",
@@ -524,26 +538,12 @@
      "title": "Opinion: \u201cNvidia Is the US Economy.\u201d Then Washington\u2019s Chip Curbs Hit Every Portfolio",
      "score": 0.0,
      "url": "https://www.tikr.com/blog/opinion-nvidia-is-the-us-economy-then-washingtons-chip-curbs-hit-every-portfolio?ref=yahoofinance&tlnk=yf-261229-9g328ggr"
-    },
-    {
-     "published": "2026-12-29T17:58:46Z",
-     "source": "Yahoo Finance Video",
-     "title": "Why Intel could be 'the most important American company' if China moves on Taiwan",
-     "score": -0.32,
-     "url": "https://finance.yahoo.com/video/why-intel-could-be-the-most-important-american-company-if-china-moves-on-taiwan-175846701.html"
-    },
-    {
-     "published": "2026-12-29T17:36:13Z",
-     "source": "24/7 Wall St.",
-     "title": "Trump Let the Chip Export Bill Move Forward\u2014Why I\u2019m Still Buying Nvidia Around $140",
-     "score": 0.128,
-     "url": "https://247wallst.com/investing/2026/12/29/trump-let-the-chip-export-bill-move-forward-why-im-still-buying-nvidia-around-140/"
     }
    ]
   },
   "MU": {
    "headlines": 10,
-   "avg_score": 0.341,
+   "avg_score": 0.153,
    "label": "positive",
    "items": [
     {
@@ -561,18 +561,39 @@
      "url": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html"
     },
     {
+     "published": "2026-12-29T21:23:01Z",
+     "source": "Reuters",
+     "title": "Equities end lower as AI worries, rising yields stir caution",
+     "score": -0.802,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
+    },
+    {
+     "published": "2026-12-29T21:19:53Z",
+     "source": "TIKR",
+     "title": "Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival",
+     "score": 0.103,
+     "url": "https://www.tikr.com/blog/micron-falls-5-on-softer-memory-price-outlook-as-pentagon-delists-china-rival?ref=yahoofinance&tlnk=yf-261229-7rh7jr52"
+    },
+    {
+     "published": "2026-12-29T21:11:17Z",
+     "source": "Investing.com",
+     "title": "CXMT\u2019s five-year market impact on Samsung, SK Hynix and Micron",
+     "score": -0.743,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-five-market-impact-samsung-211117710.html"
+    },
+    {
+     "published": "2026-12-29T21:03:01Z",
+     "source": "Motley Fool",
+     "title": "The Pentagon Just Took Micron's Biggest Chinese Rival off Its Military List. Here's What Worries Me More About Micron Stock.",
+     "score": -0.228,
+     "url": "https://www.fool.com/investing/2026/12/29/the-pentagon-just-took-micron-s-biggest-chinese-rival-off-its-military-list-here-s-what-worries-me-more-about-micron-stock/"
+    },
+    {
      "published": "2026-12-29T20:39:42Z",
      "source": "GuruFocus.com",
      "title": "TrendForce Sees Memory Price Gains Slowing to 3%-8%. Micron Stock Falls",
      "score": 0.557,
      "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-memory-price-gains-203942757.html"
-    },
-    {
-     "published": "2026-12-29T21:00:44Z",
-     "source": "Reuters",
-     "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-     "score": -0.84,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
     },
     {
      "published": "2026-12-29T19:08:29Z",
@@ -594,33 +615,12 @@
      "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Beat Micron in 2027",
      "score": 0.599,
      "url": "https://www.fool.com/investing/2026/12/29/prediction-this-artificial-intelligence-ai-memory-stock-will-beat-micron-in-2027/"
-    },
-    {
-     "published": "2026-12-29T17:58:55Z",
-     "source": "Yahoo Finance",
-     "title": "Cracker Barrel stock survived a logo fight, then ran circles around Nvidia in 2026",
-     "score": 0.557,
-     "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html"
-    },
-    {
-     "published": "2026-12-29T17:47:38Z",
-     "source": "24/7 Wall St.",
-     "title": "SanDisk Has $10.5B Left in Buybacks\u2014Here\u2019s the Contrarian Math",
-     "score": -0.077,
-     "url": "https://247wallst.com/investing/2026/12/29/sandisk-has-10-5b-left-in-buybacks-heres-the-contrarian-math/"
-    },
-    {
-     "published": "2026-12-29T17:13:44Z",
-     "source": "24/7 Wall St.",
-     "title": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-     "score": 0.572,
-     "url": "https://247wallst.com/investing/2026/12/29/apple-wants-cxmt-chips-and-the-pentagon-just-took-it-off-the-china-military-list/"
     }
    ]
   },
   "SNDK": {
    "headlines": 10,
-   "avg_score": 0.27,
+   "avg_score": 0.211,
    "label": "positive",
    "items": [
     {
@@ -629,6 +629,13 @@
      "title": "The biggest stock winners of 2026",
      "score": 0.735,
      "url": "https://finance.yahoo.com/video/the-biggest-stock-winners-of-2026-140932806.html"
+    },
+    {
+     "published": "2026-12-29T21:19:37Z",
+     "source": "GuruFocus.com",
+     "title": "TrendForce Sees Flash Prices Falling Up to 8%. Sandisk Has 56% Exposed",
+     "score": -0.226,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-sees-flash-prices-falling-211937605.html"
     },
     {
      "published": "2026-12-29T19:08:29Z",
@@ -685,19 +692,12 @@
      "title": "Micron Made $47 Billion in Just 3 Months. So Why Are Investors Selling the Stock?",
      "score": -0.318,
      "url": "https://247wallst.com/investing/2026/12/29/micron-made-47-billion-in-just-3-months-so-why-are-investors-selling-the-stock/"
-    },
-    {
-     "published": "2026-12-29T16:01:00Z",
-     "source": "Zacks",
-     "title": "SK hynix Expands AI Ambitions With New U.S.-Based Venture",
-     "score": 0.361,
-     "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-expands-ai-ambitions-160100120.html"
     }
    ]
   },
   "TSLA": {
    "headlines": 10,
-   "avg_score": 0.613,
+   "avg_score": 0.513,
    "label": "positive",
    "items": [
     {
@@ -713,6 +713,20 @@
      "title": "US dramatically expands Tesla door handle investigation to include all 5 models",
      "score": 0.542,
      "url": "https://finance.yahoo.com/markets/stocks/article/us-dramatically-expands-tesla-door-handle-investigation-to-include-all-5-models-125118836.html"
+    },
+    {
+     "published": "2026-12-29T21:32:01Z",
+     "source": "GuruFocus.com",
+     "title": "Elon Musk Gets Major Court Decision After 8 Years",
+     "score": -0.026,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-gets-major-court-213201463.html"
+    },
+    {
+     "published": "2026-12-29T21:03:20Z",
+     "source": "GuruFocus.com",
+     "title": "Ford Bets on $28,350 Electric Pickup to Drive Growth in 2027",
+     "score": 0.382,
+     "url": "https://finance.yahoo.com/technology/articles/ford-bets-28-350-electric-210320181.html"
     },
     {
      "published": "2026-12-29T20:49:03Z",
@@ -755,26 +769,12 @@
      "title": "Opinion: A Tesla-SpaceX Combination Would Be \u201cthe Best Positioned AI Company, Period,\u201d per Gene Munster. Time to Buy Tesla?",
      "score": 0.872,
      "url": "https://www.tikr.com/blog/opinion-a-tesla-spacex-combination-would-be-the-best-positioned-ai-company-period-per-gene-munster-time-to-buy-tesla?ref=yahoofinance&tlnk=yf-261229-v69v2mjc"
-    },
-    {
-     "published": "2026-12-29T19:41:29Z",
-     "source": "Trefis",
-     "title": "What Is The Biggest Risk Facing Ford Stock Now?",
-     "score": 0.743,
-     "url": "https://www.trefis.com/stock/f/articles/639731/what-is-the-biggest-risk-facing-ford-stock-now/2026-12-29"
-    },
-    {
-     "published": "2026-12-29T18:57:59Z",
-     "source": "GuruFocus.com",
-     "title": "Tesla Door-Handle Probe Grows to 3.7 Million Vehicles From 174,000",
-     "score": 0.612,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-door-handle-probe-grows-185759121.html"
     }
    ]
   },
   "SPCX": {
    "headlines": 10,
-   "avg_score": 0.243,
+   "avg_score": 0.186,
    "label": "positive",
    "items": [
     {
@@ -813,6 +813,13 @@
      "url": "https://finance.yahoo.com/markets/stocks/article/elon-musk-says-spacex-pays-same-price-as-everyone-else-for-nvidia-chips-123658320.html"
     },
     {
+     "published": "2026-12-29T21:10:54Z",
+     "source": "Investing.com",
+     "title": "Kratos vs Rocket Lab: how the two space stocks compare",
+     "score": 0.28,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/kratos-vs-rocket-lab-two-211054990.html"
+    },
+    {
      "published": "2026-12-29T20:56:53Z",
      "source": "MT Newswires",
      "title": "Sector Update: Tech Stocks Fall Late Afternoon",
@@ -839,21 +846,21 @@
      "title": "SpaceX Seeks FCC Approval for 605 Satellite \"Lunarlink\" Network Around the Moon",
      "score": 0.477,
      "url": "https://www.cryptoprowl.com/releases/spacex-seeks-fcc-approval-for-605-satellite-lunarlink-network-around-the-moon-8563"
-    },
-    {
-     "published": "2026-12-29T20:13:00Z",
-     "source": "TheStreet",
-     "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
-     "score": 0.848,
-     "url": "https://www.thestreet.com/investing/stocks/jim-cramer-stunning-verdict-spacex-anthropic-stocks"
     }
    ]
   },
   "PLTR": {
    "headlines": 10,
-   "avg_score": -0.154,
-   "label": "negative",
+   "avg_score": -0.066,
+   "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2026-12-29T21:04:47Z",
+     "source": "GuruFocus.com",
+     "title": "Michael Burry Is Shorting Palantir Stock Again at a $500 Billion Valuation",
+     "score": 0.586,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorting-palantir-stock-210447974.html"
+    },
     {
      "published": "2026-12-29T18:40:45Z",
      "source": "GuruFocus.com",
@@ -916,13 +923,6 @@
      "title": "Michael Burry Warns AI Spending Could Peak in 2027",
      "score": -0.25,
      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-warns-ai-spending-145804549.html"
-    },
-    {
-     "published": "2026-12-29T14:28:30Z",
-     "source": "Barchart",
-     "title": "Why Michael Burry Is Betting Against Palantir Stock Again",
-     "score": -0.296,
-     "url": "https://www.barchart.com/story/news/9465675/why-michael-burry-is-betting-against-palantir-stock-again"
     }
    ]
   },
@@ -1082,9 +1082,16 @@
   },
   "AVGO": {
    "headlines": 10,
-   "avg_score": 0.207,
-   "label": "positive",
+   "avg_score": 0.045,
+   "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2026-12-29T21:23:01Z",
+     "source": "Reuters",
+     "title": "Equities end lower as AI worries, rising yields stir caution",
+     "score": -0.802,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-set-muted-open-133414180.html"
+    },
     {
      "published": "2026-12-29T20:53:36Z",
      "source": "GuruFocus.com",
@@ -1147,21 +1154,21 @@
      "title": "\u2018Everyone Has a Tax Loss,\u2019 Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here\u2019s What It Means for a 65-Year-Old With $200,000 in NVDA",
      "score": -0.421,
      "url": "https://247wallst.com/investing/2026/12/29/everyone-has-a-tax-loss-says-jim-cramer-of-nvidia-the-stock-has-tumbled-24-this-year-heres-what-it-means-for-a-65-year-old-with-200000-in-nvda/"
-    },
-    {
-     "published": "2026-12-29T16:45:02Z",
-     "source": "Zacks",
-     "title": "3 Reasons Why Growth Investors Shouldn't Overlook Broadcom Inc. (AVGO)",
-     "score": 0.818,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/3-reasons-why-growth-investors-164502012.html"
     }
    ]
   },
   "TSM": {
    "headlines": 10,
-   "avg_score": 0.043,
+   "avg_score": 0.011,
    "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2026-12-29T21:30:03Z",
+     "source": "Investing.com",
+     "title": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+     "score": -0.318,
+     "url": "https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html"
+    },
     {
      "published": "2026-12-29T20:47:32Z",
      "source": "GuruFocus.com",
@@ -1224,21 +1231,21 @@
      "title": "\u2018Everyone Has a Tax Loss,\u2019 Says Jim Cramer of NVIDIA. The Stock Has Tumbled 24% This Year. Here\u2019s What It Means for a 65-Year-Old With $200,000 in NVDA",
      "score": -0.421,
      "url": "https://247wallst.com/investing/2026/12/29/everyone-has-a-tax-loss-says-jim-cramer-of-nvidia-the-stock-has-tumbled-24-this-year-heres-what-it-means-for-a-65-year-old-with-200000-in-nvda/"
-    },
-    {
-     "published": "2026-12-29T16:35:02Z",
-     "source": "Motley Fool",
-     "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14?",
-     "score": 0.0,
-     "url": "https://www.fool.com/investing/2026/12/29/should-you-buy-taiwan-semiconductor-stock-before-jan-14/"
     }
    ]
   },
   "MRVL": {
    "headlines": 10,
-   "avg_score": 0.379,
+   "avg_score": 0.218,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-29T21:32:32Z",
+     "source": "24/7 Wall St.",
+     "title": "The S&P 500 Curse? 2026\u2019s New Members Are Down 6% on Average",
+     "score": -0.706,
+     "url": "https://247wallst.com/investing/2026/12/29/the-sp-500-curse-2026s-new-members-are-down-6-on-average/"
+    },
     {
      "published": "2026-12-29T19:47:25Z",
      "source": "TipRanks",
@@ -1301,21 +1308,35 @@
      "title": "Musk: \u201cThe Only Thing That Matters Is Calendar Efficiency\u201d in AI Training. That\u2019s Good News for Nvidia",
      "score": 0.477,
      "url": "https://www.tikr.com/blog/musk-the-only-thing-that-matters-is-calendar-efficiency-in-ai-training-thats-good-news-for-nvidia?ref=yahoofinance&tlnk=yf-261229-ffvhvchw"
-    },
-    {
-     "published": "2026-12-29T12:20:00Z",
-     "source": "Zacks",
-     "title": "4 Semiconductor Stocks Poised for a Blockbuster 2027",
-     "score": 0.902,
-     "url": "https://finance.yahoo.com/technology/articles/4-semiconductor-stocks-poised-blockbuster-122000961.html"
     }
    ]
   },
   "SKHY": {
    "headlines": 10,
-   "avg_score": 0.231,
-   "label": "positive",
+   "avg_score": 0.087,
+   "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2026-12-29T21:19:55Z",
+     "source": "GuruFocus.com",
+     "title": "SK hynix Stock: HBM4E Production Starts Early After an 80% Margin Quarter",
+     "score": 0.681,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-stock-hbm4e-production-211955380.html"
+    },
+    {
+     "published": "2026-12-29T21:19:53Z",
+     "source": "TIKR",
+     "title": "Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival",
+     "score": 0.103,
+     "url": "https://www.tikr.com/blog/micron-falls-5-on-softer-memory-price-outlook-as-pentagon-delists-china-rival?ref=yahoofinance&tlnk=yf-261229-7rh7jr52"
+    },
+    {
+     "published": "2026-12-29T21:11:17Z",
+     "source": "Investing.com",
+     "title": "CXMT\u2019s five-year market impact on Samsung, SK Hynix and Micron",
+     "score": -0.743,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-five-market-impact-samsung-211117710.html"
+    },
     {
      "published": "2026-12-29T19:08:29Z",
      "source": "TIKR",
@@ -1364,27 +1385,6 @@
      "title": "TrendForce Warns of 8% NAND Price Drop as Micron Faces Pressure",
      "score": -0.459,
      "url": "https://finance.yahoo.com/markets/stocks/articles/trendforce-warns-8-nand-price-123521861.html"
-    },
-    {
-     "published": "2026-12-29T11:05:20Z",
-     "source": "GuruFocus.com",
-     "title": "SK Hynix Accelerates AI Memory Production With 20% Efficiency Gain",
-     "score": 0.71,
-     "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-accelerates-ai-memory-110520718.html"
-    },
-    {
-     "published": "2026-12-29T08:10:59Z",
-     "source": "TIKR",
-     "title": "A $37 Billion Fund Bought These 3 Stocks Last Quarter",
-     "score": 0.178,
-     "url": "https://www.tikr.com/blog/a-37-billion-fund-bought-these-3-stocks-last-quarter?ref=yahoofinance&tlnk=yf-261229-cwqcvwf3"
-    },
-    {
-     "published": "2026-12-29T05:04:25Z",
-     "source": "Investing.com",
-     "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
-     "score": 0.599,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/cxmt-shares-rise-u-removes-050425543.html"
     }
    ]
   },
@@ -1775,9 +1775,16 @@
   },
   "VST": {
    "headlines": 10,
-   "avg_score": 0.58,
+   "avg_score": 0.444,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-29T21:12:44Z",
+     "source": "24/7 Wall St.",
+     "title": "Billionaire David Tepper Bought 2.5 Million Shares of One California Utility While Cutting His Stakes in 2 Power Giants",
+     "score": -0.542,
+     "url": "https://247wallst.com/investing/2026/12/29/billionaire-david-tepper-bought-2-5-million-shares-of-one-california-utility-while-cutting-his-stakes-in-2-power-giants/"
+    },
     {
      "published": "2026-12-29T15:56:49Z",
      "source": "24/7 Wall St.",
@@ -1840,19 +1847,12 @@
      "title": "X-Energy (XE) Catches the Santa Claus Rally Wave",
      "score": 0.527,
      "url": "https://finance.yahoo.com/markets/stocks/articles/x-energy-xe-catches-santa-113902574.html"
-    },
-    {
-     "published": "2026-12-24T17:36:14Z",
-     "source": "TIKR",
-     "title": "Oklo Is Up 10% in a Week While Vistra Is Up 14%: Which Is the Better Buy?",
-     "score": 0.823,
-     "url": "https://www.tikr.com/blog/oklo-is-up-10-in-a-week-while-vistra-is-up-14-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261224-pwqvjgp6"
     }
    ]
   },
   "COIN": {
    "headlines": 10,
-   "avg_score": -0.082,
+   "avg_score": -0.063,
    "label": "mixed/neutral",
    "items": [
     {
@@ -1861,6 +1861,20 @@
      "title": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
      "score": 0.477,
      "url": "https://finance.yahoo.com/markets/stocks/article/judge-temporarily-halts-stock-perpetuals-finding-trumps-cftc-likely-overstepped-201301713.html"
+    },
+    {
+     "published": "2026-12-29T21:36:03Z",
+     "source": "decrypt",
+     "title": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+     "score": -0.402,
+     "url": "https://decrypt.co/385765/coinbase-hacker-19-months-preparations-estimates-loss"
+    },
+    {
+     "published": "2026-12-29T21:32:47Z",
+     "source": "Stocktwits",
+     "title": "New York Judge Blocks CFTC Nod For Single-Stock Perp Trading, Hurting Coinbase, Kalshi",
+     "score": -0.557,
+     "url": "https://stocktwits.com/news-articles/markets/equity/new-york-judge-blocks-cftc-nod-for-single-stock-perp-trading-hurting-coinbase-kalshi/cNdD3qeRaff"
     },
     {
      "published": "2026-12-29T20:10:00Z",
@@ -1910,20 +1924,6 @@
      "title": "Court Halts Single-Stock Perp Trading on Kalshi, Coinbase",
      "score": -0.273,
      "url": "https://finance.yahoo.com/markets/options/articles/court-halts-single-stock-perp-175809992.html"
-    },
-    {
-     "published": "2026-12-29T17:30:49Z",
-     "source": "BeInCrypto",
-     "title": "US Judge Blocks Coinbase and Kalshi Stock Perpetuals Weeks After Launch",
-     "score": -0.459,
-     "url": "https://beincrypto.com/judge-blocks-coinbase-kalshi-stock-perpetuals/?utm_source=yahoo&utm_medium=syndication"
-    },
-    {
-     "published": "2026-12-29T16:42:53Z",
-     "source": "Insider Monkey",
-     "title": "The 5 Worst Hedge Fund Bets of 2026",
-     "score": -0.691,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/5-worst-hedge-fund-bets-164253707.html"
     }
    ]
   },
