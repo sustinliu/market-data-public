@@ -1,8 +1,20 @@
 {
- "pulled_at_vancouver": "2026-12-28 20:44",
+ "pulled_at_vancouver": "2026-12-29 18:54",
  "source": "Clerk of the US House of Representatives",
  "notes": "Trades reported by House members in the last 90 days and made in the last 180, newest filing first. A report can come up to 45 days after the trade. Amounts are the ranges on the form. `owner`: self, spouse, joint or child. Senators are not included. Each filing is at https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/YEAR/FILING.pdf. `not_read`: filings whose trades are missing here, most of them scans of paper.",
  "trades": [
+  {
+   "member": "David J. Taylor",
+   "district": "OH02",
+   "filed": "2026-12-28",
+   "filing": "20038113",
+   "ticker": "MPC",
+   "asset": "Marathon Petroleum Corporation Common Stock",
+   "owner": "self",
+   "action": "bought",
+   "traded": "2026-12-21",
+   "amount": "$1,001 - $15,000"
+  },
   {
    "member": "Dwight Evans",
    "district": "PA03",
@@ -9011,114 +9023,6 @@
    "amount": "$1,001 - $15,000"
   },
   {
-   "member": "Harriet Hageman",
-   "district": "WY00",
-   "filed": "2026-11-23",
-   "filing": "20035776",
-   "ticker": "ABNB",
-   "asset": "Airbnb, Inc. - Class A Common Stock",
-   "owner": "spouse",
-   "action": "sold",
-   "traded": "2026-07-02",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Harriet Hageman",
-   "district": "WY00",
-   "filed": "2026-11-23",
-   "filing": "20035776",
-   "ticker": "GOOG",
-   "asset": "Alphabet Inc. - Class C Capital Stock",
-   "owner": "spouse",
-   "action": "bought",
-   "traded": "2026-07-02",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Harriet Hageman",
-   "district": "WY00",
-   "filed": "2026-11-23",
-   "filing": "20035776",
-   "ticker": "AMZN",
-   "asset": "Amazon.com, Inc. - Common Stock",
-   "owner": "spouse",
-   "action": "sold part",
-   "traded": "2026-07-02",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Harriet Hageman",
-   "district": "WY00",
-   "filed": "2026-11-23",
-   "filing": "20035776",
-   "ticker": "AVGO",
-   "asset": "Broadcom Inc. - Common Stock",
-   "owner": "spouse",
-   "action": "bought",
-   "traded": "2026-07-02",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Harriet Hageman",
-   "district": "WY00",
-   "filed": "2026-11-23",
-   "filing": "20035776",
-   "ticker": "FANG",
-   "asset": "Diamondback Energy, Inc. - Common Stock",
-   "owner": "spouse",
-   "action": "sold",
-   "traded": "2026-07-02",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Harriet Hageman",
-   "district": "WY00",
-   "filed": "2026-11-23",
-   "filing": "20035776",
-   "ticker": "MU",
-   "asset": "Micron Technology, Inc. - Common Stock",
-   "owner": "spouse",
-   "action": "bought",
-   "traded": "2026-07-02",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Harriet Hageman",
-   "district": "WY00",
-   "filed": "2026-11-23",
-   "filing": "20035776",
-   "ticker": "MSFT",
-   "asset": "Microsoft Corporation - Common Stock",
-   "owner": "spouse",
-   "action": "sold part",
-   "traded": "2026-07-02",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Harriet Hageman",
-   "district": "WY00",
-   "filed": "2026-11-23",
-   "filing": "20035776",
-   "ticker": "TSM",
-   "asset": "Taiwan Semiconductor Manufacturing Company Ltd.",
-   "owner": "spouse",
-   "action": "bought",
-   "traded": "2026-07-02",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Harriet Hageman",
-   "district": "WY00",
-   "filed": "2026-11-23",
-   "filing": "20035776",
-   "ticker": "UBER",
-   "asset": "Uber Technologies, Inc. Common Stock",
-   "owner": "spouse",
-   "action": "sold",
-   "traded": "2026-07-02",
-   "amount": "$1,001 - $15,000"
-  },
-  {
    "member": "Ed Case",
    "district": "HI01",
    "filed": "2026-11-21",
@@ -13307,7 +13211,9 @@
   "20038047",
   "20038054",
   "20038076",
-  "20038106"
+  "20038077",
+  "20038106",
+  "20038113"
  ],
  "not_read": [
   {

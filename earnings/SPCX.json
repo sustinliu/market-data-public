@@ -1,7 +1,7 @@
 {
  "symbol": "SPCX",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-28 20:44",
+ "pulled_at_vancouver": "2026-12-29 18:54",
  "dates": [
   {
    "Earnings Date": "2027-02-09T21:00:00.000Z",
@@ -47,23 +47,23 @@
   },
   {
    "period": "0y",
-   "avg": 0.31548,
+   "avg": 0.31382,
    "low": -0.73,
    "high": 0.72,
    "numberOfAnalysts": 36,
    "yearAgoEps": -8.44,
-   "growth": 1.0374,
+   "growth": 1.0372,
    "currency": "USD",
    "methodology": "gaap"
   },
   {
    "period": "+1y",
-   "avg": 3.98251,
-   "low": 0.34,
+   "avg": 3.94792,
+   "low": -0.93,
    "high": 11.56,
    "numberOfAnalysts": 37,
-   "yearAgoEps": 0.31548,
-   "growth": 11.6237,
+   "yearAgoEps": 0.31382,
+   "growth": 11.5802,
    "currency": "USD",
    "methodology": "gaap"
   }
@@ -91,22 +91,22 @@
   },
   {
    "period": "0y",
-   "avg": 49184824080,
+   "avg": 49160289830,
    "low": 40824000000,
    "high": 53101000000,
-   "numberOfAnalysts": 40,
+   "numberOfAnalysts": 41,
    "yearAgoRevenue": null,
    "growth": null,
    "currency": "USD"
   },
   {
    "period": "+1y",
-   "avg": 185574603700,
+   "avg": 185090722640,
    "low": 71745000000,
    "high": 290061000000,
-   "numberOfAnalysts": 40,
-   "yearAgoRevenue": 49184824080.0,
-   "growth": 2.7729998,
+   "numberOfAnalysts": 41,
+   "yearAgoRevenue": 49160289830.0,
+   "growth": 2.765,
    "currency": "USD"
   }
  ],
@@ -133,20 +133,20 @@
   },
   {
    "period": "0y",
-   "current": 0.31548,
-   "7daysAgo": 0.30478,
-   "30daysAgo": 0.31286,
-   "60daysAgo": 0.20055,
+   "current": 0.31382,
+   "7daysAgo": 0.31904,
+   "30daysAgo": 0.3278,
+   "60daysAgo": 0.21947,
    "90daysAgo": 0.07423,
    "currency": "USD",
    "methodology": "gaap"
   },
   {
    "period": "+1y",
-   "current": 3.98251,
-   "7daysAgo": 4.24953,
-   "30daysAgo": 4.23494,
-   "60daysAgo": 3.93753,
+   "current": 3.94792,
+   "7daysAgo": 4.36094,
+   "30daysAgo": 4.3492,
+   "60daysAgo": 4.08041,
    "90daysAgo": 1.86094,
    "currency": "USD",
    "methodology": "gaap"

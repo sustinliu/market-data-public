@@ -1,7 +1,7 @@
 {
  "symbol": "MU",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-28 20:44",
+ "pulled_at_vancouver": "2026-12-29 18:54",
  "dates": [
   {
    "Earnings Date": "2027-03-24T20:00:00.000Z",
@@ -112,12 +112,12 @@
   },
   {
    "period": "+1y",
-   "avg": 205.7411,
+   "avg": 207.57639,
    "low": 128.49,
    "high": 318.18,
    "yearAgoEps": 180.21565,
-   "numberOfAnalysts": 39,
-   "growth": 0.1416,
+   "numberOfAnalysts": 38,
+   "growth": 0.1518,
    "currency": "USD",
    "methodology": "normalized"
   }
@@ -155,12 +155,12 @@
   },
   {
    "period": "+1y",
-   "avg": 315326746680,
+   "avg": 317398650010,
    "low": 220091000000,
    "high": 392900000000,
-   "numberOfAnalysts": 45,
+   "numberOfAnalysts": 44,
    "yearAgoRevenue": 278106772830,
-   "growth": 0.1338,
+   "growth": 0.14130001,
    "currency": "USD"
   }
  ],
@@ -168,40 +168,40 @@
   {
    "period": "0q",
    "current": 43.59166,
-   "7daysAgo": 42.24422,
-   "30daysAgo": 42.0855,
-   "60daysAgo": 42.24048,
-   "90daysAgo": 38.59638,
+   "7daysAgo": 43.59166,
+   "30daysAgo": 42.05653,
+   "60daysAgo": 42.24979,
+   "90daysAgo": 39.04443,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1q",
    "current": 47.03161,
-   "7daysAgo": 45.60968,
-   "30daysAgo": 45.79728,
-   "60daysAgo": 45.99358,
-   "90daysAgo": 41.35791,
+   "7daysAgo": 47.03161,
+   "30daysAgo": 45.60098,
+   "60daysAgo": 46.00048,
+   "90daysAgo": 42.0348,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "0y",
    "current": 180.21565,
-   "7daysAgo": 174.96713,
+   "7daysAgo": 180.21565,
    "30daysAgo": 175.08318,
-   "60daysAgo": 175.46297,
-   "90daysAgo": 160.04182,
+   "60daysAgo": 175.4103,
+   "90daysAgo": 162.09982,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1y",
-   "current": 205.7411,
-   "7daysAgo": 203.60982,
+   "current": 207.57639,
+   "7daysAgo": 205.7411,
    "30daysAgo": 204.98972,
-   "60daysAgo": 206.89381,
-   "90daysAgo": 179.51343,
+   "60daysAgo": 207.76048,
+   "90daysAgo": 181.98302,
    "currency": "USD",
    "methodology": "normalized"
   }

@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-28 20:44",
+ "pulled_at_vancouver": "2026-12-29 18:54",
  "source": "Yahoo (yfinance); holidays from NYSE",
  "notes": "Dates move. `date_is_estimate` true means the company has not confirmed the date. Revenue estimates for TSM and SKHY are in their home currency.",
  "earnings": [
@@ -65,7 +65,7 @@
    "date_is_estimate": true,
    "time": "before the open",
    "eps_estimate": 6.0375,
-   "revenue_estimate": 1602640780.0
+   "revenue_estimate": 1597910740.0
   },
   {
    "symbol": "COHR",
@@ -128,8 +128,8 @@
    "date": "2027-02-11",
    "date_is_estimate": true,
    "time": "after the close",
-   "eps_estimate": -0.107,
-   "revenue_estimate": 1276962560.0
+   "eps_estimate": -0.0981,
+   "revenue_estimate": 1277930060.0
   },
   {
    "symbol": "NVDA",
@@ -247,28 +247,6 @@
  "splits": [],
  "ipos": [
   {
-   "date": "2026-12-28",
-   "symbol": "AXMVV",
-   "company": "Axiom Solutions International, Inc. Common Stock When Issued",
-   "exchange": "Nasdaq",
-   "status": "Expected",
-   "price": null,
-   "price_from": null,
-   "price_to": null,
-   "shares": null
-  },
-  {
-   "date": "2026-12-28",
-   "symbol": "FLEXV",
-   "company": "Flex Ltd. Ex Distribution When Issued Ordinary Shares",
-   "exchange": "Nasdaq",
-   "status": "Expected",
-   "price": null,
-   "price_from": null,
-   "price_to": null,
-   "shares": null
-  },
-  {
    "date": "2026-12-29",
    "symbol": "CBIF",
    "company": "Manning & Napier Funds Trust",
@@ -328,6 +306,17 @@
    "symbol": "TBFB",
    "company": "ETF Series Solutions",
    "exchange": null,
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2027-01-04",
+   "symbol": "CRTO",
+   "company": "Criteo Holdings, Inc.",
+   "exchange": "NYSE",
    "status": "Expected",
    "price": null,
    "price_from": null,

@@ -1,7 +1,7 @@
 {
  "symbol": "LITE",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-28 20:44",
+ "pulled_at_vancouver": "2026-12-29 18:54",
  "dates": [
   {
    "Earnings Date": "2027-02-02T13:00:00.000Z",
@@ -125,32 +125,32 @@
  "revenue_estimate": [
   {
    "period": "0q",
-   "avg": 1602640780,
-   "low": 1597200000,
+   "avg": 1597910740,
+   "low": 1517500000,
    "high": 1613100000,
-   "numberOfAnalysts": 17,
+   "numberOfAnalysts": 18,
    "yearAgoRevenue": 665500000,
-   "growth": 1.4082,
+   "growth": 1.4011,
    "currency": "USD"
   },
   {
    "period": "+1q",
-   "avg": 1794782900,
+   "avg": 1800400520,
    "low": 1700200000,
-   "high": 1885600000,
-   "numberOfAnalysts": 17,
+   "high": 1895900000,
+   "numberOfAnalysts": 18,
    "yearAgoRevenue": 808400000,
-   "growth": 1.2202,
+   "growth": 1.2271,
    "currency": "USD"
   },
   {
    "period": "0y",
-   "avg": 6646218440,
+   "avg": 6660244880,
    "low": 6131000000,
-   "high": 6900000000,
-   "numberOfAnalysts": 21,
+   "high": 6954800000,
+   "numberOfAnalysts": 22,
    "yearAgoRevenue": 3014000000,
-   "growth": 1.2051,
+   "growth": 1.2098,
    "currency": "USD"
   },
   {
@@ -159,8 +159,8 @@
    "low": 8627900000,
    "high": 11898800000,
    "numberOfAnalysts": 24,
-   "yearAgoRevenue": 6646218440,
-   "growth": 0.58919996,
+   "yearAgoRevenue": 6660244880,
+   "growth": 0.5858,
    "currency": "USD"
   }
  ],
@@ -249,7 +249,7 @@
   "Earnings Low": 5.56,
   "Earnings Average": 6.03752,
   "Revenue High": 1613100000,
-  "Revenue Low": 1597200000,
-  "Revenue Average": 1602640780
+  "Revenue Low": 1517500000,
+  "Revenue Average": 1597910740
  }
 }

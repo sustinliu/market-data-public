@@ -1,7 +1,7 @@
 {
  "symbol": "CRWV",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-28 20:44",
+ "pulled_at_vancouver": "2026-12-29 18:54",
  "dates": [
   {
    "Earnings Date": "2027-02-25T21:00:00.000Z",
@@ -23,9 +23,9 @@
   },
   {
    "Earnings Date": "2026-05-07T20:00:00.000Z",
-   "EPS Estimate": -0.91,
-   "Reported EPS": -1.12,
-   "Surprise(%)": -22.36
+   "EPS Estimate": -1.2,
+   "Reported EPS": -1.4,
+   "Surprise(%)": -16.26
   },
   {
    "Earnings Date": "2026-02-26T21:00:00.000Z",
@@ -41,9 +41,9 @@
   },
   {
    "Earnings Date": "2025-08-12T20:00:00.000Z",
-   "EPS Estimate": -0.49,
-   "Reported EPS": -0.6,
-   "Surprise(%)": -21.68
+   "EPS Estimate": -0.21,
+   "Reported EPS": -0.27,
+   "Surprise(%)": -29.81
   },
   {
    "Earnings Date": "2025-05-14T20:00:00.000Z",
@@ -164,20 +164,20 @@
   {
    "period": "0y",
    "current": -4.65272,
-   "7daysAgo": -4.66432,
-   "30daysAgo": -4.74909,
-   "60daysAgo": -5.17624,
-   "90daysAgo": -5.16077,
+   "7daysAgo": -4.65272,
+   "30daysAgo": -4.73909,
+   "60daysAgo": -5.18125,
+   "90daysAgo": -5.11635,
    "currency": "USD",
    "methodology": "gaap"
   },
   {
    "period": "+1y",
    "current": -3.26991,
-   "7daysAgo": -3.25876,
-   "30daysAgo": -3.63831,
-   "60daysAgo": -4.58755,
-   "90daysAgo": -4.22498,
+   "7daysAgo": -3.26991,
+   "30daysAgo": -3.59911,
+   "60daysAgo": -4.67802,
+   "90daysAgo": -4.35731,
    "currency": "USD",
    "methodology": "gaap"
   }
