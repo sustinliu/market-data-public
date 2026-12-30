@@ -1,5 +1,5 @@
 {
- "scored_at_vancouver": "2026-12-29 18:54",
+ "scored_at_vancouver": "2026-12-29 19:05",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
@@ -235,7 +235,7 @@
   },
   "IREN": {
    "headlines": 10,
-   "avg_score": 0.106,
+   "avg_score": 0.089,
    "label": "mixed/neutral",
    "items": [
     {
@@ -281,13 +281,6 @@
      "url": "https://www.fool.com/investing/2026/12/28/will-iren-ever-return-to-its-all-time-high/"
     },
     {
-     "published": "2026-12-28T22:08:26Z",
-     "source": "Barchart",
-     "title": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
-     "score": 0.296,
-     "url": "https://www.barchart.com/story/news/9458377/this-beaten-down-neocloud-stock-could-triple-by-2027-microsoft-and-nvidia-are-pouring-billions-into-its-ai-future"
-    },
-    {
      "published": "2026-12-28T21:04:25Z",
      "source": "Blockspace",
      "title": "IREN is planning a new 1.2 GW data center near Quitaque, Texas. Here\u2019s what we know",
@@ -307,6 +300,13 @@
      "title": "\u201cMoney Is the New Bottleneck\u201d: SemiAnalysis Sees an AI Cloud Shakeout in 2027",
      "score": -0.226,
      "url": "https://247wallst.com/investing/2026/12/28/money-is-the-new-bottleneck-semianalysis-sees-an-ai-cloud-shakeout-in-2027/"
+    },
+    {
+     "published": "2026-12-28T17:33:39Z",
+     "source": "TIKR",
+     "title": "Strategy Falls 4% as Bitcoin Slides Below $50K: Schiff Says Saylor \u201cForced Shareholders to Sell Their Bitcoin\u201d",
+     "score": 0.128,
+     "url": "https://www.tikr.com/blog/strategy-falls-4-as-bitcoin-slides-below-50k-schiff-says-saylor-forced-shareholders-to-sell-their-bitcoin?ref=yahoofinance&tlnk=yf-261228-xqfhv892"
     }
    ]
   },
