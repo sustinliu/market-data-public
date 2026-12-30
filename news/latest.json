@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-30 14:09",
+ "scored_at_vancouver": "2026-12-30 14:24",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.276,
+   "avg_score": 0.216,
    "label": "positive",
    "items": [
     {
@@ -27,6 +27,27 @@
      "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
      "score": -0.34,
      "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"
+    },
+    {
+     "published": "2026-12-30T21:15:52Z",
+     "source": "Yahoo Finance Video",
+     "title": "The AI race is becoming a custom chip race",
+     "score": 0.649,
+     "url": "https://finance.yahoo.com/video/the-ai-race-is-becoming-a-custom-chip-race-211552261.html"
+    },
+    {
+     "published": "2026-12-30T21:04:24Z",
+     "source": "Trefis",
+     "title": "Super Micro's Backlog Waits on Customer Build-Outs",
+     "score": 0.869,
+     "url": "https://www.trefis.com/stock/smci/articles/640185/super-micro-stock-demand-isn-t-what-holds-it-back/2026-12-30"
+    },
+    {
+     "published": "2026-12-30T21:00:45Z",
+     "source": "Reuters",
+     "title": "Stocks drop as AI uncertainty mounts",
+     "score": -0.71,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
     },
     {
      "published": "2026-12-30T20:55:01Z",
@@ -55,34 +76,13 @@
      "title": "Should You Forget Anthropic and Buy Nvidia Instead?",
      "score": 0.768,
      "url": "https://www.fool.com/investing/2026/12/30/should-you-forget-anthropic-and-buy-nvidia-instead/"
-    },
-    {
-     "published": "2026-12-30T20:30:55Z",
-     "source": "Trefis",
-     "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
-     "score": 0.414,
-     "url": "https://www.trefis.com/stock/spy/articles/638875/money-mistakes-are-rarest-at-53-how-do-you-stay-sharp/2026-12-30"
-    },
-    {
-     "published": "2026-12-30T20:28:28Z",
-     "source": "Insider Monkey",
-     "title": "Bill Ackman Says Stocks Are \u201cStupid Cheap.\u201d 5 Undervalued Stocks With Massive Upside According to Wall Street",
-     "score": 0.802,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-says-stocks-stupid-202828213.html"
-    },
-    {
-     "published": "2026-12-30T20:20:02Z",
-     "source": "Motley Fool",
-     "title": "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
-     "score": 0.19,
-     "url": "https://www.fool.com/investing/2026/12/30/nvidia-vs-spacex-my-prediction-is-that-a-usd10-000-investment-in-this-stock-will-be-worth-more-by-year-end-2027/"
     }
    ]
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": 0.236,
-   "label": "positive",
+   "avg_score": 0.126,
+   "label": "mixed/neutral",
    "items": [
     {
      "published": "2026-12-30T12:35:30Z",
@@ -113,6 +113,20 @@
      "url": "https://finance.yahoo.com/video/anonymous-proof-claims-part-maths-120000859.html"
     },
     {
+     "published": "2026-12-30T21:02:00Z",
+     "source": "CryptoProwl",
+     "title": "Tokenized Stocks Surge Nearly Eightfold as Crypto Enters a Second Era, Blockworks Co-Founder Says",
+     "score": 0.103,
+     "url": "https://www.cryptoprowl.com/releases/tokenized-stocks-surge-nearly-eightfold-as-crypto-enters-a-second-era-blockworks-co-founder-says-8576"
+    },
+    {
+     "published": "2026-12-30T21:00:45Z",
+     "source": "Reuters",
+     "title": "Stocks drop as AI uncertainty mounts",
+     "score": -0.71,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+    },
+    {
      "published": "2026-12-30T20:58:56Z",
      "source": "MT Newswires",
      "title": "Sector Update: Tech Stocks Fall Late Afternoon",
@@ -139,20 +153,6 @@
      "title": "Should You Forget Anthropic and Buy Nvidia Instead?",
      "score": 0.768,
      "url": "https://www.fool.com/investing/2026/12/30/should-you-forget-anthropic-and-buy-nvidia-instead/"
-    },
-    {
-     "published": "2026-12-30T20:20:30Z",
-     "source": "TIKR",
-     "title": "Musk: SpaceX\u2019s Smaller Grok Is \u201cInsanely Fast.\u201d Anthropic\u2019s Cheaper Sonnet Is the Obvious Target",
-     "score": 0.0,
-     "url": "https://www.tikr.com/blog/musk-spacexs-smaller-grok-is-insanely-fast-anthropics-cheaper-sonnet-is-the-obvious-target?ref=yahoofinance&tlnk=yf-261230-3j7229x4"
-    },
-    {
-     "published": "2026-12-30T20:20:02Z",
-     "source": "Motley Fool",
-     "title": "Prediction: A $5,000 Investment in Anthropic Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
-     "score": 0.494,
-     "url": "https://www.fool.com/investing/2026/12/30/prediction-a-usd5-000-investment-in-anthropic-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/"
     }
    ]
   },
@@ -466,9 +466,16 @@
   },
   "AMD": {
    "headlines": 10,
-   "avg_score": 0.302,
+   "avg_score": 0.311,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-30T21:04:24Z",
+     "source": "Trefis",
+     "title": "Super Micro's Backlog Waits on Customer Build-Outs",
+     "score": 0.869,
+     "url": "https://www.trefis.com/stock/smci/articles/640185/super-micro-stock-demand-isn-t-what-holds-it-back/2026-12-30"
+    },
     {
      "published": "2026-12-30T20:50:02Z",
      "source": "Motley Fool",
@@ -531,13 +538,6 @@
      "title": "Jensen Huang Wants Nvidia to Get Paid for the Same AI Chip for Years. Here\u2019s the Catch for NVDA Stock.",
      "score": -0.191,
      "url": "https://247wallst.com/investing/2026/12/30/jensen-huang-wants-nvidia-to-get-paid-for-the-same-ai-chip-for-years-heres-the-catch-for-nvda-stock/"
-    },
-    {
-     "published": "2026-12-30T16:03:04Z",
-     "source": "24/7 Wall St.",
-     "title": "Arm Is Up 56% in 2026 but Slipped This Week. Our Model Sees 42% More Upside",
-     "score": 0.788,
-     "url": "https://247wallst.com/investing/2026/12/30/arm-is-up-56-in-2026-but-slipped-this-week-our-model-sees-42-more-upside/"
     }
    ]
   },
@@ -774,7 +774,7 @@
   },
   "SPCX": {
    "headlines": 10,
-   "avg_score": -0.005,
+   "avg_score": -0.076,
    "label": "mixed/neutral",
    "items": [
     {
@@ -827,6 +827,13 @@
      "url": "https://finance.yahoo.com/markets/article/the-ai-trade-has-swallowed-the-stock-market-investors-are-barely-noticing--yet-190000167.html"
     },
     {
+     "published": "2026-12-30T21:00:45Z",
+     "source": "Reuters",
+     "title": "Stocks drop as AI uncertainty mounts",
+     "score": -0.71,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-subdued-ai-111502396.html"
+    },
+    {
      "published": "2026-12-30T20:48:28Z",
      "source": "TIKR",
      "title": "Musk: SpaceX Now Runs \u201cOver 1.2M Blackwells.\u201d Nvidia\u2019s Would-Be Biggest Buyer Isn\u2019t Slowing",
@@ -839,13 +846,6 @@
      "title": "Elon Musk Clarifies That He Cut Off Anthropic Usage At SpaceX Over \u2018Tainted Data\u2019",
      "score": -0.318,
      "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-clarifies-that-he-cut-off-anthropic-usage-at-space-x-over-tainted-data/cNdzOLtRaXG"
-    },
-    {
-     "published": "2026-12-30T20:20:30Z",
-     "source": "TIKR",
-     "title": "Musk: SpaceX\u2019s Smaller Grok Is \u201cInsanely Fast.\u201d Anthropic\u2019s Cheaper Sonnet Is the Obvious Target",
-     "score": 0.0,
-     "url": "https://www.tikr.com/blog/musk-spacexs-smaller-grok-is-insanely-fast-anthropics-cheaper-sonnet-is-the-obvious-target?ref=yahoofinance&tlnk=yf-261230-3j7229x4"
     }
    ]
   },
@@ -1082,7 +1082,7 @@
   },
   "AVGO": {
    "headlines": 10,
-   "avg_score": 0.156,
+   "avg_score": 0.197,
    "label": "positive",
    "items": [
     {
@@ -1098,6 +1098,13 @@
      "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
      "score": -0.34,
      "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"
+    },
+    {
+     "published": "2026-12-30T21:15:52Z",
+     "source": "Yahoo Finance Video",
+     "title": "The AI race is becoming a custom chip race",
+     "score": 0.649,
+     "url": "https://finance.yahoo.com/video/the-ai-race-is-becoming-a-custom-chip-race-211552261.html"
     },
     {
      "published": "2026-12-30T20:58:56Z",
@@ -1147,13 +1154,6 @@
      "title": "Sector Update: Tech Stocks Fall Wednesday Afternoon",
      "score": -0.296,
      "url": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-wednesday-183700935.html"
-    },
-    {
-     "published": "2026-12-30T18:19:05Z",
-     "source": "Moby",
-     "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom\u2019s Own Chips",
-     "score": 0.241,
-     "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss"
     }
    ]
   },
@@ -1390,7 +1390,7 @@
   },
   "ORCL": {
    "headlines": 10,
-   "avg_score": 0.068,
+   "avg_score": 0.106,
    "label": "mixed/neutral",
    "items": [
     {
@@ -1406,6 +1406,13 @@
      "title": "Broadcom, not Nvidia, is financing Oracle's $15.7 billion AI chip deal: Report",
      "score": -0.34,
      "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"
+    },
+    {
+     "published": "2026-12-30T21:15:52Z",
+     "source": "Yahoo Finance Video",
+     "title": "The AI race is becoming a custom chip race",
+     "score": 0.649,
+     "url": "https://finance.yahoo.com/video/the-ai-race-is-becoming-a-custom-chip-race-211552261.html"
     },
     {
      "published": "2026-12-30T20:58:56Z",
@@ -1455,13 +1462,6 @@
      "title": "Broadcom Will Lend Oracle $15.7 Billion to Buy Broadcom\u2019s Own Chips",
      "score": 0.241,
      "url": "https://app.moby.co/home/news/news-broadcom-will-lend-oracle-157-billion-to-buy-broadcoms-own-chips?utm_source=yahoo_finance&utm_medium=rss"
-    },
-    {
-     "published": "2026-12-30T18:15:51Z",
-     "source": "GuruFocus.com",
-     "title": "Broadcom Could Lend Oracle $15.7 Billion for OpenAI's Nvidia Rival",
-     "score": 0.273,
-     "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-could-lend-oracle-15-181551924.html"
     }
    ]
   },

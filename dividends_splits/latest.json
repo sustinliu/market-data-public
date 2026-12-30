@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-29 18:52",
+ "pulled_at_vancouver": "2026-12-30 14:22",
  "source": "Yahoo daily bars, last 2 years",
  "note": "new_shares_per_old: 10 is a 10-for-1 split, 0.1 a 1-for-10 reverse split. Prices in this data are already adjusted for splits.",
  "symbols": {
@@ -410,7 +410,12 @@
    "splits": []
   },
   "NVDL": {
-   "dividends": [],
+   "dividends": [
+    {
+     "ex_date": "2026-12-29",
+     "amount": 0.314
+    }
+   ],
    "splits": [
     {
      "date": "2026-06-26",
@@ -423,6 +428,10 @@
     {
      "ex_date": "2025-12-29",
      "amount": 0.846
+    },
+    {
+     "ex_date": "2026-12-29",
+     "amount": 0.57
     }
    ],
    "splits": []
@@ -554,6 +563,10 @@
     {
      "ex_date": "2026-12-10",
      "amount": 0.5
+    },
+    {
+     "ex_date": "2026-12-29",
+     "amount": 0.13
     }
    ],
    "splits": [
@@ -592,6 +605,10 @@
     {
      "ex_date": "2026-09-22",
      "amount": 0.148
+    },
+    {
+     "ex_date": "2026-12-29",
+     "amount": 0.072
     }
    ],
    "splits": [
@@ -660,6 +677,10 @@
     {
      "ex_date": "2026-09-22",
      "amount": 0.071
+    },
+    {
+     "ex_date": "2026-12-29",
+     "amount": 0.091
     }
    ],
    "splits": []
@@ -723,6 +744,10 @@
     {
      "ex_date": "2026-09-22",
      "amount": 0.22
+    },
+    {
+     "ex_date": "2026-12-29",
+     "amount": 0.152
     }
    ],
    "splits": []
@@ -863,6 +888,10 @@
     {
      "ex_date": "2026-12-21",
      "amount": 1.242
+    },
+    {
+     "ex_date": "2026-12-29",
+     "amount": 0.17
     }
    ],
    "splits": []
