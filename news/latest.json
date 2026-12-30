@@ -1,5 +1,5 @@
 {
- "scored_at_vancouver": "2026-12-30 13:26",
+ "scored_at_vancouver": "2026-12-30 13:28",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
@@ -45,16 +45,16 @@
     {
      "published": "2026-12-30T20:01:01Z",
      "source": "Motley Fool",
-     "title": "ASML's Last Regular Stock Split Was in 2000. Here's Whether I Expect Another in 2027.",
-     "score": 0.0,
-     "url": "https://www.fool.com/investing/2026/12/30/asml-s-last-regular-stock-split-was-in-2000-here-s-whether-i-expect-another-in-2027/"
+     "title": "Plug Power Has Lost Nearly All of Its Value From the Peak. Here's the 2027 Number That Would Show the Turnaround Is Real.",
+     "score": 0.226,
+     "url": "https://www.fool.com/investing/2026/12/30/plug-power-has-lost-nearly-all-of-its-value-from-the-peak-heres-the-2027-number-that-would-show-the-turnaround-is-real/"
     },
     {
      "published": "2026-12-30T20:01:01Z",
      "source": "Motley Fool",
-     "title": "Plug Power Has Lost Nearly All of Its Value From the Peak. Here's the 2027 Number That Would Show the Turnaround Is Real.",
-     "score": 0.226,
-     "url": "https://www.fool.com/investing/2026/12/30/plug-power-has-lost-nearly-all-of-its-value-from-the-peak-heres-the-2027-number-that-would-show-the-turnaround-is-real/"
+     "title": "ASML's Last Regular Stock Split Was in 2000. Here's Whether I Expect Another in 2027.",
+     "score": 0.0,
+     "url": "https://www.fool.com/investing/2026/12/30/asml-s-last-regular-stock-split-was-in-2000-here-s-whether-i-expect-another-in-2027/"
     },
     {
      "published": "2026-12-30T19:56:32Z",
