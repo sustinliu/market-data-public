@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-30 00:22",
+ "scored_at_vancouver": "2026-12-30 00:49",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.075,
+   "avg_score": 0.074,
    "label": "mixed/neutral",
    "items": [
     {
@@ -36,6 +36,20 @@
      "url": "https://finance.yahoo.com/markets/article/cracker-barrel-stock-survived-a-logo-fight-then-ran-circles-around-nvidia-in-2026-175855992.html"
     },
     {
+     "published": "2026-12-30T07:20:02Z",
+     "source": "Motley Fool",
+     "title": "President Donald Trump's 3 Largest Stock Holdings: The 2 Stocks I'd Buy and 1 I'd Hold",
+     "score": 0.202,
+     "url": "https://www.fool.com/investing/2026/12/30/president-donald-trump-s-3-largest-stock-holdings-the-2-stocks-i-d-buy-and-1-i-d-hold/"
+    },
+    {
+     "published": "2026-12-30T07:20:02Z",
+     "source": "Motley Fool",
+     "title": "5 AI Infrastructure Stocks With Massive Upside in 2027",
+     "score": 0.25,
+     "url": "https://www.fool.com/investing/2026/12/30/5-ai-infrastructure-stocks-with-massive-upside-in-2027/"
+    },
+    {
      "published": "2026-12-30T06:20:02Z",
      "source": "Motley Fool",
      "title": "Prediction: $10,000 Invested in Nvidia Stock Will Be Worth This Much by the End of 2027",
@@ -62,20 +76,6 @@
      "title": "2 Consumer Stocks Down More Than 50% to Buy Now and Hold for the Next Decade",
      "score": 0.318,
      "url": "https://www.fool.com/investing/2026/12/30/2-consumer-stocks-down-more-than-50-to-buy-now-and-hold-for-the-next-decade/"
-    },
-    {
-     "published": "2026-12-30T05:29:23Z",
-     "source": "Stocktwits",
-     "title": "NVDA, BE, GEV, EOSE In Focus As Trump\u2019s AI Ambitions Hit A Power Snag \u2014 America\u2019s Largest Grid Operator Flags 2027 Risks",
-     "score": -0.25,
-     "url": "https://stocktwits.com/news-articles/markets/equity/nvda-be-gev-eose-trump-ai-ambitions-power-snag-america-largest-grid-operator-2027-risks/cNdyoEgRaft"
-    },
-    {
-     "published": "2026-12-30T05:20:02Z",
-     "source": "Motley Fool",
-     "title": "5 Stocks I Like More Than Nvidia for 2027",
-     "score": 0.71,
-     "url": "https://www.fool.com/investing/2026/12/30/5-stocks-i-like-more-than-nvidia-for-2027/"
     }
    ]
   },
@@ -543,8 +543,8 @@
   },
   "MU": {
    "headlines": 10,
-   "avg_score": 0.181,
-   "label": "positive",
+   "avg_score": 0.054,
+   "label": "mixed/neutral",
    "items": [
     {
      "published": "2026-12-29T12:39:17Z",
@@ -552,6 +552,20 @@
      "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
      "score": 0.286,
      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+    },
+    {
+     "published": "2026-12-30T07:37:51Z",
+     "source": "Stocktwits",
+     "title": "MU Risks Its Longest Losing Streak Of 2026 As China Deadline Looms \u2014 Analyst Downplays Memory Price Crash Fears",
+     "score": -0.886,
+     "url": "https://stocktwits.com/news-articles/markets/equity/mu-risks-longest-losing-streak-2026-china-deadline-analyst-downplays-memory-price-crash-fears/cNdyrZORaQR"
+    },
+    {
+     "published": "2026-12-30T06:25:13Z",
+     "source": "Benzinga",
+     "title": "Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity",
+     "score": 0.612,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/microns-deep-discount-walmart-baffles-062513768.html"
     },
     {
      "published": "2026-12-30T03:08:26Z",
@@ -601,20 +615,6 @@
      "title": "Mizuho Picks Bloom Energy Over Nvidia and Micron as Its Top Stock for 2027",
      "score": 0.765,
      "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-picks-bloom-energy-over-213900251.html"
-    },
-    {
-     "published": "2026-12-29T21:37:05Z",
-     "source": "GuruFocus.com",
-     "title": "Mizuho Sends a Wake-Up Call to Nvidia Stock Investors",
-     "score": 0.625,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/mizuho-sends-wake-call-nvidia-213705313.html"
-    },
-    {
-     "published": "2026-12-29T21:36:15Z",
-     "source": "GuruFocus.com",
-     "title": "BofA Sees 27% Upside for Nvidia Despite $100 Target Cut",
-     "score": 0.372,
-     "url": "https://finance.yahoo.com/technology/articles/bofa-sees-27-upside-nvidia-213615345.html"
     }
    ]
   },
@@ -1313,9 +1313,16 @@
   },
   "SKHY": {
    "headlines": 10,
-   "avg_score": -0.054,
+   "avg_score": -0.106,
    "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2026-12-30T07:37:51Z",
+     "source": "Stocktwits",
+     "title": "MU Risks Its Longest Losing Streak Of 2026 As China Deadline Looms \u2014 Analyst Downplays Memory Price Crash Fears",
+     "score": -0.886,
+     "url": "https://stocktwits.com/news-articles/markets/equity/mu-risks-longest-losing-streak-2026-china-deadline-analyst-downplays-memory-price-crash-fears/cNdyrZORaQR"
+    },
     {
      "published": "2026-12-30T05:10:01Z",
      "source": "Associated Press",
@@ -1378,13 +1385,6 @@
      "title": "SK hynix Expands AI Ambitions With New U.S.-Based Venture",
      "score": 0.361,
      "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-expands-ai-ambitions-160100120.html"
-    },
-    {
-     "published": "2026-12-29T15:24:49Z",
-     "source": "TIKR",
-     "title": "Alibaba Is Down 54% From Its January High. What Will It Take to Get Back to $180?",
-     "score": -0.361,
-     "url": "https://www.tikr.com/blog/alibaba-is-down-54-from-its-january-high-what-will-it-take-to-get-back-to-180?ref=yahoofinance&tlnk=yf-261229-2r78c9cc"
     }
    ]
   },
