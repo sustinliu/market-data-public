@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-29 18:54",
+ "pulled_at_vancouver": "2026-12-30 18:45",
  "source": "Clerk of the US House of Representatives",
  "notes": "Trades reported by House members in the last 90 days and made in the last 180, newest filing first. A report can come up to 45 days after the trade. Amounts are the ranges on the form. `owner`: self, spouse, joint or child. Senators are not included. Each filing is at https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/YEAR/FILING.pdf. `not_read`: filings whose trades are missing here, most of them scans of paper.",
  "trades": [
@@ -12981,126 +12981,6 @@
    "action": "sold part",
    "traded": "2026-09-03",
    "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "David J. Taylor",
-   "district": "OH02",
-   "filed": "2026-10-01",
-   "filing": "20035549",
-   "ticker": "AMGN",
-   "asset": "Amgen Inc. - Common Stock",
-   "owner": "self",
-   "action": "bought",
-   "traded": "2026-09-22",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "David J. Taylor",
-   "district": "OH02",
-   "filed": "2026-10-01",
-   "filing": "20035549",
-   "ticker": "HD",
-   "asset": "Home Depot, Inc.",
-   "owner": "self",
-   "action": "bought",
-   "traded": "2026-09-22",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "David J. Taylor",
-   "district": "OH02",
-   "filed": "2026-10-01",
-   "filing": "20035549",
-   "ticker": "HD",
-   "asset": "Home Depot, Inc.",
-   "owner": "self",
-   "action": "bought",
-   "traded": "2026-09-22",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "David J. Taylor",
-   "district": "OH02",
-   "filed": "2026-10-01",
-   "filing": "20035549",
-   "ticker": "MPC",
-   "asset": "Marathon Petroleum Corporation Common Stock",
-   "owner": "self",
-   "action": "sold",
-   "traded": "2026-09-22",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "David J. Taylor",
-   "district": "OH02",
-   "filed": "2026-10-01",
-   "filing": "20035549",
-   "ticker": "MPC",
-   "asset": "Marathon Petroleum Corporation Common Stock",
-   "owner": "self",
-   "action": "sold",
-   "traded": "2026-09-22",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Cleo Fields",
-   "district": "LA06",
-   "filed": "2026-10-01",
-   "filing": "20035464",
-   "ticker": "GOOG",
-   "asset": "Alphabet Inc. - Class C Capital Stock",
-   "owner": "self",
-   "action": "bought",
-   "traded": "2026-09-14",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Cleo Fields",
-   "district": "LA06",
-   "filed": "2026-10-01",
-   "filing": "20035464",
-   "ticker": "NFLX",
-   "asset": "Netflix, Inc. - Common Stock",
-   "owner": "self",
-   "action": "bought",
-   "traded": "2026-09-14",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Cleo Fields",
-   "district": "LA06",
-   "filed": "2026-10-01",
-   "filing": "20035464",
-   "ticker": "MSFT",
-   "asset": "Microsoft Corporation - Common Stock",
-   "owner": "self",
-   "action": "bought",
-   "traded": "2026-09-10",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Cleo Fields",
-   "district": "LA06",
-   "filed": "2026-10-01",
-   "filing": "20035464",
-   "ticker": "MSFT",
-   "asset": "Microsoft Corporation - Common Stock",
-   "owner": "self",
-   "action": "bought",
-   "traded": "2026-09-10",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Cleo Fields",
-   "district": "LA06",
-   "filed": "2026-10-01",
-   "filing": "20035464",
-   "ticker": "AAPL",
-   "asset": "Apple Inc. - Common Stock",
-   "owner": "self",
-   "action": "bought",
-   "traded": "2026-09-08",
-   "amount": "$1,001 - $15,000"
   }
  ],
  "read": [
@@ -13375,27 +13255,6 @@
    "member": "Tony Wied",
    "filed": "2026-10-02",
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116361.pdf",
-   "why": "scan of paper"
-  },
-  {
-   "id": "9116357",
-   "member": "Diana Harshbarger",
-   "filed": "2026-10-01",
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116357.pdf",
-   "why": "scan of paper"
-  },
-  {
-   "id": "9116356",
-   "member": "Diana Harshbarger",
-   "filed": "2026-10-01",
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116356.pdf",
-   "why": "scan of paper"
-  },
-  {
-   "id": "9116355",
-   "member": "Diana Harshbarger",
-   "filed": "2026-10-01",
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116355.pdf",
    "why": "scan of paper"
   }
  ]

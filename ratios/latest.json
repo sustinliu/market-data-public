@@ -1,10 +1,10 @@
 {
- "computed_at_vancouver": "2026-12-30 14:24",
+ "computed_at_vancouver": "2026-12-30 18:45",
  "from": "saved Yahoo statements, SEC numbers, price and share count",
  "notes": "ttm = last four quarters. P/E = price / diluted earnings per share, blank after a loss. pe_forward uses Yahoo's average estimate for the next year. EBITDA = operating income + depreciation and amortization. Enterprise value = market cap + debt + minority interest + preferred stock - cash and short-term investments. Margins and growth are percentages.",
  "stocks": {
   "NVDA": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 136.67,
    "market_cap": 3280079945728.0,
    "enterprise_value": 3242061946880.0,
@@ -60,7 +60,7 @@
    ]
   },
   "ANT": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 153.37,
    "market_cap": 2050041970688.0,
    "enterprise_value": 2051508970688.0,
@@ -116,7 +116,7 @@
    ]
   },
   "NBIS": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 88.2,
    "market_cap": 25833990144.0,
    "enterprise_value": 34481690144.0,
@@ -169,7 +169,7 @@
    }
   },
   "IREN": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 13.04,
    "market_cap": 5533620224.0,
    "enterprise_value": 12226620224.0,
@@ -177,7 +177,7 @@
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": null,
-    "pe_forward": 48.3,
+    "pe_forward": 28.98,
     "ps_ttm": 7.97,
     "pb": 1.08,
     "ev_to_sales_ttm": 17.6,
@@ -222,7 +222,7 @@
    }
   },
   "BE": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 210.36,
    "market_cap": 62194343936.0,
    "enterprise_value": 62521236936.0,
@@ -275,7 +275,7 @@
    }
   },
   "EOSE": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 1.67,
    "market_cap": 611827840.0,
    "enterprise_value": 1027291840.0,
@@ -328,7 +328,7 @@
    }
   },
   "AMD": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 473.05,
    "market_cap": 782928773120.0,
    "enterprise_value": 776068773120.0,
@@ -336,7 +336,7 @@
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": 102.84,
-    "pe_forward": 26.82,
+    "pe_forward": 26.8,
     "ps_ttm": 17.23,
     "pb": 11.45,
     "ev_to_sales_ttm": 17.08,
@@ -381,7 +381,7 @@
    }
   },
   "MU": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 698.22,
    "market_cap": 789446000640.0,
    "enterprise_value": 719276003840.0,
@@ -437,7 +437,7 @@
    ]
   },
   "SNDK": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 85.55,
    "market_cap": 97382842368.0,
    "enterprise_value": 92424842368.0,
@@ -490,7 +490,7 @@
    }
   },
   "TSLA": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 387.54,
    "market_cap": 1531851833344.0,
    "enterprise_value": 1503680833344.0,
@@ -498,7 +498,7 @@
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": 425.87,
-    "pe_forward": 179.0,
+    "pe_forward": 179.39,
     "ps_ttm": 14.79,
     "pb": 17.16,
     "ev_to_sales_ttm": 14.52,
@@ -543,7 +543,7 @@
    }
   },
   "SPCX": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 151.0,
    "market_cap": 2050740715520.0,
    "enterprise_value": 2000103715520.0,
@@ -551,7 +551,7 @@
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": 649.5,
-    "pe_forward": 55.06,
+    "pe_forward": 45.36,
     "ps_ttm": 64.0,
     "pb": 11.6,
     "ev_to_sales_ttm": 62.42,
@@ -596,7 +596,7 @@
    }
   },
   "PLTR": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 212.92,
    "market_cap": 513030225920.0,
    "enterprise_value": 502811080920.0,
@@ -604,7 +604,7 @@
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": 148.9,
-    "pe_forward": 82.97,
+    "pe_forward": 82.93,
     "ps_ttm": 70.39,
     "pb": 45.69,
     "ev_to_sales_ttm": 68.99,
@@ -649,7 +649,7 @@
    }
   },
   "CRWV": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 53.82,
    "market_cap": 30307424256.0,
    "enterprise_value": 92342424256.0,
@@ -702,7 +702,7 @@
    }
   },
   "MSTR": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 62.42,
    "market_cap": 27496226816.0,
    "enterprise_value": 41422790816.0,
@@ -755,7 +755,7 @@
    }
   },
   "AVGO": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 393.69,
    "market_cap": 1883403714560.0,
    "enterprise_value": 1912177715200.0,
@@ -811,19 +811,19 @@
    ]
   },
   "TSM": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 341.38,
    "market_cap": 1770558193664.0,
-   "enterprise_value": 1680277105411.0,
+   "enterprise_value": 1680378085752.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 23.15,
+    "pe_ttm": 23.17,
     "pe_forward": 14.57,
-    "ps_ttm": 11.83,
-    "pb": 8.36,
-    "ev_to_sales_ttm": 11.23,
-    "ev_to_ebitda_ttm": 15.37,
+    "ps_ttm": 11.85,
+    "pb": 8.37,
+    "ev_to_sales_ttm": 11.24,
+    "ev_to_ebitda_ttm": 15.39,
     "free_cash_flow_yield_pct": 2.49,
     "dividend_yield_pct": 1.18
    },
@@ -849,25 +849,25 @@
     "net_income_vs_year_ago_quarter": 68.7
    },
    "balance_sheet": {
-    "debt": 32258690303.0,
-    "cash_and_short_term_investments": 123911423540.0,
+    "debt": 32222608621.0,
+    "cash_and_short_term_investments": 123772827318.0,
     "debt_to_equity": 0.15,
     "current_ratio": 2.58
    },
    "ttm": {
-    "revenue": 149638907459.0,
-    "gross_profit": 98531451155.0,
-    "operating_income": 86755329819.0,
-    "net_income": 76488776367.0,
-    "ebitda": 109339816408.0,
-    "free_cash_flow": 44109074407.0
+    "revenue": 149471534778.0,
+    "gross_profit": 98421242697.0,
+    "operating_income": 86658293076.0,
+    "net_income": 76403222872.0,
+    "ebitda": 109217518681.0,
+    "free_cash_flow": 44059737946.0
    },
    "notes": [
-    "statements converted from TWD at 0.0302618"
+    "statements converted from TWD at 0.0302279"
    ]
   },
   "MRVL": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 157.96,
    "market_cap": 142051655680.0,
    "enterprise_value": 143425955840.0,
@@ -875,7 +875,7 @@
    "balance_date": "2026-10-31",
    "valuation": {
     "pe_ttm": 99.97,
-    "pe_forward": 18.23,
+    "pe_forward": 18.25,
     "ps_ttm": 13.49,
     "pb": 7.27,
     "ev_to_sales_ttm": 13.62,
@@ -923,20 +923,20 @@
    ]
   },
   "SKHY": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 116.08,
    "market_cap": 818565152768.0,
-   "enterprise_value": 746843701401.0,
+   "enterprise_value": 746732318868.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": 5.78,
     "pe_forward": 2.94,
-    "ps_ttm": 4.06,
+    "ps_ttm": 4.05,
     "pb": 3.54,
     "ev_to_sales_ttm": 3.7,
-    "ev_to_ebitda_ttm": 4.61,
-    "free_cash_flow_yield_pct": 11.19,
+    "ev_to_ebitda_ttm": 4.6,
+    "free_cash_flow_yield_pct": 11.21,
     "dividend_yield_pct": 0.09
    },
    "margins_ttm": {
@@ -961,25 +961,25 @@
     "net_income_vs_year_ago_quarter": 213.9
    },
    "balance_sheet": {
-    "debt": 13579356278.0,
-    "cash_and_short_term_investments": 85744750880.0,
+    "debt": 13600444851.0,
+    "cash_and_short_term_investments": 85877911425.0,
     "debt_to_equity": 0.06,
     "current_ratio": 3.11
    },
    "ttm": {
-    "revenue": 201758252258.0,
-    "gross_profit": 164725337311.0,
-    "operating_income": 150309966920.0,
-    "net_income": 141506868354.0,
-    "ebitda": 162044499728.0,
-    "free_cash_flow": 91606975896.0
+    "revenue": 202071580347.0,
+    "gross_profit": 164981153738.0,
+    "operating_income": 150543396453.0,
+    "net_income": 141726626784.0,
+    "ebitda": 162296152848.0,
+    "free_cash_flow": 91749240406.0
    },
    "notes": [
-    "statements converted from KRW at 0.000749092"
+    "statements converted from KRW at 0.000750255"
    ]
   },
   "ORCL": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 113.42,
    "market_cap": 356076093440.0,
    "enterprise_value": 509192089600.0,
@@ -1035,7 +1035,7 @@
    ]
   },
   "LITE": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 620.41,
    "market_cap": 56261824512.0,
    "enterprise_value": 55712424512.0,
@@ -1043,7 +1043,7 @@
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": null,
-    "pe_forward": 15.47,
+    "pe_forward": 15.45,
     "ps_ttm": 15.03,
     "pb": 12.3,
     "ev_to_sales_ttm": 14.89,
@@ -1088,7 +1088,7 @@
    }
   },
   "COHR": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 244.52,
    "market_cap": 48160333824.0,
    "enterprise_value": 51086100824.0,
@@ -1141,7 +1141,7 @@
    }
   },
   "GEV": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 807.05,
    "market_cap": 213607628800.0,
    "enterprise_value": 200794628800.0,
@@ -1194,7 +1194,7 @@
    }
   },
   "CEG": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 270.99,
    "market_cap": 95282388992.0,
    "enterprise_value": 118393388992.0,
@@ -1247,7 +1247,7 @@
    }
   },
   "VST": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 142.48,
    "market_cap": 48356954112.0,
    "enterprise_value": 69392954112.0,
@@ -1300,7 +1300,7 @@
    }
   },
   "COIN": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 93.3,
    "market_cap": 24702429184.0,
    "enterprise_value": 22377575184.0,
@@ -1353,7 +1353,7 @@
    }
   },
   "APLD": {
-   "as_of_vancouver": "2026-12-30 14:24",
+   "as_of_vancouver": "2026-12-30 18:45",
    "price": 10.94,
    "market_cap": 3308115200.0,
    "enterprise_value": 8858171200.0,

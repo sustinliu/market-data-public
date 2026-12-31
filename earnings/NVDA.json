@@ -1,7 +1,7 @@
 {
  "symbol": "NVDA",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-29 18:54",
+ "pulled_at_vancouver": "2026-12-30 18:45",
  "dates": [
   {
    "Earnings Date": "2027-02-24T21:00:00.000Z",
@@ -145,22 +145,22 @@
   },
   {
    "period": "0y",
-   "avg": 423366603910,
+   "avg": 423372059020,
    "low": 400640698590,
    "high": 431684000000,
-   "numberOfAnalysts": 57,
+   "numberOfAnalysts": 58,
    "yearAgoRevenue": 215938000000,
    "growth": 0.96059996,
    "currency": "USD"
   },
   {
    "period": "+1y",
-   "avg": 726856036310,
+   "avg": 727099185700,
    "low": 546002000000,
    "high": 787017000000,
-   "numberOfAnalysts": 59,
-   "yearAgoRevenue": 423366603910,
-   "growth": 0.7168,
+   "numberOfAnalysts": 60,
+   "yearAgoRevenue": 423372059020,
+   "growth": 0.71739995,
    "currency": "USD"
   }
  ],
@@ -189,7 +189,7 @@
    "period": "0y",
    "current": 9.65313,
    "7daysAgo": 9.64922,
-   "30daysAgo": 9.65289,
+   "30daysAgo": 9.65616,
    "60daysAgo": 9.31242,
    "90daysAgo": 9.30713,
    "currency": "USD",
@@ -199,7 +199,7 @@
    "period": "+1y",
    "current": 16.64063,
    "7daysAgo": 16.62243,
-   "30daysAgo": 16.68292,
+   "30daysAgo": 16.68438,
    "60daysAgo": 15.9146,
    "90daysAgo": 15.68263,
    "currency": "USD",

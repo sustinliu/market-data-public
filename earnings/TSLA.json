@@ -1,7 +1,7 @@
 {
  "symbol": "TSLA",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-29 18:54",
+ "pulled_at_vancouver": "2026-12-30 18:45",
  "dates": [
   {
    "Earnings Date": "2027-01-27T21:00:00.000Z",
@@ -125,12 +125,12 @@
  "revenue_estimate": [
   {
    "period": "0q",
-   "avg": 29129106770,
+   "avg": 29135453040,
    "low": 26676000000,
    "high": 32679000000,
    "numberOfAnalysts": 30,
    "yearAgoRevenue": 24901000000,
-   "growth": 0.1698,
+   "growth": 0.1701,
    "currency": "USD"
   },
   {
@@ -145,22 +145,22 @@
   },
   {
    "period": "0y",
-   "avg": 107222062810,
+   "avg": 107226485950,
    "low": 99579000000,
    "high": 111348000000,
    "numberOfAnalysts": 43,
    "yearAgoRevenue": 94827000000,
-   "growth": 0.13069999,
+   "growth": 0.1308,
    "currency": "USD"
   },
   {
    "period": "+1y",
-   "avg": 122788658640,
+   "avg": 122788651900,
    "low": 105129000000,
-   "high": 149878000000,
+   "high": 149877690000,
    "numberOfAnalysts": 46,
-   "yearAgoRevenue": 107222062810,
-   "growth": 0.1452,
+   "yearAgoRevenue": 107226485950,
+   "growth": 0.1451,
    "currency": "USD"
   }
  ],
@@ -168,10 +168,10 @@
   {
    "period": "0q",
    "current": 0.50388,
-   "7daysAgo": 0.5033,
-   "30daysAgo": 0.49897,
-   "60daysAgo": 0.49431,
-   "90daysAgo": 0.49376,
+   "7daysAgo": 0.50388,
+   "30daysAgo": 0.50473,
+   "60daysAgo": 0.50008,
+   "90daysAgo": 0.48331,
    "currency": "USD",
    "methodology": "normalized"
   },
@@ -188,20 +188,20 @@
   {
    "period": "0y",
    "current": 1.72755,
-   "7daysAgo": 1.72745,
-   "30daysAgo": 1.72424,
-   "60daysAgo": 1.75579,
-   "90daysAgo": 1.77518,
+   "7daysAgo": 1.72755,
+   "30daysAgo": 1.72866,
+   "60daysAgo": 1.72424,
+   "90daysAgo": 1.74712,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1y",
    "current": 2.16031,
-   "7daysAgo": 2.16499,
-   "30daysAgo": 2.15922,
-   "60daysAgo": 2.18911,
-   "90daysAgo": 2.29233,
+   "7daysAgo": 2.16031,
+   "30daysAgo": 2.16378,
+   "60daysAgo": 2.15922,
+   "90daysAgo": 2.25916,
    "currency": "USD",
    "methodology": "normalized"
   }
@@ -250,6 +250,6 @@
   "Earnings Average": 0.50388,
   "Revenue High": 32679000000,
   "Revenue Low": 26676000000,
-  "Revenue Average": 29129106770
+  "Revenue Average": 29135453040
  }
 }

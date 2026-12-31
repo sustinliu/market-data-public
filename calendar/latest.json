@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-29 18:54",
+ "pulled_at_vancouver": "2026-12-30 18:45",
  "source": "Yahoo (yfinance); holidays from NYSE",
  "notes": "Dates move. `date_is_estimate` true means the company has not confirmed the date. Revenue estimates for TSM and SKHY are in their home currency.",
  "earnings": [
@@ -25,15 +25,15 @@
    "date_is_estimate": true,
    "time": "after the close",
    "eps_estimate": 0.5039,
-   "revenue_estimate": 29129106770.0
+   "revenue_estimate": 29135453040.0
   },
   {
    "symbol": "SKHY",
    "date": "2027-01-27",
    "date_is_estimate": true,
    "time": "after the close",
-   "eps_estimate": 8.9513,
-   "revenue_estimate": 129961435120000.0
+   "eps_estimate": 8.9363,
+   "revenue_estimate": 129819057060000.0
   },
   {
    "symbol": "GEV",
@@ -128,7 +128,7 @@
    "date": "2027-02-11",
    "date_is_estimate": true,
    "time": "after the close",
-   "eps_estimate": -0.0981,
+   "eps_estimate": -0.0832,
    "revenue_estimate": 1277930060.0
   },
   {
@@ -247,50 +247,6 @@
  "splits": [],
  "ipos": [
   {
-   "date": "2026-12-29",
-   "symbol": "CBIF",
-   "company": "Manning & Napier Funds Trust",
-   "exchange": "NYSEArca",
-   "status": "Expected",
-   "price": null,
-   "price_from": null,
-   "price_to": null,
-   "shares": null
-  },
-  {
-   "date": "2026-12-29",
-   "symbol": "GLTK",
-   "company": "GlobalTech Corporation Common Stock",
-   "exchange": "Nasdaq",
-   "status": "Expected",
-   "price": null,
-   "price_from": null,
-   "price_to": null,
-   "shares": null
-  },
-  {
-   "date": "2026-12-29",
-   "symbol": "SPDI",
-   "company": "SP Funds Trust",
-   "exchange": null,
-   "status": "Expected",
-   "price": null,
-   "price_from": null,
-   "price_to": null,
-   "shares": null
-  },
-  {
-   "date": "2026-12-29",
-   "symbol": "SPUR",
-   "company": "SP Funds Trust",
-   "exchange": null,
-   "status": "Expected",
-   "price": null,
-   "price_from": null,
-   "price_to": null,
-   "shares": null
-  },
-  {
    "date": "2026-12-30",
    "symbol": "NTEN",
    "company": null,
@@ -308,6 +264,28 @@
    "exchange": null,
    "status": "Expected",
    "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "ALPI",
+   "company": "Financial Investors Trust",
+   "exchange": null,
+   "status": "Expected",
+   "price": null,
+   "price_from": null,
+   "price_to": null,
+   "shares": null
+  },
+  {
+   "date": "2026-12-31",
+   "symbol": "LGCY",
+   "company": "Legacy Education Inc. Common Stock",
+   "exchange": "Nasdaq",
+   "status": "Expected",
+   "price": 4.0,
    "price_from": null,
    "price_to": null,
    "shares": null
