@@ -1,5 +1,5 @@
 {
- "scored_at_vancouver": "2026-12-31 00:27",
+ "scored_at_vancouver": "2026-12-31 00:54",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
@@ -697,16 +697,9 @@
   },
   "TSLA": {
    "headlines": 10,
-   "avg_score": -0.209,
+   "avg_score": -0.238,
    "label": "negative",
    "items": [
-    {
-     "published": "2026-12-30T15:32:34Z",
-     "source": "Yahoo Finance",
-     "title": "Tesla is headed for its biggest annual stock decline since 2022",
-     "score": -0.273,
-     "url": "https://finance.yahoo.com/technology/article/tesla-is-headed-for-its-biggest-annual-stock-decline-since-2022-153234891.html"
-    },
     {
      "published": "2026-12-31T04:33:00Z",
      "source": "TheStreet",
@@ -769,6 +762,13 @@
      "title": "What Tesla (TSLA)'s Door Handle Safety Probe Means For Shareholders",
      "score": -0.026,
      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-door-handle-safety-231216363.html"
+    },
+    {
+     "published": "2026-12-30T23:07:19Z",
+     "source": "GuruFocus.com",
+     "title": "Roundhill CEO Delivers Blunt Warning to Tesla Stock Investors",
+     "score": -0.572,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/roundhill-ceo-delivers-blunt-warning-230719712.html"
     }
    ]
   },
