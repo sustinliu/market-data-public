@@ -1,24 +1,24 @@
 {
- "computed_at_vancouver": "2026-12-30 18:45",
+ "computed_at_vancouver": "2026-12-31 14:17",
  "from": "saved Yahoo statements, SEC numbers, price and share count",
  "notes": "ttm = last four quarters. P/E = price / diluted earnings per share, blank after a loss. pe_forward uses Yahoo's average estimate for the next year. EBITDA = operating income + depreciation and amortization. Enterprise value = market cap + debt + minority interest + preferred stock - cash and short-term investments. Margins and growth are percentages.",
  "stocks": {
   "NVDA": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 136.67,
-   "market_cap": 3280079945728.0,
-   "enterprise_value": 3242061946880.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 134.85,
+   "market_cap": 3236400201728.0,
+   "enterprise_value": 3198382202880.0,
    "latest_quarter": "2026-10-31",
    "balance_date": "2026-10-31",
    "valuation": {
-    "pe_ttm": 14.68,
-    "pe_forward": 8.21,
-    "ps_ttm": 9.07,
-    "pb": 12.33,
-    "ev_to_sales_ttm": 8.96,
-    "ev_to_ebitda_ttm": 13.33,
-    "free_cash_flow_yield_pct": 4.53,
-    "dividend_yield_pct": 0.73
+    "pe_ttm": 14.48,
+    "pe_forward": 8.1,
+    "ps_ttm": 8.95,
+    "pb": 12.17,
+    "ev_to_sales_ttm": 8.84,
+    "ev_to_ebitda_ttm": 13.15,
+    "free_cash_flow_yield_pct": 4.6,
+    "dividend_yield_pct": 0.74
    },
    "margins_ttm": {
     "gross": 74.9,
@@ -60,18 +60,18 @@
    ]
   },
   "ANT": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 153.37,
-   "market_cap": 2050041970688.0,
-   "enterprise_value": 2051508970688.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 144.7,
+   "market_cap": 1934153220096.0,
+   "enterprise_value": 1935620220096.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": null,
     "pe_forward": null,
-    "ps_ttm": 58.1,
+    "ps_ttm": 54.82,
     "pb": null,
-    "ev_to_sales_ttm": 58.15,
+    "ev_to_sales_ttm": 54.86,
     "ev_to_ebitda_ttm": null,
     "free_cash_flow_yield_pct": null,
     "dividend_yield_pct": 0.0
@@ -116,20 +116,20 @@
    ]
   },
   "NBIS": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 88.2,
-   "market_cap": 25833990144.0,
-   "enterprise_value": 34481690144.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 85.94,
+   "market_cap": 25172033536.0,
+   "enterprise_value": 33819733536.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 464.21,
+    "pe_ttm": 452.32,
     "pe_forward": null,
-    "ps_ttm": 11.8,
-    "pb": 2.1,
-    "ev_to_sales_ttm": 15.75,
-    "ev_to_ebitda_ttm": 51.56,
-    "free_cash_flow_yield_pct": -48.08,
+    "ps_ttm": 11.5,
+    "pb": 2.05,
+    "ev_to_sales_ttm": 15.44,
+    "ev_to_ebitda_ttm": 50.57,
+    "free_cash_flow_yield_pct": -49.35,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -169,20 +169,20 @@
    }
   },
   "IREN": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 13.04,
-   "market_cap": 5533620224.0,
-   "enterprise_value": 12226620224.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 12.63,
+   "market_cap": 5359633920.0,
+   "enterprise_value": 12052633920.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": null,
-    "pe_forward": 28.98,
-    "ps_ttm": 7.97,
-    "pb": 1.08,
-    "ev_to_sales_ttm": 17.6,
+    "pe_forward": 46.78,
+    "ps_ttm": 7.71,
+    "pb": 1.05,
+    "ev_to_sales_ttm": 17.35,
     "ev_to_ebitda_ttm": null,
-    "free_cash_flow_yield_pct": -118.77,
+    "free_cash_flow_yield_pct": -122.63,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -222,20 +222,20 @@
    }
   },
   "BE": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 210.36,
-   "market_cap": 62194343936.0,
-   "enterprise_value": 62521236936.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 205.54,
+   "market_cap": 60769275904.0,
+   "enterprise_value": 61096168904.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 129.06,
-    "pe_forward": 39.07,
-    "ps_ttm": 16.24,
-    "pb": 32.18,
-    "ev_to_sales_ttm": 16.32,
-    "ev_to_ebitda_ttm": 100.61,
-    "free_cash_flow_yield_pct": 0.7,
+    "pe_ttm": 126.1,
+    "pe_forward": 38.17,
+    "ps_ttm": 15.87,
+    "pb": 31.44,
+    "ev_to_sales_ttm": 15.95,
+    "ev_to_ebitda_ttm": 98.32,
+    "free_cash_flow_yield_pct": 0.72,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -275,20 +275,20 @@
    }
   },
   "EOSE": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 1.67,
-   "market_cap": 611827840.0,
-   "enterprise_value": 1027291840.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 1.6,
+   "market_cap": 586182400.0,
+   "enterprise_value": 1001646400.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": null,
     "pe_forward": null,
-    "ps_ttm": 2.3,
+    "ps_ttm": 2.2,
     "pb": null,
-    "ev_to_sales_ttm": 3.86,
+    "ev_to_sales_ttm": 3.76,
     "ev_to_ebitda_ttm": null,
-    "free_cash_flow_yield_pct": -72.37,
+    "free_cash_flow_yield_pct": -75.54,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -328,20 +328,20 @@
    }
   },
   "AMD": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 473.05,
-   "market_cap": 782928773120.0,
-   "enterprise_value": 776068773120.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 466.37,
+   "market_cap": 771872915456.0,
+   "enterprise_value": 765012915456.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 102.84,
-    "pe_forward": 26.8,
-    "ps_ttm": 17.23,
-    "pb": 11.45,
-    "ev_to_sales_ttm": 17.08,
-    "ev_to_ebitda_ttm": 69.94,
-    "free_cash_flow_yield_pct": 0.9,
+    "pe_ttm": 101.38,
+    "pe_forward": 26.44,
+    "ps_ttm": 16.99,
+    "pb": 11.29,
+    "ev_to_sales_ttm": 16.84,
+    "ev_to_ebitda_ttm": 68.94,
+    "free_cash_flow_yield_pct": 0.91,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -381,20 +381,20 @@
    }
   },
   "MU": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 698.22,
-   "market_cap": 789446000640.0,
-   "enterprise_value": 719276003840.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 680.03,
+   "market_cap": 768879427584.0,
+   "enterprise_value": 698709430784.0,
    "latest_quarter": "2026-11-30",
    "balance_date": "2026-11-30",
    "valuation": {
-    "pe_ttm": 6.3,
-    "pe_forward": 3.36,
-    "ps_ttm": 4.31,
-    "pb": 4.3,
-    "ev_to_sales_ttm": 3.93,
-    "ev_to_ebitda_ttm": 4.62,
-    "free_cash_flow_yield_pct": 11.52,
+    "pe_ttm": 6.14,
+    "pe_forward": 3.28,
+    "ps_ttm": 4.2,
+    "pb": 4.19,
+    "ev_to_sales_ttm": 3.81,
+    "ev_to_ebitda_ttm": 4.48,
+    "free_cash_flow_yield_pct": 11.83,
     "dividend_yield_pct": 0.09
    },
    "margins_ttm": {
@@ -437,20 +437,20 @@
    ]
   },
   "SNDK": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 85.55,
-   "market_cap": 97382842368.0,
-   "enterprise_value": 92424842368.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 83.77,
+   "market_cap": 95356633088.0,
+   "enterprise_value": 90398633088.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 5.49,
-    "pe_forward": 2.42,
-    "ps_ttm": 3.36,
-    "pb": 5.37,
-    "ev_to_sales_ttm": 3.19,
-    "ev_to_ebitda_ttm": 4.36,
-    "free_cash_flow_yield_pct": 17.83,
+    "pe_ttm": 5.37,
+    "pe_forward": 2.37,
+    "ps_ttm": 3.29,
+    "pb": 5.26,
+    "ev_to_sales_ttm": 3.12,
+    "ev_to_ebitda_ttm": 4.26,
+    "free_cash_flow_yield_pct": 18.21,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -490,20 +490,20 @@
    }
   },
   "TSLA": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 387.54,
-   "market_cap": 1531851833344.0,
-   "enterprise_value": 1503680833344.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 389.99,
+   "market_cap": 1541536088064.0,
+   "enterprise_value": 1513365088064.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 425.87,
-    "pe_forward": 179.39,
-    "ps_ttm": 14.79,
-    "pb": 17.16,
-    "ev_to_sales_ttm": 14.52,
-    "ev_to_ebitda_ttm": 145.54,
-    "free_cash_flow_yield_pct": 0.22,
+    "pe_ttm": 428.56,
+    "pe_forward": 180.13,
+    "ps_ttm": 14.88,
+    "pb": 17.26,
+    "ev_to_sales_ttm": 14.61,
+    "ev_to_ebitda_ttm": 146.47,
+    "free_cash_flow_yield_pct": 0.21,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -543,20 +543,20 @@
    }
   },
   "SPCX": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 151.0,
-   "market_cap": 2050740715520.0,
-   "enterprise_value": 2000103715520.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 152.34,
+   "market_cap": 2068939276288.0,
+   "enterprise_value": 2018302276288.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 649.5,
-    "pe_forward": 45.36,
-    "ps_ttm": 64.0,
-    "pb": 11.6,
-    "ev_to_sales_ttm": 62.42,
-    "ev_to_ebitda_ttm": 196.07,
-    "free_cash_flow_yield_pct": -1.96,
+    "pe_ttm": 655.26,
+    "pe_forward": 55.55,
+    "ps_ttm": 64.57,
+    "pb": 11.7,
+    "ev_to_sales_ttm": 62.99,
+    "ev_to_ebitda_ttm": 197.85,
+    "free_cash_flow_yield_pct": -1.94,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -596,20 +596,20 @@
    }
   },
   "PLTR": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 212.92,
-   "market_cap": 513030225920.0,
-   "enterprise_value": 502811080920.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 210.54,
+   "market_cap": 507295596544.0,
+   "enterprise_value": 497076451544.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 148.9,
-    "pe_forward": 82.93,
-    "ps_ttm": 70.39,
-    "pb": 45.69,
-    "ev_to_sales_ttm": 68.99,
-    "ev_to_ebitda_ttm": 149.86,
-    "free_cash_flow_yield_pct": 0.79,
+    "pe_ttm": 147.23,
+    "pe_forward": 82.05,
+    "ps_ttm": 69.6,
+    "pb": 45.18,
+    "ev_to_sales_ttm": 68.2,
+    "ev_to_ebitda_ttm": 148.15,
+    "free_cash_flow_yield_pct": 0.8,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -649,20 +649,20 @@
    }
   },
   "CRWV": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 53.82,
-   "market_cap": 30307424256.0,
-   "enterprise_value": 92342424256.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 51.57,
+   "market_cap": 29040392192.0,
+   "enterprise_value": 91075392192.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": null,
     "pe_forward": null,
-    "ps_ttm": 3.07,
-    "pb": 7.53,
-    "ev_to_sales_ttm": 9.34,
-    "ev_to_ebitda_ttm": 17.85,
-    "free_cash_flow_yield_pct": -67.38,
+    "ps_ttm": 2.94,
+    "pb": 7.22,
+    "ev_to_sales_ttm": 9.21,
+    "ev_to_ebitda_ttm": 17.6,
+    "free_cash_flow_yield_pct": -70.32,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -702,20 +702,20 @@
    }
   },
   "MSTR": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 62.42,
-   "market_cap": 27496226816.0,
-   "enterprise_value": 41422790816.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 64.1,
+   "market_cap": 28236273664.0,
+   "enterprise_value": 42162837664.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": null,
-    "pe_forward": 3.62,
-    "ps_ttm": 55.54,
-    "pb": 0.5,
-    "ev_to_sales_ttm": 83.67,
+    "pe_forward": 3.72,
+    "ps_ttm": 57.03,
+    "pb": 0.51,
+    "ev_to_sales_ttm": 85.16,
     "ev_to_ebitda_ttm": null,
-    "free_cash_flow_yield_pct": -63.16,
+    "free_cash_flow_yield_pct": -61.5,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -755,21 +755,21 @@
    }
   },
   "AVGO": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 393.69,
-   "market_cap": 1883403714560.0,
-   "enterprise_value": 1912177715200.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 386.85,
+   "market_cap": 1850681327616.0,
+   "enterprise_value": 1879455328256.0,
    "latest_quarter": "2026-10-31",
    "balance_date": "2026-10-31",
    "valuation": {
-    "pe_ttm": 42.29,
-    "pe_forward": 12.78,
-    "ps_ttm": 17.68,
-    "pb": 16.74,
-    "ev_to_sales_ttm": 17.95,
-    "ev_to_ebitda_ttm": 29.93,
-    "free_cash_flow_yield_pct": 2.4,
-    "dividend_yield_pct": 0.73
+    "pe_ttm": 41.55,
+    "pe_forward": 12.56,
+    "ps_ttm": 17.37,
+    "pb": 16.45,
+    "ev_to_sales_ttm": 17.64,
+    "ev_to_ebitda_ttm": 29.42,
+    "free_cash_flow_yield_pct": 2.45,
+    "dividend_yield_pct": 0.74
    },
    "margins_ttm": {
     "gross": 68.5,
@@ -811,21 +811,21 @@
    ]
   },
   "TSM": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 341.38,
-   "market_cap": 1770558193664.0,
-   "enterprise_value": 1680378085752.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 339.09,
+   "market_cap": 1758681104384.0,
+   "enterprise_value": 1668612623357.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 23.17,
-    "pe_forward": 14.57,
-    "ps_ttm": 11.85,
-    "pb": 8.37,
-    "ev_to_sales_ttm": 11.24,
-    "ev_to_ebitda_ttm": 15.39,
-    "free_cash_flow_yield_pct": 2.49,
-    "dividend_yield_pct": 1.18
+    "pe_ttm": 23.05,
+    "pe_forward": 14.48,
+    "ps_ttm": 11.78,
+    "pb": 8.32,
+    "ev_to_sales_ttm": 11.18,
+    "ev_to_ebitda_ttm": 15.3,
+    "free_cash_flow_yield_pct": 2.5,
+    "dividend_yield_pct": 1.19
    },
    "margins_ttm": {
     "gross": 65.8,
@@ -849,38 +849,38 @@
     "net_income_vs_year_ago_quarter": 68.7
    },
    "balance_sheet": {
-    "debt": 32222608621.0,
-    "cash_and_short_term_investments": 123772827318.0,
+    "debt": 32182722780.0,
+    "cash_and_short_term_investments": 123619618639.0,
     "debt_to_equity": 0.15,
     "current_ratio": 2.58
    },
    "ttm": {
-    "revenue": 149471534778.0,
-    "gross_profit": 98421242697.0,
-    "operating_income": 86658293076.0,
-    "net_income": 76403222872.0,
-    "ebitda": 109217518681.0,
-    "free_cash_flow": 44059737946.0
+    "revenue": 149286515684.0,
+    "gross_profit": 98299414757.0,
+    "operating_income": 86551025569.0,
+    "net_income": 76308649312.0,
+    "ebitda": 109082326877.0,
+    "free_cash_flow": 44005199851.0
    },
    "notes": [
-    "statements converted from TWD at 0.0302279"
+    "statements converted from TWD at 0.0301905"
    ]
   },
   "MRVL": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 157.96,
-   "market_cap": 142051655680.0,
-   "enterprise_value": 143425955840.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 155.54,
+   "market_cap": 139875368960.0,
+   "enterprise_value": 141249669120.0,
    "latest_quarter": "2026-10-31",
    "balance_date": "2026-10-31",
    "valuation": {
-    "pe_ttm": 99.97,
-    "pe_forward": 18.25,
-    "ps_ttm": 13.49,
-    "pb": 7.27,
-    "ev_to_sales_ttm": 13.62,
-    "ev_to_ebitda_ttm": 45.47,
-    "free_cash_flow_yield_pct": 1.27,
+    "pe_ttm": 98.44,
+    "pe_forward": 17.95,
+    "ps_ttm": 13.28,
+    "pb": 7.16,
+    "ev_to_sales_ttm": 13.41,
+    "ev_to_ebitda_ttm": 44.78,
+    "free_cash_flow_yield_pct": 1.29,
     "dividend_yield_pct": 0.15
    },
    "margins_ttm": {
@@ -923,21 +923,21 @@
    ]
   },
   "SKHY": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 116.08,
-   "market_cap": 818565152768.0,
-   "enterprise_value": 746732318868.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 115.24,
+   "market_cap": 812641681408.0,
+   "enterprise_value": 740710090192.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 5.78,
-    "pe_forward": 2.94,
-    "ps_ttm": 4.05,
-    "pb": 3.54,
-    "ev_to_sales_ttm": 3.7,
-    "ev_to_ebitda_ttm": 4.6,
-    "free_cash_flow_yield_pct": 11.21,
-    "dividend_yield_pct": 0.09
+    "pe_ttm": 5.73,
+    "pe_forward": 2.92,
+    "ps_ttm": 4.02,
+    "pb": 3.51,
+    "ev_to_sales_ttm": 3.66,
+    "ev_to_ebitda_ttm": 4.56,
+    "free_cash_flow_yield_pct": 11.31,
+    "dividend_yield_pct": 0.1
    },
    "margins_ttm": {
     "gross": 81.6,
@@ -961,39 +961,39 @@
     "net_income_vs_year_ago_quarter": 213.9
    },
    "balance_sheet": {
-    "debt": 13600444851.0,
-    "cash_and_short_term_investments": 85877911425.0,
+    "debt": 13619143034.0,
+    "cash_and_short_term_investments": 85995978213.0,
     "debt_to_equity": 0.06,
     "current_ratio": 3.11
    },
    "ttm": {
-    "revenue": 202071580347.0,
-    "gross_profit": 164981153738.0,
-    "operating_income": 150543396453.0,
-    "net_income": 141726626784.0,
-    "ebitda": 162296152848.0,
-    "free_cash_flow": 91749240406.0
+    "revenue": 202349392675.0,
+    "gross_profit": 165207973354.0,
+    "operating_income": 150750366732.0,
+    "net_income": 141921475580.0,
+    "ebitda": 162519281067.0,
+    "free_cash_flow": 91875379222.0
    },
    "notes": [
-    "statements converted from KRW at 0.000750255"
+    "statements converted from KRW at 0.000751287"
    ]
   },
   "ORCL": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 113.42,
-   "market_cap": 356076093440.0,
-   "enterprise_value": 509192089600.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 111.04,
+   "market_cap": 348604203008.0,
+   "enterprise_value": 501720199168.0,
    "latest_quarter": "2026-11-30",
    "balance_date": "2026-11-30",
    "valuation": {
-    "pe_ttm": 19.35,
-    "pe_forward": 10.44,
-    "ps_ttm": 4.58,
-    "pb": 4.67,
-    "ev_to_sales_ttm": 6.54,
-    "ev_to_ebitda_ttm": 12.84,
-    "free_cash_flow_yield_pct": -12.12,
-    "dividend_yield_pct": 1.76
+    "pe_ttm": 18.95,
+    "pe_forward": 10.22,
+    "ps_ttm": 4.48,
+    "pb": 4.57,
+    "ev_to_sales_ttm": 6.45,
+    "ev_to_ebitda_ttm": 12.65,
+    "free_cash_flow_yield_pct": -12.38,
+    "dividend_yield_pct": 1.8
    },
    "margins_ttm": {
     "gross": 61.9,
@@ -1035,20 +1035,20 @@
    ]
   },
   "LITE": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 620.41,
-   "market_cap": 56261824512.0,
-   "enterprise_value": 55712424512.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 605.44,
+   "market_cap": 54904274944.0,
+   "enterprise_value": 54354874944.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": null,
-    "pe_forward": 15.45,
-    "ps_ttm": 15.03,
-    "pb": 12.3,
-    "ev_to_sales_ttm": 14.89,
-    "ev_to_ebitda_ttm": 48.22,
-    "free_cash_flow_yield_pct": 0.63,
+    "pe_forward": 15.1,
+    "ps_ttm": 14.67,
+    "pb": 12.01,
+    "ev_to_sales_ttm": 14.52,
+    "ev_to_ebitda_ttm": 47.05,
+    "free_cash_flow_yield_pct": 0.65,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -1088,20 +1088,20 @@
    }
   },
   "COHR": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 244.52,
-   "market_cap": 48160333824.0,
-   "enterprise_value": 51086100824.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 239.46,
+   "market_cap": 47163723776.0,
+   "enterprise_value": 50089490776.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 50.73,
-    "pe_forward": 15.49,
-    "ps_ttm": 6.09,
-    "pb": 4.25,
-    "ev_to_sales_ttm": 6.46,
-    "ev_to_ebitda_ttm": 30.73,
-    "free_cash_flow_yield_pct": -3.82,
+    "pe_ttm": 49.68,
+    "pe_forward": 15.17,
+    "ps_ttm": 5.96,
+    "pb": 4.16,
+    "ev_to_sales_ttm": 6.33,
+    "ev_to_ebitda_ttm": 30.13,
+    "free_cash_flow_yield_pct": -3.9,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -1141,20 +1141,20 @@
    }
   },
   "GEV": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 807.05,
-   "market_cap": 213607628800.0,
-   "enterprise_value": 200794628800.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 796.68,
+   "market_cap": 210862931968.0,
+   "enterprise_value": 198049931968.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 21.18,
-    "pe_forward": 30.43,
-    "ps_ttm": 4.85,
-    "pb": 18.77,
-    "ev_to_sales_ttm": 4.56,
-    "ev_to_ebitda_ttm": 47.16,
-    "free_cash_flow_yield_pct": 8.01,
+    "pe_ttm": 20.9,
+    "pe_forward": 30.04,
+    "ps_ttm": 4.79,
+    "pb": 18.53,
+    "ev_to_sales_ttm": 4.5,
+    "ev_to_ebitda_ttm": 46.51,
+    "free_cash_flow_yield_pct": 8.12,
     "dividend_yield_pct": 0.5
    },
    "margins_ttm": {
@@ -1194,21 +1194,21 @@
    }
   },
   "CEG": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 270.99,
-   "market_cap": 95282388992.0,
-   "enterprise_value": 118393388992.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 267.2,
+   "market_cap": 93949796352.0,
+   "enterprise_value": 117060796352.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 21.71,
-    "pe_forward": 20.25,
-    "ps_ttm": 2.78,
-    "pb": 2.91,
-    "ev_to_sales_ttm": 3.46,
-    "ev_to_ebitda_ttm": 14.68,
-    "free_cash_flow_yield_pct": 1.4,
-    "dividend_yield_pct": 0.63
+    "pe_ttm": 21.41,
+    "pe_forward": 19.97,
+    "ps_ttm": 2.74,
+    "pb": 2.87,
+    "ev_to_sales_ttm": 3.42,
+    "ev_to_ebitda_ttm": 14.52,
+    "free_cash_flow_yield_pct": 1.42,
+    "dividend_yield_pct": 0.64
    },
    "margins_ttm": {
     "gross": 24.4,
@@ -1247,21 +1247,21 @@
    }
   },
   "VST": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 142.48,
-   "market_cap": 48356954112.0,
-   "enterprise_value": 69392954112.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 138.68,
+   "market_cap": 47067254784.0,
+   "enterprise_value": 68103254784.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
-    "pe_ttm": 19.25,
-    "pe_forward": 14.49,
-    "ps_ttm": 2.35,
-    "pb": 12.63,
-    "ev_to_sales_ttm": 3.37,
-    "ev_to_ebitda_ttm": 8.99,
-    "free_cash_flow_yield_pct": 5.39,
-    "dividend_yield_pct": 0.65
+    "pe_ttm": 18.74,
+    "pe_forward": 14.1,
+    "ps_ttm": 2.29,
+    "pb": 12.29,
+    "ev_to_sales_ttm": 3.31,
+    "ev_to_ebitda_ttm": 8.82,
+    "free_cash_flow_yield_pct": 5.54,
+    "dividend_yield_pct": 0.66
    },
    "margins_ttm": {
     "gross": 41.2,
@@ -1300,20 +1300,20 @@
    }
   },
   "COIN": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 93.3,
-   "market_cap": 24702429184.0,
-   "enterprise_value": 22377575184.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 94.46,
+   "market_cap": 25009553408.0,
+   "enterprise_value": 22684699408.0,
    "latest_quarter": "2026-09-30",
    "balance_date": "2026-09-30",
    "valuation": {
     "pe_ttm": null,
-    "pe_forward": 41.67,
-    "ps_ttm": 4.39,
-    "pb": 1.77,
-    "ev_to_sales_ttm": 3.97,
-    "ev_to_ebitda_ttm": 38.28,
-    "free_cash_flow_yield_pct": 15.59,
+    "pe_forward": 42.19,
+    "ps_ttm": 4.44,
+    "pb": 1.79,
+    "ev_to_sales_ttm": 4.03,
+    "ev_to_ebitda_ttm": 38.8,
+    "free_cash_flow_yield_pct": 15.4,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {
@@ -1353,20 +1353,20 @@
    }
   },
   "APLD": {
-   "as_of_vancouver": "2026-12-30 18:45",
-   "price": 10.94,
-   "market_cap": 3308115200.0,
-   "enterprise_value": 8858171200.0,
+   "as_of_vancouver": "2026-12-31 14:17",
+   "price": 10.71,
+   "market_cap": 3238566144.0,
+   "enterprise_value": 8788622144.0,
    "latest_quarter": "2026-08-31",
    "balance_date": "2026-08-31",
    "valuation": {
     "pe_ttm": null,
     "pe_forward": null,
-    "ps_ttm": 3.87,
-    "pb": 2.06,
-    "ev_to_sales_ttm": 10.37,
+    "ps_ttm": 3.79,
+    "pb": 2.02,
+    "ev_to_sales_ttm": 10.29,
     "ev_to_ebitda_ttm": null,
-    "free_cash_flow_yield_pct": -134.68,
+    "free_cash_flow_yield_pct": -137.57,
     "dividend_yield_pct": 0.0
    },
    "margins_ttm": {

@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-31 13:54",
+ "scored_at_vancouver": "2026-12-31 14:17",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.446,
+   "avg_score": 0.372,
    "label": "positive",
    "items": [
     {
@@ -38,16 +38,16 @@
     {
      "published": "2026-12-31T20:08:02Z",
      "source": "Motley Fool",
-     "title": "Rocket Lab's Biggest Business Isn't Rockets",
-     "score": 0.7,
-     "url": "https://www.fool.com/investing/2026/12/31/rocket-lab-s-biggest-business-isn-t-rockets/"
+     "title": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
+     "score": 0.67,
+     "url": "https://www.fool.com/investing/2026/12/31/my-top-3-dividend-stocks-to-buy-for-2027-and-hold-forever/"
     },
     {
      "published": "2026-12-31T20:08:02Z",
      "source": "Motley Fool",
-     "title": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
-     "score": 0.67,
-     "url": "https://www.fool.com/investing/2026/12/31/my-top-3-dividend-stocks-to-buy-for-2027-and-hold-forever/"
+     "title": "Rocket Lab's Biggest Business Isn't Rockets",
+     "score": 0.7,
+     "url": "https://www.fool.com/investing/2026/12/31/rocket-lab-s-biggest-business-isn-t-rockets/"
     },
     {
      "published": "2026-12-31T19:50:02Z",
@@ -73,15 +73,15 @@
     {
      "published": "2026-12-31T19:07:01Z",
      "source": "Motley Fool",
-     "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
-     "score": 0.637,
-     "url": "https://www.fool.com/investing/2026/12/31/palantir-stock-just-hit-a-record-high-here-s-the-big-software-stock-i-think-has-an-easier-2027-ahead/"
+     "title": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
+     "score": -0.104,
+     "url": "https://www.fool.com/investing/2026/12/31/the-stock-market-repeats-a-pattern-not-seen-in-27-years-history-says-this-could-come-next/"
     }
    ]
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": -0.008,
+   "avg_score": 0.124,
    "label": "mixed/neutral",
    "items": [
     {
@@ -127,6 +127,13 @@
      "url": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html"
     },
     {
+     "published": "2026-12-31T21:12:29Z",
+     "source": "Yahoo Finance Video",
+     "title": "Anthropic ends 2026 with a sell-off but remains the AI company to beat",
+     "score": 0.902,
+     "url": "https://finance.yahoo.com/video/anthropic-ends-2026-with-a-sell-off-but-remains-the-ai-company-to-beat-211229136.html"
+    },
+    {
      "published": "2026-12-31T20:20:56Z",
      "source": "TIKR",
      "title": "Musk: Grok Is \u201cExceeding All Publicly Released Frontier Models\u201d on Some Tests. Grok 5\u2019s Beta Must Prove It",
@@ -146,13 +153,6 @@
      "title": "Sector Update: Tech Stocks Fall Late Afternoon",
      "score": 0.0,
      "url": "https://finance.yahoo.com/technology/articles/sector-tech-stocks-fall-afternoon-194944330.html"
-    },
-    {
-     "published": "2026-12-31T19:42:31Z",
-     "source": "BeInCrypto",
-     "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
-     "score": -0.421,
-     "url": "https://beincrypto.com/anthropic-stock-claude-privacy-claims-sift/?utm_source=yahoo&utm_medium=syndication"
     }
    ]
   },
@@ -697,9 +697,16 @@
   },
   "TSLA": {
    "headlines": 10,
-   "avg_score": 0.267,
-   "label": "positive",
+   "avg_score": 0.116,
+   "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2026-12-30T15:32:34Z",
+     "source": "Yahoo Finance",
+     "title": "Tesla stock suffers second-worst annual decline of all time",
+     "score": -0.637,
+     "url": "https://finance.yahoo.com/technology/article/tesla-stock-suffers-second-worst-annual-decline-of-all-time-210422619.html"
+    },
     {
      "published": "2026-12-31T19:05:18Z",
      "source": "Yahoo Finance",
@@ -762,21 +769,21 @@
      "title": "Tesla\u2019s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
      "score": 0.875,
      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-global-ev-charging-181104800.html"
-    },
-    {
-     "published": "2026-12-31T18:07:16Z",
-     "source": "Insider Monkey",
-     "title": "Fund Highlights Nvidia\u2019s (NVDA) Unappreciated Free Cash Flow Growth Potential",
-     "score": 0.875,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html"
     }
    ]
   },
   "SPCX": {
    "headlines": 10,
-   "avg_score": 0.364,
+   "avg_score": 0.361,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-30T15:32:34Z",
+     "source": "Yahoo Finance",
+     "title": "Tesla stock suffers second-worst annual decline of all time",
+     "score": -0.637,
+     "url": "https://finance.yahoo.com/technology/article/tesla-stock-suffers-second-worst-annual-decline-of-all-time-210422619.html"
+    },
     {
      "published": "2026-12-31T20:20:56Z",
      "source": "TIKR",
@@ -839,13 +846,6 @@
      "title": "Big investing ideas for 2027 & inflation will be the biggest headache for the new year",
      "score": 0.758,
      "url": "https://finance.yahoo.com/video/big-investing-ideas-for-2027--inflation-will-be-the-biggest-headache-for-the-new-year-183849063.html"
-    },
-    {
-     "published": "2026-12-31T18:36:39Z",
-     "source": "TIKR",
-     "title": "Texas\u2019s Governor-Elect Vows to Block Data Center Permits. That\u2019s a Risk for SpaceX\u2019s $24 Billion Starbase Campus",
-     "score": -0.612,
-     "url": "https://www.tikr.com/blog/texass-governor-elect-vows-to-block-data-center-permits-thats-a-risk-for-spacexs-24-billion-starbase-campus?ref=yahoofinance&tlnk=yf-261231-662jm8wp"
     }
    ]
   },
@@ -1852,9 +1852,16 @@
   },
   "COIN": {
    "headlines": 10,
-   "avg_score": 0.107,
+   "avg_score": 0.147,
    "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2026-12-31T20:56:45Z",
+     "source": "24/7 Wall St.",
+     "title": "Claude Predicts How Much Bitcoin Could Gain in the Next Halving Cycle",
+     "score": 0.402,
+     "url": "https://247wallst.com/investing/cryptocurrency/2026/12/31/claude-predicts-how-much-bitcoin-could-gain-in-the-next-halving-cycle/"
+    },
     {
      "published": "2026-12-31T16:36:42Z",
      "source": "TIKR",
@@ -1917,13 +1924,6 @@
      "title": "Coinbase CEO Sees Bitcoin At $400,000 By 2030 \u2014 Now His Own Strategist Warns The Rally Could Take Years",
      "score": -0.382,
      "url": "https://stocktwits.com/news-articles/markets/equity/coinbase-ceo-sees-bitcoin-at-400-000-by-2030-now-his-own-strategist-warns-the-rally-could-take-years/cN3bRaZRaXH"
-    },
-    {
-     "published": "2026-12-31T01:10:26Z",
-     "source": "TIKR",
-     "title": "Robinhood Is Down 45% From Its September High. What Will It Take to Get Back to $125?",
-     "score": 0.0,
-     "url": "https://www.tikr.com/blog/robinhood-is-down-45-from-its-september-high-what-will-it-take-to-get-back-to-125?ref=yahoofinance&tlnk=yf-261231-w9vq752m"
     }
    ]
   },
