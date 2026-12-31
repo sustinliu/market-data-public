@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-31 13:41",
+ "scored_at_vancouver": "2026-12-31 13:54",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.35,
+   "avg_score": 0.446,
    "label": "positive",
    "items": [
     {
@@ -20,6 +20,13 @@
      "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
      "score": 0.077,
      "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html"
+    },
+    {
+     "published": "2026-12-31T20:44:02Z",
+     "source": "Motley Fool",
+     "title": "Prediction: A $10,000 Investment in Nvidia on the First Trading Day of 2027 Will Be Worth This Much by Year's End",
+     "score": 0.852,
+     "url": "https://www.fool.com/investing/2026/12/31/prediction-a-usd10-000-investment-in-nvidia-on-the-first-trading-day-of-2027-will-be-worth-this-much-by-year-s-end/"
     },
     {
      "published": "2026-12-31T20:12:28Z",
@@ -69,19 +76,12 @@
      "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
      "score": 0.637,
      "url": "https://www.fool.com/investing/2026/12/31/palantir-stock-just-hit-a-record-high-here-s-the-big-software-stock-i-think-has-an-easier-2027-ahead/"
-    },
-    {
-     "published": "2026-12-31T19:07:01Z",
-     "source": "Motley Fool",
-     "title": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
-     "score": -0.104,
-     "url": "https://www.fool.com/investing/2026/12/31/the-stock-market-repeats-a-pattern-not-seen-in-27-years-history-says-this-could-come-next/"
     }
    ]
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": -0.018,
+   "avg_score": -0.008,
    "label": "mixed/neutral",
    "items": [
     {
@@ -127,6 +127,13 @@
      "url": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html"
     },
     {
+     "published": "2026-12-31T20:20:56Z",
+     "source": "TIKR",
+     "title": "Musk: Grok Is \u201cExceeding All Publicly Released Frontier Models\u201d on Some Tests. Grok 5\u2019s Beta Must Prove It",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392"
+    },
+    {
      "published": "2026-12-31T20:12:28Z",
      "source": "Investing.com",
      "title": "Beyond Nvidia and Anthropic: 6 stocks to keep on your radar in 2027",
@@ -146,13 +153,6 @@
      "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
      "score": -0.421,
      "url": "https://beincrypto.com/anthropic-stock-claude-privacy-claims-sift/?utm_source=yahoo&utm_medium=syndication"
-    },
-    {
-     "published": "2026-12-31T19:03:00Z",
-     "source": "TheStreet",
-     "title": "Wall Street veteran warns Anthropic stock investors about Nvidia",
-     "score": -0.103,
-     "url": "https://www.thestreet.com/investing/stocks/wall-street-veteran-warns-anthropic-stock-investors-about-nvidia"
     }
    ]
   },
@@ -466,9 +466,23 @@
   },
   "AMD": {
    "headlines": 10,
-   "avg_score": 0.149,
+   "avg_score": 0.091,
    "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2026-12-31T20:44:02Z",
+     "source": "Motley Fool",
+     "title": "AMD vs. Intel: Here\u2019s the 1 I\u2019d Buy Heading Into 2027",
+     "score": -0.459,
+     "url": "https://www.fool.com/investing/2026/12/31/amd-vs-intel-here-s-the-1-i-d-buy-heading-into-2027/"
+    },
+    {
+     "published": "2026-12-31T20:37:15Z",
+     "source": "TIKR",
+     "title": "OpenAI\u2019s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+     "score": -0.153,
+     "url": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3"
+    },
     {
      "published": "2026-12-31T18:51:23Z",
      "source": "TIKR",
@@ -524,20 +538,6 @@
      "title": "Michael Burry Declares Broadcom a \u2018Natural Winner\u2019 Amid Nvidia Woes. What This Means for AVGO Stock.",
      "score": 0.361,
      "url": "https://www.barchart.com/story/news/9494126/michael-burry-declares-broadcom-a-natural-winner-amid-nvidia-woes-what-this-means-for-avgo-stock"
-    },
-    {
-     "published": "2026-12-31T14:10:00Z",
-     "source": "Zacks",
-     "title": "CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?",
-     "score": 0.103,
-     "url": "https://finance.yahoo.com/technology/articles/cbrs-hyperscaler-deals-lift-demand-141000657.html"
-    },
-    {
-     "published": "2026-12-31T14:05:46Z",
-     "source": "24/7 Wall St.",
-     "title": "\u2018AMD Venice Will Blow the Rest of the Market Out of the Water,\u2019 Says SemiAnalysis\u2019 Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand",
-     "score": -0.138,
-     "url": "https://247wallst.com/investing/2026/12/31/amd-venice-will-blow-the-rest-of-the-market-out-of-the-water-says-semianalysis-sagar-kumathe-amd-is-up-118-this-year-as-ai-agents-lift-cpu-demand/"
     }
    ]
   },
@@ -697,7 +697,7 @@
   },
   "TSLA": {
    "headlines": 10,
-   "avg_score": 0.281,
+   "avg_score": 0.267,
    "label": "positive",
    "items": [
     {
@@ -720,6 +720,20 @@
      "title": "Oil prices climb, copper prices surge, and more rate hikes could be in the Fed's future",
      "score": -0.527,
      "url": "https://finance.yahoo.com/video/oil-prices-climb-copper-prices-surge-and-more-rate-hikes-could-be-in-the-feds-future-144103788.html"
+    },
+    {
+     "published": "2026-12-31T20:26:08Z",
+     "source": "TIKR",
+     "title": "Tesla\u2019s Robotaxi Fleet Passes 20 Million Autonomous Miles. So When Do the Miles Show Up in Revenue?",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/teslas-robotaxi-fleet-passes-20-million-autonomous-miles-so-when-do-the-miles-show-up-in-revenue?ref=yahoofinance&tlnk=yf-261231-jhx96934"
+    },
+    {
+     "published": "2026-12-31T20:20:56Z",
+     "source": "TIKR",
+     "title": "Musk: Grok Is \u201cExceeding All Publicly Released Frontier Models\u201d on Some Tests. Grok 5\u2019s Beta Must Prove It",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392"
     },
     {
      "published": "2026-12-31T20:05:12Z",
@@ -755,28 +769,21 @@
      "title": "Fund Highlights Nvidia\u2019s (NVDA) Unappreciated Free Cash Flow Growth Potential",
      "score": 0.875,
      "url": "https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html"
-    },
-    {
-     "published": "2026-12-31T18:04:37Z",
-     "source": "24/7 Wall St.",
-     "title": "The Road Ahead for Uber Stock Looks More Interesting Than Ever",
-     "score": -0.736,
-     "url": "https://247wallst.com/investing/2026/12/31/the-road-ahead-for-uber-stock-looks-more-interesting-than-ever/"
-    },
-    {
-     "published": "2026-12-31T18:02:20Z",
-     "source": "Insider Monkey",
-     "title": "Meta Platforms\u2019 (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
-     "score": 0.878,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-ai-agent-180220372.html"
     }
    ]
   },
   "SPCX": {
    "headlines": 10,
-   "avg_score": 0.334,
+   "avg_score": 0.364,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-31T20:20:56Z",
+     "source": "TIKR",
+     "title": "Musk: Grok Is \u201cExceeding All Publicly Released Frontier Models\u201d on Some Tests. Grok 5\u2019s Beta Must Prove It",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/musk-grok-is-exceeding-all-publicly-released-frontier-models-on-some-tests-grok-5s-beta-must-prove-it?ref=yahoofinance&tlnk=yf-261231-cx8ff392"
+    },
     {
      "published": "2026-12-31T19:50:02Z",
      "source": "Motley Fool",
@@ -839,19 +846,12 @@
      "title": "Texas\u2019s Governor-Elect Vows to Block Data Center Permits. That\u2019s a Risk for SpaceX\u2019s $24 Billion Starbase Campus",
      "score": -0.612,
      "url": "https://www.tikr.com/blog/texass-governor-elect-vows-to-block-data-center-permits-thats-a-risk-for-spacexs-24-billion-starbase-campus?ref=yahoofinance&tlnk=yf-261231-662jm8wp"
-    },
-    {
-     "published": "2026-12-31T18:33:00Z",
-     "source": "TheStreet",
-     "title": "House Democrat has 3 blunt words for SpaceX and Anthropic",
-     "score": -0.296,
-     "url": "https://www.thestreet.com/technology/spacex-anthropic-3-blunt-words-house-democrat"
     }
    ]
   },
   "PLTR": {
    "headlines": 10,
-   "avg_score": 0.385,
+   "avg_score": 0.434,
    "label": "positive",
    "items": [
     {
@@ -867,6 +867,13 @@
      "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
      "score": -0.128,
      "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html"
+    },
+    {
+     "published": "2026-12-31T20:47:39Z",
+     "source": "Motley Fool",
+     "title": "Palantir Stock at a Record High: Strong Business, Steep Price",
+     "score": 0.67,
+     "url": "https://www.fool.com/investing/2026/12/31/palantir-stock-at-a-record-high-strong-business-steep-price/"
     },
     {
      "published": "2026-12-31T19:07:01Z",
@@ -916,13 +923,6 @@
      "title": "Buying Anthropic Now Is A Bet On 2026",
      "score": 0.166,
      "url": "https://www.trefis.com/stock/ant/articles/640682/buying-anthropic-now-is-a-bet-on-2026/2026-12-31"
-    },
-    {
-     "published": "2026-12-31T11:13:52Z",
-     "source": "GuruFocus.com",
-     "title": "Dan Ives Sees 17% Upside for Palantir Stock Heading Into 2027",
-     "score": 0.178,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/dan-ives-sees-17-upside-111352313.html"
     }
    ]
   },
@@ -1082,9 +1082,16 @@
   },
   "AVGO": {
    "headlines": 10,
-   "avg_score": 0.35,
+   "avg_score": 0.245,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-31T20:37:15Z",
+     "source": "TIKR",
+     "title": "OpenAI\u2019s Own Chips Just Got $15.7 Billion of Broadcom Financing. AMD Has a Big Problem",
+     "score": -0.153,
+     "url": "https://www.tikr.com/blog/openais-own-chips-just-got-15-7-billion-of-broadcom-financing-amd-has-a-big-problem?ref=yahoofinance&tlnk=yf-261231-rhrj9pm3"
+    },
     {
      "published": "2026-12-31T20:15:06Z",
      "source": "Trefis",
@@ -1147,13 +1154,6 @@
      "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
      "score": 0.494,
      "url": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html"
-    },
-    {
-     "published": "2026-12-31T14:58:48Z",
-     "source": "Yahoo Finance Video",
-     "title": "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
-     "score": 0.902,
-     "url": "https://finance.yahoo.com/video/amazon-is-outperforming-its-hyperscaler-rivals-3-things-to-watch-in-2027-145848266.html"
     }
    ]
   },
