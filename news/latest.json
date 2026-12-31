@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-31 14:17",
+ "scored_at_vancouver": "2026-12-31 14:25",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.372,
+   "avg_score": 0.25,
    "label": "positive",
    "items": [
     {
@@ -20,6 +20,20 @@
      "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
      "score": 0.077,
      "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html"
+    },
+    {
+     "published": "2026-12-31T21:07:14Z",
+     "source": "TIKR",
+     "title": "Opinion: \u201cThe Next Bailout\u201d Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
+     "score": 0.103,
+     "url": "https://www.tikr.com/blog/opinion-the-next-bailout-will-be-for-altman-huang-and-nadella-per-scott-galloway-nvidia-and-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261231-pg2xf73c"
+    },
+    {
+     "published": "2026-12-31T21:00:40Z",
+     "source": "BeInCrypto",
+     "title": "Nvidia Stock Ends Its Worst Year Since 2022 With a $95 Warning",
+     "score": -0.888,
+     "url": "https://beincrypto.com/nvidia-stock-worst-year-95-warning/?utm_source=yahoo&utm_medium=syndication"
     },
     {
      "published": "2026-12-31T20:44:02Z",
@@ -38,16 +52,16 @@
     {
      "published": "2026-12-31T20:08:02Z",
      "source": "Motley Fool",
-     "title": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
-     "score": 0.67,
-     "url": "https://www.fool.com/investing/2026/12/31/my-top-3-dividend-stocks-to-buy-for-2027-and-hold-forever/"
+     "title": "Rocket Lab's Biggest Business Isn't Rockets",
+     "score": 0.7,
+     "url": "https://www.fool.com/investing/2026/12/31/rocket-lab-s-biggest-business-isn-t-rockets/"
     },
     {
      "published": "2026-12-31T20:08:02Z",
      "source": "Motley Fool",
-     "title": "Rocket Lab's Biggest Business Isn't Rockets",
-     "score": 0.7,
-     "url": "https://www.fool.com/investing/2026/12/31/rocket-lab-s-biggest-business-isn-t-rockets/"
+     "title": "My Top 3 Dividend Stocks to Buy for 2027 and Hold Forever",
+     "score": 0.67,
+     "url": "https://www.fool.com/investing/2026/12/31/my-top-3-dividend-stocks-to-buy-for-2027-and-hold-forever/"
     },
     {
      "published": "2026-12-31T19:50:02Z",
@@ -62,20 +76,6 @@
      "title": "In 2026, geopolitics took a front seat for investors",
      "score": -0.572,
      "url": "https://finance.yahoo.com/markets/article/in-2026-geopolitics-took-a-front-seat-for-investors-193155610.html"
-    },
-    {
-     "published": "2026-12-31T19:30:08Z",
-     "source": "Benzinga",
-     "title": "Congresswoman Bought and Sold Millions in Stocks Since 2019 and She\u2019s Only Just Now Sharing What She Traded",
-     "score": 0.542,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/congresswoman-bought-sold-millions-stocks-193008474.html"
-    },
-    {
-     "published": "2026-12-31T19:07:01Z",
-     "source": "Motley Fool",
-     "title": "The Stock Market Repeats a Pattern Not Seen in 27 Years. History Says This Could Come Next.",
-     "score": -0.104,
-     "url": "https://www.fool.com/investing/2026/12/31/the-stock-market-repeats-a-pattern-not-seen-in-27-years-history-says-this-could-come-next/"
     }
    ]
   },
@@ -84,6 +84,13 @@
    "avg_score": 0.124,
    "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2026-12-31T21:12:29Z",
+     "source": "Yahoo Finance Video",
+     "title": "Anthropic ends 2026 with a sell-off but remains the AI company to beat",
+     "score": 0.902,
+     "url": "https://finance.yahoo.com/video/anthropic-ends-2026-with-a-sell-off-but-remains-the-ai-company-to-beat-211229136.html"
+    },
     {
      "published": "2026-12-31T18:34:12Z",
      "source": "Yahoo Finance Video",
@@ -125,13 +132,6 @@
      "title": "6 predictions for 2027: Volatility, Fed woes, OpenAI booming, and more",
      "score": -0.44,
      "url": "https://finance.yahoo.com/technology/article/6-predictions-for-2027-volatility-fed-woes-openai-booming-and-more-110000659.html"
-    },
-    {
-     "published": "2026-12-31T21:12:29Z",
-     "source": "Yahoo Finance Video",
-     "title": "Anthropic ends 2026 with a sell-off but remains the AI company to beat",
-     "score": 0.902,
-     "url": "https://finance.yahoo.com/video/anthropic-ends-2026-with-a-sell-off-but-remains-the-ai-company-to-beat-211229136.html"
     },
     {
      "published": "2026-12-31T20:20:56Z",
@@ -1082,9 +1082,16 @@
   },
   "AVGO": {
    "headlines": 10,
-   "avg_score": 0.245,
+   "avg_score": 0.198,
    "label": "positive",
    "items": [
+    {
+     "published": "2026-12-31T21:08:35Z",
+     "source": "Simply Wall St.",
+     "title": "Why Credo Technology Group Holding (CRDO) Is Getting Attention Today",
+     "score": 0.026,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/why-credo-technology-group-holding-210835166.html"
+    },
     {
      "published": "2026-12-31T20:37:15Z",
      "source": "TIKR",
@@ -1147,13 +1154,6 @@
      "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI\u2019s Jalape\u00f1o Chips. Cerebras Is the Real Loser",
      "score": 0.296,
      "url": "https://www.tikr.com/blog/broadcom-reportedly-agrees-to-lend-oracle-up-to-15-7-billion-for-openais-jalapeno-chips-cerebras-is-the-real-loser?ref=yahoofinance&tlnk=yf-261231-fc9h37fx"
-    },
-    {
-     "published": "2026-12-31T15:05:21Z",
-     "source": "Yahoo Finance Video",
-     "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-     "score": 0.494,
-     "url": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html"
     }
    ]
   },
