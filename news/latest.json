@@ -1,10 +1,10 @@
 {
- "scored_at_vancouver": "2026-12-30 18:45",
+ "scored_at_vancouver": "2026-12-30 18:51",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.066,
+   "avg_score": 0.145,
    "label": "mixed/neutral",
    "items": [
     {
@@ -43,6 +43,13 @@
      "url": "https://finance.yahoo.com/technology/article/broadcom-not-nvidia-is-financing-oracles-157-billion-ai-chip-deal-report-125958447.html"
     },
     {
+     "published": "2026-12-31T01:46:28Z",
+     "source": "Motley Fool",
+     "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
+     "score": 0.784,
+     "url": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/"
+    },
+    {
      "published": "2026-12-31T01:37:00Z",
      "source": "TheStreet",
      "title": "Nvidia-linked stock hits 52-week high despite declining revenue",
@@ -69,19 +76,12 @@
      "title": "Jim Cramer Has Been Picking Stocks for Decades but Says Your First $10,000 Belongs in an Index Fund",
      "score": -0.572,
      "url": "https://247wallst.com/investing/2026/12/30/jim-cramer-has-been-picking-stocks-for-decades-but-says-your-first-10000-belongs-in-an-index-fund/"
-    },
-    {
-     "published": "2026-12-31T00:06:30Z",
-     "source": "Motley Fool",
-     "title": "Why Cisco Stock Bumped Higher Today",
-     "score": 0.0,
-     "url": "https://www.fool.com/investing/2026/12/30/why-cisco-stock-bumped-higher-today/"
     }
    ]
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": 0.195,
+   "avg_score": 0.274,
    "label": "positive",
    "items": [
     {
@@ -120,6 +120,13 @@
      "url": "https://finance.yahoo.com/video/anonymous-proof-claims-part-maths-120000859.html"
     },
     {
+     "published": "2026-12-31T01:46:28Z",
+     "source": "Motley Fool",
+     "title": "Why Akamai Technologies Stock Was a Winner on Wednesday",
+     "score": 0.784,
+     "url": "https://www.fool.com/investing/2026/12/30/why-akamai-technologies-stock-was-a-winner-on-wednesday/"
+    },
+    {
      "published": "2026-12-31T00:31:46Z",
      "source": "TIKR",
      "title": "Aggressive: Hold AI Labs Liable \u201cfor the Rules They Are Already Breaking,\u201d Demands Bill Gurley. Anthropic Is First Up",
@@ -146,13 +153,6 @@
      "title": "Wall Street Just Had Its Biggest IPO Year Ever. But Two Companies Are Masking a 38% Collapse In Listings.",
      "score": -0.296,
      "url": "https://www.ibtimes.com/spacex-anthropic-drive-record-us-ipo-fundraising-3811430"
-    },
-    {
-     "published": "2026-12-30T22:05:00Z",
-     "source": "Yahoo Finance Video",
-     "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
-     "score": 0.0,
-     "url": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html"
     }
    ]
   },
