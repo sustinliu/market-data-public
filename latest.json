@@ -1,16 +1,17 @@
 {
- "pulled_at_utc": "2027-01-01T01:54:51+00:00",
- "pulled_at_vancouver": "2026-12-31 18:54",
+ "pulled_at_utc": "2027-01-01T07:40:23+00:00",
+ "pulled_at_vancouver": "2027-01-01 00:40",
  "market": {
-  "session_today": true,
+  "session_today": false,
   "open_now": false,
   "next_session": "2027-01-04",
-  "next_session_half_day": false
+  "next_session_half_day": false,
+  "closed_today": "New Year's Day"
  },
  "quotes": {
   "NVDA": {
    "last": 134.85,
-   "prev_close": 136.67,
+   "prev_close": 134.85,
    "open": 135.455,
    "high": 136.64,
    "low": 133.91,
@@ -29,7 +30,7 @@
   },
   "ANT": {
    "last": 144.7,
-   "prev_close": 153.37,
+   "prev_close": 144.7,
    "open": 152.84,
    "high": 152.84,
    "low": 141.97,
@@ -48,7 +49,7 @@
   },
   "NBIS": {
    "last": 85.94,
-   "prev_close": 88.2,
+   "prev_close": 85.94,
    "open": 87.93,
    "high": 89.2699,
    "low": 84.9,
@@ -67,7 +68,7 @@
   },
   "IREN": {
    "last": 12.63,
-   "prev_close": 13.04,
+   "prev_close": 12.63,
    "open": 12.965,
    "high": 13.32,
    "low": 12.36,
@@ -86,7 +87,7 @@
   },
   "BE": {
    "last": 205.54,
-   "prev_close": 210.36,
+   "prev_close": 205.54,
    "open": 207.765,
    "high": 210.97,
    "low": 202.0,
@@ -105,7 +106,7 @@
   },
   "EOSE": {
    "last": 1.6,
-   "prev_close": 1.67,
+   "prev_close": 1.6,
    "open": 1.64,
    "high": 1.67,
    "low": 1.5202,
@@ -124,7 +125,7 @@
   },
   "AMD": {
    "last": 466.37,
-   "prev_close": 473.05,
+   "prev_close": 466.37,
    "open": 468.5,
    "high": 473.74,
    "low": 459.0701,
@@ -143,7 +144,7 @@
   },
   "MU": {
    "last": 680.03,
-   "prev_close": 698.22,
+   "prev_close": 680.03,
    "open": 685.575,
    "high": 698.0,
    "low": 674.7,
@@ -162,7 +163,7 @@
   },
   "SNDK": {
    "last": 83.77,
-   "prev_close": 85.55,
+   "prev_close": 83.77,
    "open": 85.025,
    "high": 86.57,
    "low": 82.93,
@@ -181,7 +182,7 @@
   },
   "TSLA": {
    "last": 389.99,
-   "prev_close": 387.54,
+   "prev_close": 389.99,
    "open": 387.36,
    "high": 393.1855,
    "low": 383.6,
@@ -200,7 +201,7 @@
   },
   "SPCX": {
    "last": 152.34,
-   "prev_close": 151.0,
+   "prev_close": 152.34,
    "open": 151.79,
    "high": 153.04,
    "low": 148.585,
@@ -219,7 +220,7 @@
   },
   "PLTR": {
    "last": 210.54,
-   "prev_close": 212.92,
+   "prev_close": 210.54,
    "open": 214.295,
    "high": 215.2,
    "low": 207.15,
@@ -238,7 +239,7 @@
   },
   "CRWV": {
    "last": 51.57,
-   "prev_close": 53.82,
+   "prev_close": 51.57,
    "open": 53.15,
    "high": 53.9412,
    "low": 50.9501,
@@ -257,7 +258,7 @@
   },
   "MSTR": {
    "last": 64.1,
-   "prev_close": 62.42,
+   "prev_close": 64.1,
    "open": 66.242,
    "high": 67.67,
    "low": 63.02,
@@ -276,7 +277,7 @@
   },
   "AVGO": {
    "last": 386.85,
-   "prev_close": 393.69,
+   "prev_close": 386.85,
    "open": 390.652,
    "high": 391.845,
    "low": 385.26,
@@ -295,7 +296,7 @@
   },
   "TSM": {
    "last": 339.09,
-   "prev_close": 341.38,
+   "prev_close": 339.09,
    "open": 341.83,
    "high": 343.0312,
    "low": 336.69,
@@ -314,7 +315,7 @@
   },
   "MRVL": {
    "last": 155.54,
-   "prev_close": 157.96,
+   "prev_close": 155.54,
    "open": 157.05,
    "high": 158.4499,
    "low": 153.62,
@@ -333,7 +334,7 @@
   },
   "SKHY": {
    "last": 115.24,
-   "prev_close": 116.08,
+   "prev_close": 115.24,
    "open": 115.84,
    "high": 116.75,
    "low": 114.05,
@@ -352,7 +353,7 @@
   },
   "ORCL": {
    "last": 111.04,
-   "prev_close": 113.42,
+   "prev_close": 111.04,
    "open": 112.87,
    "high": 113.76,
    "low": 109.501,
@@ -371,7 +372,7 @@
   },
   "LITE": {
    "last": 605.44,
-   "prev_close": 620.41,
+   "prev_close": 605.44,
    "open": 614.69,
    "high": 621.22,
    "low": 600.3,
@@ -390,7 +391,7 @@
   },
   "COHR": {
    "last": 239.46,
-   "prev_close": 244.52,
+   "prev_close": 239.46,
    "open": 244.37,
    "high": 246.6246,
    "low": 237.5188,
@@ -409,7 +410,7 @@
   },
   "GEV": {
    "last": 796.68,
-   "prev_close": 807.05,
+   "prev_close": 796.68,
    "open": 802.16,
    "high": 805.5,
    "low": 787.75,
@@ -428,7 +429,7 @@
   },
   "CEG": {
    "last": 267.2,
-   "prev_close": 270.99,
+   "prev_close": 267.2,
    "open": 270.41,
    "high": 271.6,
    "low": 266.21,
@@ -447,7 +448,7 @@
   },
   "VST": {
    "last": 138.68,
-   "prev_close": 142.48,
+   "prev_close": 138.68,
    "open": 141.85,
    "high": 142.56,
    "low": 138.195,
@@ -466,7 +467,7 @@
   },
   "COIN": {
    "last": 94.46,
-   "prev_close": 93.3,
+   "prev_close": 94.46,
    "open": 96.5,
    "high": 98.713,
    "low": 93.32,
@@ -485,7 +486,7 @@
   },
   "APLD": {
    "last": 10.71,
-   "prev_close": 10.94,
+   "prev_close": 10.71,
    "open": 10.88,
    "high": 11.19,
    "low": 10.465,
@@ -504,7 +505,7 @@
   },
   "NVDL": {
    "last": 10.22,
-   "prev_close": 10.51,
+   "prev_close": 10.22,
    "open": 10.325,
    "high": 10.51,
    "low": 10.0967,
@@ -525,7 +526,7 @@
   },
   "NVD": {
    "last": 4.54,
-   "prev_close": 4.4,
+   "prev_close": 4.54,
    "open": 4.49,
    "high": 4.585,
    "low": 4.41,
@@ -546,7 +547,7 @@
   },
   "ANTC": {
    "last": 47.28,
-   "prev_close": 53.47,
+   "prev_close": 47.28,
    "open": 52.8,
    "high": 52.8,
    "low": 45.495,
@@ -563,7 +564,7 @@
   },
   "ANUU": {
    "last": 35.51,
-   "prev_close": 40.11,
+   "prev_close": 35.51,
    "open": 40.17,
    "high": 39.895,
    "low": 34.1924,
@@ -582,7 +583,7 @@
   },
   "ANDD": {
    "last": 4.015,
-   "prev_close": 3.62,
+   "prev_close": 4.02,
    "open": 3.64,
    "high": 4.15,
    "low": 3.63,
@@ -601,7 +602,7 @@
   },
   "NBIL": {
    "last": 2.16,
-   "prev_close": 2.28,
+   "prev_close": 2.16,
    "open": 2.24,
    "high": 2.325,
    "low": 2.1,
@@ -622,7 +623,7 @@
   },
   "NBIZ": {
    "last": 43.15,
-   "prev_close": 41.25,
+   "prev_close": 43.15,
    "open": 41.68,
    "high": 44.2499,
    "low": 40.22,
@@ -641,7 +642,7 @@
   },
   "IRE": {
    "last": 15.08,
-   "prev_close": 16.14,
+   "prev_close": 15.08,
    "open": 15.85,
    "high": 16.6799,
    "low": 14.4014,
@@ -660,7 +661,7 @@
   },
   "IREZ": {
    "last": 24.54,
-   "prev_close": 23.15,
+   "prev_close": 24.54,
    "open": 23.55,
    "high": 25.61,
    "low": 22.3468,
@@ -679,7 +680,7 @@
   },
   "BEX": {
    "last": 13.33,
-   "prev_close": 14.02,
+   "prev_close": 13.33,
    "open": 13.72,
    "high": 14.0842,
    "low": 12.88,
@@ -698,7 +699,7 @@
   },
   "BEZ": {
    "last": 3.02,
-   "prev_close": 2.89,
+   "prev_close": 3.02,
    "open": 2.95,
    "high": 3.12,
    "low": 2.87,
@@ -717,7 +718,7 @@
   },
   "EOSU": {
    "last": 0.7245,
-   "prev_close": 0.792,
+   "prev_close": 0.725,
    "open": 0.75,
    "high": 0.7544,
    "low": 0.6608,
@@ -736,7 +737,7 @@
   },
   "AMDL": {
    "last": 34.41,
-   "prev_close": 35.44,
+   "prev_close": 34.41,
    "open": 34.82,
    "high": 35.54,
    "low": 33.3814,
@@ -757,7 +758,7 @@
   },
   "DAMD": {
    "last": 7.87,
-   "prev_close": 7.67,
+   "prev_close": 7.87,
    "open": 7.74,
    "high": 8.09,
    "low": 7.63,
@@ -776,7 +777,7 @@
   },
   "MUU": {
    "last": 10.58,
-   "prev_close": 11.2,
+   "prev_close": 10.58,
    "open": 10.79,
    "high": 11.17,
    "low": 10.435,
@@ -797,7 +798,7 @@
   },
   "MUD": {
    "last": 11.42,
-   "prev_close": 11.14,
+   "prev_close": 11.42,
    "open": 11.32,
    "high": 11.52,
    "low": 11.155,
@@ -817,7 +818,7 @@
   },
   "SNXX": {
    "last": 13.595,
-   "prev_close": 14.2,
+   "prev_close": 13.595,
    "open": 14.03,
    "high": 14.53,
    "low": 13.335,
@@ -836,7 +837,7 @@
   },
   "SNDQ": {
    "last": 27.78,
-   "prev_close": 26.64,
+   "prev_close": 27.78,
    "open": 27.07,
    "high": 28.3542,
    "low": 26.1,
@@ -855,7 +856,7 @@
   },
   "TSLL": {
    "last": 9.64,
-   "prev_close": 9.53,
+   "prev_close": 9.64,
    "open": 9.495,
    "high": 9.815,
    "low": 9.34,
@@ -875,7 +876,7 @@
   },
   "TSLQ": {
    "last": 11.23,
-   "prev_close": 11.35,
+   "prev_close": 11.23,
    "open": 11.4,
    "high": 11.59,
    "low": 11.04,
@@ -895,7 +896,7 @@
   },
   "SPCH": {
    "last": 8.92,
-   "prev_close": 8.77,
+   "prev_close": 8.92,
    "open": 8.85,
    "high": 9.015,
    "low": 8.505,
@@ -914,7 +915,7 @@
   },
   "SSPC": {
    "last": 6.63,
-   "prev_close": 6.74,
+   "prev_close": 6.63,
    "open": 6.68,
    "high": 6.95,
    "low": 6.5645,
@@ -933,7 +934,7 @@
   },
   "PLTU": {
    "last": 63.82,
-   "prev_close": 65.39,
+   "prev_close": 63.82,
    "open": 66.32,
    "high": 66.65,
    "low": 61.892,
@@ -954,7 +955,7 @@
   },
   "PLTZ": {
    "last": 4.87,
-   "prev_close": 4.77,
+   "prev_close": 4.87,
    "open": 4.7,
    "high": 5.02,
    "low": 4.67,
@@ -975,7 +976,7 @@
   },
   "CWVX": {
    "last": 28.13,
-   "prev_close": 30.84,
+   "prev_close": 28.13,
    "open": 30.01,
    "high": 30.615,
    "low": 27.45,
@@ -994,7 +995,7 @@
   },
   "CORD": {
    "last": 2.4,
-   "prev_close": 2.215,
+   "prev_close": 2.4,
    "open": 2.28,
    "high": 2.455,
    "low": 2.21,
@@ -1013,7 +1014,7 @@
   },
   "MSTU": {
    "last": 5.285,
-   "prev_close": 5.04,
+   "prev_close": 5.285,
    "open": 5.65,
    "high": 5.87,
    "low": 5.12,
@@ -1032,7 +1033,7 @@
   },
   "MSTZ": {
    "last": 8.88,
-   "prev_close": 9.35,
+   "prev_close": 8.88,
    "open": 8.24,
    "high": 9.1877,
    "low": 7.81,
@@ -1051,7 +1052,7 @@
   },
   "SPY": {
    "last": 723.41,
-   "prev_close": 729.61,
+   "prev_close": 723.41,
    "open": 728.3,
    "high": 729.1799,
    "low": 718.71,
@@ -1070,7 +1071,7 @@
   },
   "QQQ": {
    "last": 662.52,
-   "prev_close": 669.63,
+   "prev_close": 662.52,
    "open": 668.35,
    "high": 669.5299,
    "low": 656.97,
@@ -1089,7 +1090,7 @@
   },
   "SMH": {
    "last": 431.04,
-   "prev_close": 437.14,
+   "prev_close": 431.04,
    "open": 435.23,
    "high": 437.6,
    "low": 427.43,
@@ -1108,7 +1109,7 @@
   },
   "^GSPC": {
    "last": 7265.61,
-   "prev_close": 7331.4399,
+   "prev_close": 7265.6099,
    "open": 7314.37,
    "high": 7322.6,
    "low": 7217.92,
@@ -1124,7 +1125,7 @@
   },
   "^NDX": {
    "last": 27264.361,
-   "prev_close": 27555.1797,
+   "prev_close": 27264.3594,
    "open": 27521.291,
    "high": 27536.717,
    "low": 27027.938,
@@ -1140,7 +1141,7 @@
   },
   "^IXIC": {
    "last": 24493.168,
-   "prev_close": 24729.8203,
+   "prev_close": 24493.1699,
    "open": 24691.879,
    "high": 24704.324,
    "low": 24283.197,
@@ -1155,29 +1156,29 @@
    "name": "Nasdaq Composite"
   },
   "EURUSD=X": {
-   "last": 1.054,
+   "last": 1.0552,
    "prev_close": 1.0597,
-   "open": 1.0602,
-   "high": 1.0612,
-   "low": 1.0537,
+   "open": 1.0552,
+   "high": 1.0552,
+   "low": 1.0552,
    "source": "yahoo",
-   "last_time_utc": "2026-12-31T22:29:44+00:00",
+   "last_time_utc": "2027-01-01T04:29:45+00:00",
    "bid": 1.0704,
    "ask": 1.0699,
-   "regularMarketPrice": 1.054,
+   "regularMarketPrice": 1.0552,
    "check_source": "cnbc",
    "check_last": 1.054,
-   "sources_gap_pct": 0.0,
+   "sources_gap_pct": 0.11,
    "name": "Euro / US dollar"
   },
   "USDCAD=X": {
    "last": 1.4464,
    "prev_close": 1.4424,
    "open": 1.4464,
-   "high": 1.4464,
+   "high": 1.4466,
    "low": 1.4462,
    "source": "yahoo",
-   "last_time_utc": "2027-01-01T01:41:16+00:00",
+   "last_time_utc": "2027-01-01T07:02:29+00:00",
    "bid": 1.434,
    "ask": 1.4345,
    "regularMarketPrice": 1.4464,
@@ -1187,24 +1188,23 @@
    "name": "US dollar / Canadian dollar"
   },
   "USDJPY=X": {
-   "last": 162.75,
+   "last": 162.55,
    "prev_close": 162.427,
-   "open": 162.38,
-   "high": 162.989,
-   "low": 162.211,
+   "open": 162.864,
+   "high": 162.864,
+   "low": 162.55,
    "source": "yahoo",
-   "last_time_utc": "2026-12-31T22:02:11+00:00",
+   "last_time_utc": "2027-01-01T07:41:01+00:00",
    "bid": 161.8,
    "ask": 161.995,
-   "regularMarketPrice": 162.75,
+   "regularMarketPrice": 162.55,
    "check_source": "cnbc",
    "check_last": 162.97,
-   "sources_gap_pct": 0.13,
    "name": "US dollar / yen"
   },
   "DX-Y.NYB": {
    "last": 107.447,
-   "prev_close": 107.0,
+   "prev_close": 107.44,
    "open": 106.951,
    "high": 107.506,
    "low": 106.71,
@@ -1219,31 +1219,31 @@
    "name": "US dollar index"
   },
   "BTC-USD": {
-   "last": 49110.75,
-   "prev_close": 49938.2031,
+   "last": 49283.27,
+   "prev_close": 49323.1875,
    "open": 49322.438,
    "high": 49405.066,
-   "low": 49080.523,
+   "low": 49060.934,
    "source": "yahoo",
-   "last_time_utc": "2027-01-01T01:55:29+00:00",
-   "regularMarketPrice": 49110.75,
+   "last_time_utc": "2027-01-01T07:41:02+00:00",
+   "regularMarketPrice": 49283.27,
    "check_source": "cnbc",
-   "check_last": 49110.75,
+   "check_last": 49282.5,
    "sources_gap_pct": 0.0,
    "name": "Bitcoin"
   },
   "ETH-USD": {
-   "last": 1586.14,
-   "prev_close": 1594.5569,
+   "last": 1595.5,
+   "prev_close": 1597.6094,
    "open": 1597.6152,
-   "high": 1601.7073,
+   "high": 1602.3307,
    "low": 1584.8401,
    "source": "yahoo",
-   "last_time_utc": "2027-01-01T01:55:33+00:00",
-   "regularMarketPrice": 1586.14,
+   "last_time_utc": "2027-01-01T07:41:05+00:00",
+   "regularMarketPrice": 1595.5,
    "check_source": "cnbc",
-   "check_last": 1586.42,
-   "sources_gap_pct": 0.02,
+   "check_last": 1595.5,
+   "sources_gap_pct": 0.0,
    "name": "Ether"
   },
   "CL=F": {
@@ -1290,10 +1290,10 @@
   },
   "^TNX": {
    "last": 5.2,
-   "prev_close": 5.056,
-   "open": 5.134,
-   "high": 5.21,
-   "low": 5.134,
+   "prev_close": 5.2,
+   "open": 0.0,
+   "high": 0.0,
+   "low": 0.0,
    "source": "yahoo",
    "last_time_utc": "2026-12-31T19:59:54+00:00",
    "bid": 0.0,
@@ -1306,10 +1306,10 @@
   },
   "^VIX": {
    "last": 17.69,
-   "prev_close": 16.82,
-   "open": 17.62,
-   "high": 19.47,
-   "low": 17.36,
+   "prev_close": 17.69,
+   "open": 0.0,
+   "high": 0.0,
+   "low": 0.0,
    "source": "yahoo",
    "last_time_utc": "2026-12-31T21:15:01+00:00",
    "bid": 0.0,
