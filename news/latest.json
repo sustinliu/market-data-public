@@ -1,5 +1,5 @@
 {
- "scored_at_vancouver": "2027-01-01 14:18",
+ "scored_at_vancouver": "2027-01-01 14:39",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
@@ -31,16 +31,16 @@
     {
      "published": "2027-01-01T19:05:01Z",
      "source": "Motley Fool",
-     "title": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
-     "score": 0.202,
-     "url": "https://www.fool.com/investing/2027/01/01/how-to-invest-in-rare-earths-in-2027-3-stocks-to-know/"
+     "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
+     "score": 0.511,
+     "url": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/"
     },
     {
      "published": "2027-01-01T19:05:01Z",
      "source": "Motley Fool",
-     "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
-     "score": 0.511,
-     "url": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/"
+     "title": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
+     "score": 0.202,
+     "url": "https://www.fool.com/investing/2027/01/01/how-to-invest-in-rare-earths-in-2027-3-stocks-to-know/"
     },
     {
      "published": "2027-01-01T19:00:08Z",
@@ -81,7 +81,7 @@
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": 0.329,
+   "avg_score": 0.386,
    "label": "positive",
    "items": [
     {
@@ -97,6 +97,13 @@
      "title": "8 bold AI predictions for 2027",
      "score": 0.226,
      "url": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html"
+    },
+    {
+     "published": "2027-01-01T21:07:22Z",
+     "source": "Simply Wall St.",
+     "title": "What Is Anthropic (ANT) Signaling By Slowing AI Development For Security?",
+     "score": 0.361,
+     "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ant-signaling-slowing-ai-210722986.html"
     },
     {
      "published": "2027-01-01T20:41:27Z",
@@ -146,13 +153,6 @@
      "title": "Nvidia Or Anthropic? Being Right Can Still Cost You",
      "score": 0.572,
      "url": "https://www.trefis.com/stock/nvda/articles/638798/nvidia-or-anthropic-being-right-can-still-cost-you/2027-01-01"
-    },
-    {
-     "published": "2027-01-01T13:18:56Z",
-     "source": "24/7 Wall St.",
-     "title": "SpaceX Is Selling Grok 5 at Half Price to Chase Claude and GPT",
-     "score": -0.204,
-     "url": "https://247wallst.com/investing/2027/01/01/spacex-is-selling-grok-5-at-half-price-to-chase-claude-and-gpt/"
     }
    ]
   },
