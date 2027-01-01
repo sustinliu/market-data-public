@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-30 18:45",
+ "pulled_at_vancouver": "2026-12-31 18:56",
  "source": "Yahoo (yfinance); holidays from NYSE",
  "notes": "Dates move. `date_is_estimate` true means the company has not confirmed the date. Revenue estimates for TSM and SKHY are in their home currency.",
  "earnings": [
@@ -25,15 +25,15 @@
    "date_is_estimate": true,
    "time": "after the close",
    "eps_estimate": 0.5039,
-   "revenue_estimate": 29135453040.0
+   "revenue_estimate": 29134046370.0
   },
   {
    "symbol": "SKHY",
    "date": "2027-01-27",
    "date_is_estimate": true,
    "time": "after the close",
-   "eps_estimate": 8.9363,
-   "revenue_estimate": 129819057060000.0
+   "eps_estimate": 8.8641,
+   "revenue_estimate": 129698451740000.0
   },
   {
    "symbol": "GEV",
@@ -42,6 +42,14 @@
    "time": "before the open",
    "eps_estimate": 7.018,
    "revenue_estimate": 14030985080.0
+  },
+  {
+   "symbol": "SNDK",
+   "date": "2027-01-28",
+   "date_is_estimate": false,
+   "time": "after the close",
+   "eps_estimate": 7.1233,
+   "revenue_estimate": 12468370610.0
   },
   {
    "symbol": "PLTR",
@@ -56,8 +64,8 @@
    "date": "2027-02-02",
    "date_is_estimate": true,
    "time": "after the close",
-   "eps_estimate": 2.9376,
-   "revenue_estimate": 17056738549.0
+   "eps_estimate": 2.9365,
+   "revenue_estimate": 17054088220.0
   },
   {
    "symbol": "LITE",
@@ -106,14 +114,6 @@
    "time": "after the close",
    "eps_estimate": 0.3616,
    "revenue_estimate": 22784265020.0
-  },
-  {
-   "symbol": "SNDK",
-   "date": "2027-02-10",
-   "date_is_estimate": true,
-   "time": "after the close",
-   "eps_estimate": 7.1233,
-   "revenue_estimate": 12468370610.0
   },
   {
    "symbol": "NBIS",
@@ -177,7 +177,7 @@
    "date_is_estimate": false,
    "time": "after the close",
    "eps_estimate": 3.8282,
-   "revenue_estimate": 38800472370.0
+   "revenue_estimate": 38801644780.0
   },
   {
    "symbol": "MRVL",
@@ -246,28 +246,6 @@
  ],
  "splits": [],
  "ipos": [
-  {
-   "date": "2026-12-30",
-   "symbol": "NTEN",
-   "company": null,
-   "exchange": null,
-   "status": "Expected",
-   "price": null,
-   "price_from": null,
-   "price_to": null,
-   "shares": null
-  },
-  {
-   "date": "2026-12-30",
-   "symbol": "TBFB",
-   "company": "ETF Series Solutions",
-   "exchange": null,
-   "status": "Expected",
-   "price": null,
-   "price_from": null,
-   "price_to": null,
-   "shares": null
-  },
   {
    "date": "2026-12-31",
    "symbol": "ALPI",

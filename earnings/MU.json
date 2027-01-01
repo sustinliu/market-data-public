@@ -1,7 +1,7 @@
 {
  "symbol": "MU",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-30 18:45",
+ "pulled_at_vancouver": "2026-12-31 18:56",
  "dates": [
   {
    "Earnings Date": "2027-03-24T20:00:00.000Z",
@@ -112,12 +112,12 @@
   },
   {
    "period": "+1y",
-   "avg": 207.57639,
+   "avg": 208.03116,
    "low": 128.49,
    "high": 318.18,
    "yearAgoEps": 180.21565,
-   "numberOfAnalysts": 38,
-   "growth": 0.1518,
+   "numberOfAnalysts": 37,
+   "growth": 0.1543,
    "currency": "USD",
    "methodology": "normalized"
   }
@@ -155,12 +155,12 @@
   },
   {
    "period": "+1y",
-   "avg": 317398650010,
+   "avg": 317947455830,
    "low": 220091000000,
    "high": 392900000000,
-   "numberOfAnalysts": 44,
+   "numberOfAnalysts": 43,
    "yearAgoRevenue": 278106772830,
-   "growth": 0.14130001,
+   "growth": 0.1433,
    "currency": "USD"
   }
  ],
@@ -169,9 +169,9 @@
    "period": "0q",
    "current": 43.59166,
    "7daysAgo": 43.59166,
-   "30daysAgo": 42.05653,
+   "30daysAgo": 42.02439,
    "60daysAgo": 42.24979,
-   "90daysAgo": 39.04443,
+   "90daysAgo": 42.13514,
    "currency": "USD",
    "methodology": "normalized"
   },
@@ -179,9 +179,9 @@
    "period": "+1q",
    "current": 47.03161,
    "7daysAgo": 47.03161,
-   "30daysAgo": 45.60098,
+   "30daysAgo": 45.50134,
    "60daysAgo": 46.00048,
-   "90daysAgo": 42.0348,
+   "90daysAgo": 45.84371,
    "currency": "USD",
    "methodology": "normalized"
   },
@@ -189,19 +189,19 @@
    "period": "0y",
    "current": 180.21565,
    "7daysAgo": 180.21565,
-   "30daysAgo": 175.08318,
+   "30daysAgo": 174.83574,
    "60daysAgo": 175.4103,
-   "90daysAgo": 162.09982,
+   "90daysAgo": 175.23227,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1y",
-   "current": 207.57639,
+   "current": 208.03116,
    "7daysAgo": 205.7411,
-   "30daysAgo": 204.98972,
+   "30daysAgo": 203.99416,
    "60daysAgo": 207.76048,
-   "90daysAgo": 181.98302,
+   "90daysAgo": 205.54404,
    "currency": "USD",
    "methodology": "normalized"
   }

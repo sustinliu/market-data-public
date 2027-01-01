@@ -1,10 +1,10 @@
 {
  "symbol": "SNDK",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-30 18:45",
+ "pulled_at_vancouver": "2026-12-31 18:56",
  "dates": [
   {
-   "Earnings Date": "2027-02-10T21:00:00.000Z",
+   "Earnings Date": "2027-01-28T21:00:00.000Z",
    "EPS Estimate": 7.12,
    "Reported EPS": null,
    "Surprise(%)": null
@@ -218,9 +218,9 @@
  ],
  "calendar": {
   "Earnings Date": [
-   "2027-02-10"
+   "2027-01-28"
   ],
-  "Is Earnings Date Estimate": true,
+  "Is Earnings Date Estimate": false,
   "Earnings High": 7.51,
   "Earnings Low": 7.0,
   "Earnings Average": 7.1233,

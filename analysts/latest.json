@@ -1,16 +1,16 @@
 {
- "pulled_at_vancouver": "2026-12-30 18:45",
+ "pulled_at_vancouver": "2026-12-31 18:56",
  "source": "Yahoo (yfinance)",
  "notes": "Averages of what analysts say, often slow to change. Estimates are in the currency shown; for TSM and SKHY, revenue is in the home currency.",
  "stocks": {
   "NVDA": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 135.0,
     "median": 230.0,
     "mean": 231.9,
     "high": 360.0,
-    "mean_vs_price_pct": 69.7
+    "mean_vs_price_pct": 72.0
    },
    "ratings": {
     "now": {
@@ -279,13 +279,13 @@
    }
   },
   "ANT": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 90.0,
     "median": 150.0,
     "mean": 149.52,
     "high": 300.0,
-    "mean_vs_price_pct": -2.5
+    "mean_vs_price_pct": 3.3
    },
    "ratings": {
     "now": {
@@ -410,13 +410,13 @@
    }
   },
   "NBIS": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 84.0,
     "median": 219.0,
     "mean": 218.27,
     "high": 380.0,
-    "mean_vs_price_pct": 147.5
+    "mean_vs_price_pct": 154.0
    },
    "ratings": {
     "now": {
@@ -439,13 +439,6 @@
      "hold": 6,
      "sell": 1,
      "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 2,
-     "buy": 12,
-     "hold": 5,
-     "sell": 1,
-     "strongSell": 1
     }
    },
    "rating_changes_90_days": [
@@ -577,13 +570,13 @@
    }
   },
   "IREN": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 20.0,
-    "median": 55.0,
-    "mean": 48.15,
+    "median": 50.0,
+    "mean": 47.67,
     "high": 80.0,
-    "mean_vs_price_pct": 269.2
+    "mean_vs_price_pct": 277.4
    },
    "ratings": {
     "now": {
@@ -604,13 +597,6 @@
      "strongBuy": 3,
      "buy": 13,
      "hold": 4,
-     "sell": 0,
-     "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 2,
-     "buy": 13,
-     "hold": 5,
      "sell": 0,
      "strongSell": 0
     }
@@ -780,13 +766,13 @@
    }
   },
   "BE": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 102.0,
     "median": 289.0,
     "mean": 274.68,
     "high": 354.0,
-    "mean_vs_price_pct": 30.6
+    "mean_vs_price_pct": 33.6
    },
    "ratings": {
     "now": {
@@ -804,13 +790,6 @@
      "strongSell": 0
     },
     "2_months_ago": {
-     "strongBuy": 5,
-     "buy": 10,
-     "hold": 12,
-     "sell": 1,
-     "strongSell": 1
-    },
-    "3_months_ago": {
      "strongBuy": 5,
      "buy": 10,
      "hold": 12,
@@ -1055,13 +1034,13 @@
    }
   },
   "EOSE": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 2.0,
     "median": 4.0,
     "mean": 4.86,
     "high": 10.0,
-    "mean_vs_price_pct": 191.1
+    "mean_vs_price_pct": 203.8
    },
    "ratings": {
     "now": {
@@ -1072,13 +1051,6 @@
      "strongSell": 0
     },
     "1_month_ago": {
-     "strongBuy": 1,
-     "buy": 3,
-     "hold": 7,
-     "sell": 0,
-     "strongSell": 0
-    },
-    "2_months_ago": {
      "strongBuy": 1,
      "buy": 3,
      "hold": 7,
@@ -1215,18 +1187,18 @@
    }
   },
   "AMD": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 500.0,
     "median": 650.0,
-    "mean": 643.33,
+    "mean": 644.24,
     "high": 1250.0,
-    "mean_vs_price_pct": 36.0
+    "mean_vs_price_pct": 38.1
    },
    "ratings": {
     "now": {
      "strongBuy": 5,
-     "buy": 42,
+     "buy": 41,
      "hold": 7,
      "sell": 0,
      "strongSell": 0
@@ -1393,21 +1365,21 @@
    "estimates": {
     "this_quarter": {
      "eps": {
-      "mean": 2.9376,
+      "mean": 2.9365,
       "low": 2.86,
       "high": 3.05,
       "year_ago": 1.53,
-      "growth_pct": 92.0,
-      "analysts": 38.0,
+      "growth_pct": 91.9,
+      "analysts": 37.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 17056738549.0,
+      "mean": 17054088220.0,
       "low": 16985000000.0,
       "high": 17369000000.0,
       "year_ago": 10270000000.0,
       "growth_pct": 66.1,
-      "analysts": 36.0,
+      "analysts": 35.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -1417,21 +1389,21 @@
     },
     "next_quarter": {
      "eps": {
-      "mean": 3.3048,
+      "mean": 3.3081,
       "low": 2.45,
       "high": 3.67,
       "year_ago": 1.37,
-      "growth_pct": 141.2,
-      "analysts": 36.0,
+      "growth_pct": 141.5,
+      "analysts": 35.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 19095058680.0,
+      "mean": 19071094890.0,
       "low": 15762000000.0,
       "high": 20364300000.0,
       "year_ago": 10253000000.0,
-      "growth_pct": 86.2,
-      "analysts": 33.0,
+      "growth_pct": 86.0,
+      "analysts": 32.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -1441,21 +1413,21 @@
     },
     "this_year": {
      "eps": {
-      "mean": 8.0942,
+      "mean": 8.0938,
       "low": 7.98,
       "high": 8.72,
       "year_ago": 4.17,
       "growth_pct": 94.1,
-      "analysts": 45.0,
+      "analysts": 44.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 52249199690.0,
+      "mean": 52247758380.0,
       "low": 50273000000.0,
       "high": 55999000000.0,
       "year_ago": 34639000000.0,
       "growth_pct": 50.8,
-      "analysts": 47.0,
+      "analysts": 46.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -1465,21 +1437,21 @@
     },
     "next_year": {
      "eps": {
-      "mean": 17.6529,
+      "mean": 17.6688,
       "low": 14.51,
       "high": 23.66,
-      "year_ago": 8.0942,
-      "growth_pct": 118.1,
-      "analysts": 49.0,
+      "year_ago": 8.0938,
+      "growth_pct": 118.3,
+      "analysts": 48.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 96002442070.0,
+      "mean": 95993281700.0,
       "low": 80695000000.0,
       "high": 120267000000.0,
-      "year_ago": 52249199690.0,
+      "year_ago": 52247758380.0,
       "growth_pct": 83.7,
-      "analysts": 50.0,
+      "analysts": 49.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -1490,18 +1462,18 @@
    }
   },
   "MU": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 361.0,
-    "median": 1175.0,
-    "mean": 1287.37,
-    "high": 3000.0,
-    "mean_vs_price_pct": 84.4
+    "median": 1150.0,
+    "mean": 1249.31,
+    "high": 2000.0,
+    "mean_vs_price_pct": 83.7
    },
    "ratings": {
     "now": {
      "strongBuy": 9,
-     "buy": 34,
+     "buy": 33,
      "hold": 6,
      "sell": 0,
      "strongSell": 0
@@ -1641,21 +1613,21 @@
     },
     "next_year": {
      "eps": {
-      "mean": 207.5764,
+      "mean": 208.0312,
       "low": 128.49,
       "high": 318.18,
       "year_ago": 180.2157,
-      "growth_pct": 15.2,
-      "analysts": 38.0,
+      "growth_pct": 15.4,
+      "analysts": 37.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 317398650010.0,
+      "mean": 317947455830.0,
       "low": 220091000000.0,
       "high": 392900000000.0,
       "year_ago": 278106772830.0,
-      "growth_pct": 14.1,
-      "analysts": 44.0,
+      "growth_pct": 14.3,
+      "analysts": 43.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -1666,13 +1638,13 @@
    }
   },
   "SNDK": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 85.0,
     "median": 228.12,
     "mean": 220.45,
     "high": 375.0,
-    "mean_vs_price_pct": 157.7
+    "mean_vs_price_pct": 163.2
    },
    "ratings": {
     "now": {
@@ -1690,13 +1662,6 @@
      "strongSell": 0
     },
     "2_months_ago": {
-     "strongBuy": 4,
-     "buy": 17,
-     "hold": 3,
-     "sell": 0,
-     "strongSell": 1
-    },
-    "3_months_ago": {
      "strongBuy": 4,
      "buy": 17,
      "hold": 3,
@@ -1878,13 +1843,13 @@
    }
   },
   "TSLA": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 128.11,
     "median": 430.0,
     "mean": 407.37,
     "high": 600.0,
-    "mean_vs_price_pct": 5.1
+    "mean_vs_price_pct": 4.5
    },
    "ratings": {
     "now": {
@@ -2065,7 +2030,7 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 29135453040.0,
+      "mean": 29134046370.0,
       "low": 26676000000.0,
       "high": 32679000000.0,
       "year_ago": 24901000000.0,
@@ -2080,20 +2045,20 @@
     },
     "next_quarter": {
      "eps": {
-      "mean": 0.4593,
+      "mean": 0.4567,
       "low": 0.28,
       "high": 0.9,
       "year_ago": 0.41,
-      "growth_pct": 12.0,
+      "growth_pct": 11.4,
       "analysts": 15.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 26496970480.0,
+      "mean": 26487664920.0,
       "low": 24516000000.0,
       "high": 29362000000.0,
       "year_ago": 22387000000.0,
-      "growth_pct": 18.4,
+      "growth_pct": 18.3,
       "analysts": 18.0,
       "currency": "USD"
      },
@@ -2113,7 +2078,7 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 107226485950.0,
+      "mean": 107225504560.0,
       "low": 99579000000.0,
       "high": 111348000000.0,
       "year_ago": 94827000000.0,
@@ -2128,19 +2093,19 @@
     },
     "next_year": {
      "eps": {
-      "mean": 2.1603,
+      "mean": 2.1541,
       "low": 1.03,
       "high": 4.13,
       "year_ago": 1.7275,
-      "growth_pct": 25.1,
+      "growth_pct": 24.7,
       "analysts": 34.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 122788651900.0,
+      "mean": 122759686680.0,
       "low": 105129000000.0,
       "high": 149877690000.0,
-      "year_ago": 107226485950.0,
+      "year_ago": 107225504560.0,
       "growth_pct": 14.5,
       "analysts": 46.0,
       "currency": "USD"
@@ -2153,13 +2118,13 @@
    }
   },
   "SPCX": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 70.0,
     "median": 235.0,
     "mean": 251.71,
     "high": 800.0,
-    "mean_vs_price_pct": 66.7
+    "mean_vs_price_pct": 65.2
    },
    "ratings": {
     "now": {
@@ -2181,13 +2146,6 @@
      "buy": 23,
      "hold": 6,
      "sell": 2,
-     "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 7,
-     "buy": 23,
-     "hold": 5,
-     "sell": 3,
      "strongSell": 0
     }
    },
@@ -2428,13 +2386,13 @@
    }
   },
   "PLTR": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 80.0,
     "median": 235.0,
     "mean": 224.84,
     "high": 274.0,
-    "mean_vs_price_pct": 5.6
+    "mean_vs_price_pct": 6.8
    },
    "ratings": {
     "now": {
@@ -2453,13 +2411,6 @@
     },
     "2_months_ago": {
      "strongBuy": 3,
-     "buy": 19,
-     "hold": 9,
-     "sell": 1,
-     "strongSell": 1
-    },
-    "3_months_ago": {
-     "strongBuy": 1,
      "buy": 19,
      "hold": 9,
      "sell": 1,
@@ -2703,13 +2654,13 @@
    }
   },
   "CRWV": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 39.0,
     "median": 104.0,
     "mean": 105.68,
     "high": 268.0,
-    "mean_vs_price_pct": 96.4
+    "mean_vs_price_pct": 104.9
    },
    "ratings": {
     "now": {
@@ -2978,13 +2929,13 @@
    }
   },
   "MSTR": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 75.0,
     "median": 180.0,
     "mean": 204.67,
     "high": 435.0,
-    "mean_vs_price_pct": 227.9
+    "mean_vs_price_pct": 219.3
    },
    "ratings": {
     "now": {
@@ -3002,13 +2953,6 @@
      "strongSell": 0
     },
     "2_months_ago": {
-     "strongBuy": 2,
-     "buy": 13,
-     "hold": 1,
-     "sell": 0,
-     "strongSell": 0
-    },
-    "3_months_ago": {
      "strongBuy": 2,
      "buy": 13,
      "hold": 1,
@@ -3061,15 +3005,6 @@
      "to": "Overweight",
      "target": 175.0,
      "target_before": 160.0
-    },
-    {
-     "date": "2026-10-02",
-     "firm": "Citigroup",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 240.0,
-     "target_before": 136.0
     }
    ],
    "estimates": {
@@ -3172,18 +3107,18 @@
    }
   },
   "AVGO": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 350.0,
     "median": 490.0,
-    "mean": 502.07,
+    "mean": 504.28,
     "high": 690.0,
-    "mean_vs_price_pct": 27.5
+    "mean_vs_price_pct": 30.4
    },
    "ratings": {
     "now": {
      "strongBuy": 9,
-     "buy": 39,
+     "buy": 38,
      "hold": 3,
      "sell": 0,
      "strongSell": 0
@@ -3199,13 +3134,6 @@
      "strongBuy": 8,
      "buy": 40,
      "hold": 2,
-     "sell": 0,
-     "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 7,
-     "buy": 40,
-     "hold": 3,
      "sell": 0,
      "strongSell": 0
     }
@@ -3251,12 +3179,12 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 38800472370.0,
+      "mean": 38801644780.0,
       "low": 38700000000.0,
       "high": 39314000000.0,
       "year_ago": 19311000000.0,
       "growth_pct": 100.9,
-      "analysts": 31.0,
+      "analysts": 30.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -3266,21 +3194,21 @@
     },
     "next_quarter": {
      "eps": {
-      "mean": 4.6233,
+      "mean": 4.624,
       "low": 4.43,
       "high": 4.88,
       "year_ago": 2.05,
-      "growth_pct": 125.5,
-      "analysts": 34.0,
+      "growth_pct": 125.6,
+      "analysts": 33.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 42021510290.0,
+      "mean": 42014400630.0,
       "low": 40626000000.0,
       "high": 44408000000.0,
       "year_ago": 22187000000.0,
       "growth_pct": 89.4,
-      "analysts": 31.0,
+      "analysts": 30.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -3290,7 +3218,7 @@
     },
     "this_year": {
      "eps": {
-      "mean": 19.7517,
+      "mean": 19.748,
       "low": 11.35,
       "high": 12.38,
       "year_ago": 11.72,
@@ -3299,12 +3227,12 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 179121678000.0,
+      "mean": 179020104440.0,
       "low": 171296715000.0,
       "high": 197214000000.0,
       "year_ago": 106531000000.0,
-      "growth_pct": 68.1,
-      "analysts": 38.0,
+      "growth_pct": 68.0,
+      "analysts": 37.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -3314,21 +3242,21 @@
     },
     "next_year": {
      "eps": {
-      "mean": 30.8086,
+      "mean": 30.7844,
       "low": 24.71,
       "high": 34.12,
-      "year_ago": 19.7517,
-      "growth_pct": 56.0,
-      "analysts": 49.0,
+      "year_ago": 19.748,
+      "growth_pct": 55.9,
+      "analysts": 48.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 280282375050.0,
+      "mean": 280027653250.0,
       "low": 222362445000.0,
       "high": 309335000000.0,
-      "year_ago": 179121678000.0,
-      "growth_pct": 56.5,
-      "analysts": 48.0,
+      "year_ago": 179020104440.0,
+      "growth_pct": 56.4,
+      "analysts": 47.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -3339,13 +3267,13 @@
    }
   },
   "TSM": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 440.0,
     "median": 560.0,
     "mean": 592.09,
     "high": 1000.0,
-    "mean_vs_price_pct": 73.4
+    "mean_vs_price_pct": 74.6
    },
    "ratings": {
     "now": {
@@ -3524,13 +3452,13 @@
    }
   },
   "MRVL": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 145.0,
     "median": 250.0,
     "mean": 254.86,
     "high": 370.0,
-    "mean_vs_price_pct": 61.3
+    "mean_vs_price_pct": 63.9
    },
    "ratings": {
     "now": {
@@ -3551,13 +3479,6 @@
      "strongBuy": 8,
      "buy": 35,
      "hold": 4,
-     "sell": 0,
-     "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 8,
-     "buy": 32,
-     "hold": 6,
      "sell": 0,
      "strongSell": 0
     }
@@ -3799,13 +3720,13 @@
    }
   },
   "SKHY": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 129.0,
-    "median": 237.5,
-    "mean": 238.14,
+    "median": 233.5,
+    "mean": 235.07,
     "high": 400.0,
-    "mean_vs_price_pct": 105.2
+    "mean_vs_price_pct": 104.0
    },
    "ratings": {
     "now": {
@@ -3825,13 +3746,6 @@
     "2_months_ago": {
      "strongBuy": 5,
      "buy": 9,
-     "hold": 1,
-     "sell": 0,
-     "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 5,
-     "buy": 8,
      "hold": 1,
      "sell": 0,
      "strongSell": 0
@@ -3887,8 +3801,8 @@
    "estimates": {
     "this_quarter": {
      "eps": {
-      "mean": 8.9363,
-      "low": 8.1658,
+      "mean": 8.8641,
+      "low": 7.9491,
       "high": 9.597,
       "year_ago": null,
       "growth_pct": null,
@@ -3896,11 +3810,11 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 129819057060000.0,
+      "mean": 129698451740000.0,
       "low": 123865000000000.0,
       "high": 147092000000000.0,
       "year_ago": 32826654000000.0,
-      "growth_pct": 295.5,
+      "growth_pct": 295.1,
       "analysts": 29.0,
       "currency": "KRW"
      },
@@ -3911,8 +3825,8 @@
     },
     "next_quarter": {
      "eps": {
-      "mean": 8.764,
-      "low": 8.015,
+      "mean": 8.5844,
+      "low": 7.6557,
       "high": 9.513,
       "year_ago": null,
       "growth_pct": null,
@@ -3920,11 +3834,11 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 131039639000000.0,
+      "mean": 130933438190000.0,
       "low": 110060000000000.0,
       "high": 149548900000000.0,
       "year_ago": 52576287000000.0,
-      "growth_pct": 149.2,
+      "growth_pct": 149.0,
       "analysts": 30.0,
       "currency": "KRW"
      },
@@ -3935,7 +3849,7 @@
     },
     "this_year": {
      "eps": {
-      "mean": 26.8871,
+      "mean": 26.8443,
       "low": 25.443,
       "high": 28.156,
       "year_ago": null,
@@ -3944,11 +3858,11 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 365456267170000.0,
+      "mean": 365364226260000.0,
       "low": 346771718780000.0,
       "high": 383602000000000.0,
       "year_ago": 97146675000000.0,
-      "growth_pct": 276.2,
+      "growth_pct": 276.1,
       "analysts": 38.0,
       "currency": "KRW"
      },
@@ -3959,19 +3873,19 @@
     },
     "next_year": {
      "eps": {
-      "mean": 39.7297,
-      "low": 33.1116,
+      "mean": 39.4481,
+      "low": 31.7035,
       "high": 48.567,
-      "year_ago": 26.8871,
-      "growth_pct": 47.8,
+      "year_ago": 26.8443,
+      "growth_pct": 46.9,
       "analysts": 5.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 576365448070000.0,
+      "mean": 576082736080000.0,
       "low": 472174000000000.0,
       "high": 738334000000000.0,
-      "year_ago": 365456267170000.0,
+      "year_ago": 365364226260000.0,
       "growth_pct": 57.7,
       "analysts": 46.0,
       "currency": "KRW"
@@ -3984,13 +3898,13 @@
    }
   },
   "ORCL": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 100.0,
     "median": 200.0,
     "mean": 204.25,
     "high": 400.0,
-    "mean_vs_price_pct": 80.1
+    "mean_vs_price_pct": 83.9
    },
    "ratings": {
     "now": {
@@ -4085,15 +3999,6 @@
      "to": "Overweight",
      "target": 284.0,
      "target_before": 284.0
-    },
-    {
-     "date": "2026-10-02",
-     "firm": "Citizens",
-     "action": "repeated rating",
-     "from": "Market Outperform",
-     "to": "Market Outperform",
-     "target": 285.0,
-     "target_before": 285.0
     }
    ],
    "estimates": {
@@ -4156,7 +4061,7 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 91133982930.0,
+      "mean": 91133967540.0,
       "low": 89962000000.0,
       "high": 92782000000.0,
       "year_ago": 67357000000.0,
@@ -4180,10 +4085,10 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 132110008700.0,
+      "mean": 132110021520.0,
       "low": 124309000000.0,
       "high": 143826000000.0,
-      "year_ago": 91133982930.0,
+      "year_ago": 91133967540.0,
       "growth_pct": 45.0,
       "analysts": 39.0,
       "currency": "USD"
@@ -4196,13 +4101,13 @@
    }
   },
   "LITE": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 638.0,
     "median": 1132.0,
     "mean": 1027.07,
     "high": 1400.0,
-    "mean_vs_price_pct": 65.5
+    "mean_vs_price_pct": 69.6
    },
    "ratings": {
     "now": {
@@ -4223,13 +4128,6 @@
      "strongBuy": 5,
      "buy": 18,
      "hold": 5,
-     "sell": 0,
-     "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 5,
-     "buy": 18,
-     "hold": 4,
      "sell": 0,
      "strongSell": 0
     }
@@ -4435,13 +4333,13 @@
    }
   },
   "COHR": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 228.0,
     "median": 350.0,
     "mean": 368.96,
     "high": 524.96,
-    "mean_vs_price_pct": 50.9
+    "mean_vs_price_pct": 54.1
    },
    "ratings": {
     "now": {
@@ -4674,13 +4572,13 @@
    }
   },
   "GEV": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 498.0,
     "median": 1100.0,
     "mean": 1097.46,
     "high": 1400.0,
-    "mean_vs_price_pct": 36.0
+    "mean_vs_price_pct": 37.8
    },
    "ratings": {
     "now": {
@@ -4949,13 +4847,13 @@
    }
   },
   "CEG": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 238.0,
     "median": 345.0,
     "mean": 334.45,
     "high": 400.0,
-    "mean_vs_price_pct": 23.4
+    "mean_vs_price_pct": 25.2
    },
    "ratings": {
     "now": {
@@ -5170,13 +5068,13 @@
    }
   },
   "VST": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 109.0,
     "median": 198.0,
     "mean": 198.92,
     "high": 270.0,
-    "mean_vs_price_pct": 39.6
+    "mean_vs_price_pct": 43.4
    },
    "ratings": {
     "now": {
@@ -5196,13 +5094,6 @@
     "2_months_ago": {
      "strongBuy": 4,
      "buy": 18,
-     "hold": 0,
-     "sell": 0,
-     "strongSell": 1
-    },
-    "3_months_ago": {
-     "strongBuy": 4,
-     "buy": 15,
      "hold": 0,
      "sell": 0,
      "strongSell": 1
@@ -5409,13 +5300,13 @@
    }
   },
   "COIN": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 85.0,
     "median": 151.0,
-    "mean": 167.02,
+    "mean": 165.59,
     "high": 280.0,
-    "mean_vs_price_pct": 79.0
+    "mean_vs_price_pct": 75.3
    },
    "ratings": {
     "now": {
@@ -5644,11 +5535,11 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 5139842290.0,
+      "mean": 5129136410.0,
       "low": 4993000000.0,
-      "high": 5531000000.0,
+      "high": 5242370000.0,
       "year_ago": 7181325000.0,
-      "growth_pct": -28.4,
+      "growth_pct": -28.6,
       "analysts": 34.0,
       "currency": "USD"
      },
@@ -5668,11 +5559,11 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 6216441320.0,
+      "mean": 6186323670.0,
       "low": 4706000000.0,
       "high": 8100800000.0,
-      "year_ago": 5139842290.0,
-      "growth_pct": 20.9,
+      "year_ago": 5129136410.0,
+      "growth_pct": 20.6,
       "analysts": 34.0,
       "currency": "USD"
      },
@@ -5684,13 +5575,13 @@
    }
   },
   "APLD": {
-   "as_of_vancouver": "2026-12-30 18:45",
+   "as_of_vancouver": "2026-12-31 18:56",
    "price_target": {
     "low": 17.0,
     "median": 50.0,
     "mean": 49.12,
     "high": 93.0,
-    "mean_vs_price_pct": 349.0
+    "mean_vs_price_pct": 358.6
    },
    "ratings": {
     "now": {

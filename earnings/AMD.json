@@ -1,7 +1,7 @@
 {
  "symbol": "AMD",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-30 18:45",
+ "pulled_at_vancouver": "2026-12-31 18:56",
  "dates": [
   {
    "Earnings Date": "2027-02-02T21:00:00.000Z",
@@ -79,45 +79,45 @@
  "eps_estimate": [
   {
    "period": "0q",
-   "avg": 2.93762,
+   "avg": 2.93647,
    "low": 2.86,
    "high": 3.05,
    "yearAgoEps": 1.53,
-   "numberOfAnalysts": 38,
-   "growth": 0.92,
+   "numberOfAnalysts": 37,
+   "growth": 0.9193,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1q",
-   "avg": 3.30481,
+   "avg": 3.30809,
    "low": 2.45,
    "high": 3.67,
    "yearAgoEps": 1.37,
-   "numberOfAnalysts": 36,
-   "growth": 1.4123,
+   "numberOfAnalysts": 35,
+   "growth": 1.4147,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "0y",
-   "avg": 8.09416,
+   "avg": 8.0938,
    "low": 7.98,
    "high": 8.72,
    "yearAgoEps": 4.17,
-   "numberOfAnalysts": 45,
+   "numberOfAnalysts": 44,
    "growth": 0.941,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1y",
-   "avg": 17.65288,
+   "avg": 17.66877,
    "low": 14.51,
    "high": 23.66,
-   "yearAgoEps": 8.09416,
-   "numberOfAnalysts": 49,
-   "growth": 1.1809,
+   "yearAgoEps": 8.0938,
+   "numberOfAnalysts": 48,
+   "growth": 1.1830001,
    "currency": "USD",
    "methodology": "normalized"
   }
@@ -125,83 +125,83 @@
  "revenue_estimate": [
   {
    "period": "0q",
-   "avg": 17056738549,
+   "avg": 17054088220,
    "low": 16985000000,
    "high": 17369000000,
-   "numberOfAnalysts": 36,
+   "numberOfAnalysts": 35,
    "yearAgoRevenue": 10270000000,
-   "growth": 0.66080004,
+   "growth": 0.66059995,
    "currency": "USD"
   },
   {
    "period": "+1q",
-   "avg": 19095058680,
+   "avg": 19071094890,
    "low": 15762000000,
    "high": 20364300000,
-   "numberOfAnalysts": 33,
+   "numberOfAnalysts": 32,
    "yearAgoRevenue": 10253000000,
-   "growth": 0.8624,
+   "growth": 0.86010003,
    "currency": "USD"
   },
   {
    "period": "0y",
-   "avg": 52249199690,
+   "avg": 52247758380,
    "low": 50273000000,
    "high": 55999000000,
-   "numberOfAnalysts": 47,
+   "numberOfAnalysts": 46,
    "yearAgoRevenue": 34639000000,
    "growth": 0.5084,
    "currency": "USD"
   },
   {
    "period": "+1y",
-   "avg": 96002442070,
+   "avg": 95993281700,
    "low": 80695000000,
    "high": 120267000000,
-   "numberOfAnalysts": 50,
-   "yearAgoRevenue": 52249199690,
-   "growth": 0.83739996,
+   "numberOfAnalysts": 49,
+   "yearAgoRevenue": 52247758380,
+   "growth": 0.83730006,
    "currency": "USD"
   }
  ],
  "eps_trend": [
   {
    "period": "0q",
-   "current": 2.93762,
-   "7daysAgo": 2.93078,
-   "30daysAgo": 2.92794,
-   "60daysAgo": 2.65405,
-   "90daysAgo": 2.65183,
+   "current": 2.93647,
+   "7daysAgo": 2.93762,
+   "30daysAgo": 2.93078,
+   "60daysAgo": 2.65307,
+   "90daysAgo": 2.64876,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1q",
-   "current": 3.30481,
-   "7daysAgo": 3.30092,
-   "30daysAgo": 3.29648,
-   "60daysAgo": 3.01934,
-   "90daysAgo": 2.96022,
+   "current": 3.30809,
+   "7daysAgo": 3.30481,
+   "30daysAgo": 3.30481,
+   "60daysAgo": 3.0086,
+   "90daysAgo": 2.95575,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "0y",
-   "current": 8.09416,
-   "7daysAgo": 8.08838,
-   "30daysAgo": 8.08925,
-   "60daysAgo": 7.57694,
-   "90daysAgo": 7.58778,
+   "current": 8.0938,
+   "7daysAgo": 8.09416,
+   "30daysAgo": 8.09175,
+   "60daysAgo": 7.58211,
+   "90daysAgo": 7.59964,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1y",
-   "current": 17.65288,
-   "7daysAgo": 17.63819,
-   "30daysAgo": 17.63825,
-   "60daysAgo": 15.85599,
-   "90daysAgo": 15.57069,
+   "current": 17.66877,
+   "7daysAgo": 17.65288,
+   "30daysAgo": 17.60615,
+   "60daysAgo": 15.95855,
+   "90daysAgo": 15.58329,
    "currency": "USD",
    "methodology": "normalized"
   }
@@ -248,9 +248,9 @@
   "Is Earnings Date Estimate": true,
   "Earnings High": 3.05,
   "Earnings Low": 2.86,
-  "Earnings Average": 2.93762,
+  "Earnings Average": 2.93647,
   "Revenue High": 17369000000,
   "Revenue Low": 16985000000,
-  "Revenue Average": 17056738549
+  "Revenue Average": 17054088220
  }
 }

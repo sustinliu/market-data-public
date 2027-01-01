@@ -1,7 +1,7 @@
 {
  "symbol": "PLTR",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-30 18:45",
+ "pulled_at_vancouver": "2026-12-31 18:56",
  "dates": [
   {
    "Earnings Date": "2027-02-01T21:00:00.000Z",
@@ -168,9 +168,9 @@
   {
    "period": "0q",
    "current": 0.52291,
-   "7daysAgo": 0.52294,
+   "7daysAgo": 0.52291,
    "30daysAgo": 0.52037,
-   "60daysAgo": 0.4634,
+   "60daysAgo": 0.45953,
    "90daysAgo": 0.46381,
    "currency": "USD",
    "methodology": "normalized"
@@ -188,20 +188,20 @@
   {
    "period": "0y",
    "current": 1.70671,
-   "7daysAgo": 1.7068,
-   "30daysAgo": 1.70207,
-   "60daysAgo": 1.6219,
-   "90daysAgo": 1.60736,
+   "7daysAgo": 1.70671,
+   "30daysAgo": 1.70498,
+   "60daysAgo": 1.61448,
+   "90daysAgo": 1.62012,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1y",
    "current": 2.5674,
-   "7daysAgo": 2.56615,
-   "30daysAgo": 2.54341,
-   "60daysAgo": 2.3505,
-   "90daysAgo": 2.32299,
+   "7daysAgo": 2.5674,
+   "30daysAgo": 2.54935,
+   "60daysAgo": 2.3503,
+   "90daysAgo": 2.34416,
    "currency": "USD",
    "methodology": "normalized"
   }

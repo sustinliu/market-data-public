@@ -1,11 +1,11 @@
 {
  "symbol": "COIN",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-30 18:45",
+ "pulled_at_vancouver": "2026-12-31 18:56",
  "dates": [
   {
    "Earnings Date": "2027-02-11T21:00:00.000Z",
-   "EPS Estimate": -0.1,
+   "EPS Estimate": -0.08,
    "Reported EPS": null,
    "Surprise(%)": null
   },
@@ -145,22 +145,22 @@
   },
   {
    "period": "0y",
-   "avg": 5139842290,
+   "avg": 5129136410,
    "low": 4993000000,
-   "high": 5531000000,
+   "high": 5242370000,
    "numberOfAnalysts": 34,
    "yearAgoRevenue": 7181325000,
-   "growth": -0.2843,
+   "growth": -0.2858,
    "currency": "USD"
   },
   {
    "period": "+1y",
-   "avg": 6216441320,
+   "avg": 6186323670,
    "low": 4706000000,
    "high": 8100800000,
    "numberOfAnalysts": 34,
-   "yearAgoRevenue": 5139842290,
-   "growth": 0.20950001,
+   "yearAgoRevenue": 5129136410,
+   "growth": 0.2061,
    "currency": "USD"
   }
  ],
@@ -191,7 +191,7 @@
    "7daysAgo": -0.28929,
    "30daysAgo": -0.27335,
    "60daysAgo": -0.35878,
-   "90daysAgo": -2.0264,
+   "90daysAgo": -1.94429,
    "currency": "USD",
    "methodology": "normalized"
   },
@@ -201,7 +201,7 @@
    "7daysAgo": 2.2341,
    "30daysAgo": 2.53572,
    "60daysAgo": 2.78251,
-   "90daysAgo": 3.00622,
+   "90daysAgo": 3.00136,
    "currency": "USD",
    "methodology": "normalized"
   }

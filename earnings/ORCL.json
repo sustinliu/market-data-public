@@ -1,7 +1,7 @@
 {
  "symbol": "ORCL",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-30 18:45",
+ "pulled_at_vancouver": "2026-12-31 18:56",
  "dates": [
   {
    "Earnings Date": "2027-03-11T21:00:00.000Z",
@@ -145,7 +145,7 @@
   },
   {
    "period": "0y",
-   "avg": 91133982930,
+   "avg": 91133967540,
    "low": 89962000000,
    "high": 92782000000,
    "numberOfAnalysts": 39,
@@ -155,11 +155,11 @@
   },
   {
    "period": "+1y",
-   "avg": 132110008700,
+   "avg": 132110021520,
    "low": 124309000000,
    "high": 143826000000,
    "numberOfAnalysts": 39,
-   "yearAgoRevenue": 91133982930,
+   "yearAgoRevenue": 91133967540,
    "growth": 0.44959998,
    "currency": "USD"
   }
@@ -168,9 +168,9 @@
   {
    "period": "0q",
    "current": 2.06946,
-   "7daysAgo": 2.02098,
+   "7daysAgo": 2.06946,
    "30daysAgo": 2.02056,
-   "60daysAgo": 2.02247,
+   "60daysAgo": 2.02443,
    "90daysAgo": 2.02198,
    "currency": "USD",
    "methodology": "normalized"
@@ -178,9 +178,9 @@
   {
    "period": "+1q",
    "current": 2.14642,
-   "7daysAgo": 2.3003,
+   "7daysAgo": 2.14642,
    "30daysAgo": 2.30643,
-   "60daysAgo": 2.30209,
+   "60daysAgo": 2.30288,
    "90daysAgo": 2.30012,
    "currency": "USD",
    "methodology": "normalized"
@@ -188,9 +188,9 @@
   {
    "period": "0y",
    "current": 8.20201,
-   "7daysAgo": 8.15156,
+   "7daysAgo": 8.20201,
    "30daysAgo": 8.15047,
-   "60daysAgo": 8.14069,
+   "60daysAgo": 8.13996,
    "90daysAgo": 8.1414,
    "currency": "USD",
    "methodology": "normalized"
@@ -198,9 +198,9 @@
   {
    "period": "+1y",
    "current": 10.86842,
-   "7daysAgo": 11.03991,
+   "7daysAgo": 10.86842,
    "30daysAgo": 11.05881,
-   "60daysAgo": 10.99551,
+   "60daysAgo": 11.03826,
    "90daysAgo": 10.99719,
    "currency": "USD",
    "methodology": "normalized"

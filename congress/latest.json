@@ -1,5 +1,5 @@
 {
- "pulled_at_vancouver": "2026-12-30 18:45",
+ "pulled_at_vancouver": "2026-12-31 18:56",
  "source": "Clerk of the US House of Representatives",
  "notes": "Trades reported by House members in the last 90 days and made in the last 180, newest filing first. A report can come up to 45 days after the trade. Amounts are the ranges on the form. `owner`: self, spouse, joint or child. Senators are not included. Each filing is at https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/YEAR/FILING.pdf. `not_read`: filings whose trades are missing here, most of them scans of paper.",
  "trades": [
@@ -12945,42 +12945,6 @@
    "action": "bought",
    "traded": "2026-09-08",
    "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Michael Rulli",
-   "district": "OH06",
-   "filed": "2026-10-02",
-   "filing": "20035558",
-   "ticker": "MSFT",
-   "asset": "Microsoft Corporation - Common Stock",
-   "owner": "self",
-   "action": "sold part",
-   "traded": "2026-09-28",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Michael Rulli",
-   "district": "OH06",
-   "filed": "2026-10-02",
-   "filing": "20035558",
-   "ticker": "GS",
-   "asset": "Goldman Sachs Group, Inc.",
-   "owner": "self",
-   "action": "bought",
-   "traded": "2026-09-03",
-   "amount": "$1,001 - $15,000"
-  },
-  {
-   "member": "Michael Rulli",
-   "district": "OH06",
-   "filed": "2026-10-02",
-   "filing": "20035558",
-   "ticker": "WFC",
-   "asset": "Wells Fargo & Company Common Stock",
-   "owner": "self",
-   "action": "sold part",
-   "traded": "2026-09-03",
-   "amount": "$1,001 - $15,000"
   }
  ],
  "read": [
@@ -13093,7 +13057,8 @@
   "20038076",
   "20038077",
   "20038106",
-  "20038113"
+  "20038113",
+  "20038123"
  ],
  "not_read": [
   {
@@ -13248,13 +13213,6 @@
    "member": "Rohit Khanna",
    "filed": "2026-10-07",
    "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116376.pdf",
-   "why": "scan of paper"
-  },
-  {
-   "id": "9116361",
-   "member": "Tony Wied",
-   "filed": "2026-10-02",
-   "url": "https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/9116361.pdf",
    "why": "scan of paper"
   }
  ]
