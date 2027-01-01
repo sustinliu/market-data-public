@@ -1,5 +1,5 @@
 {
- "scored_at_vancouver": "2027-01-01 14:39",
+ "scored_at_vancouver": "2027-01-01 14:43",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
@@ -31,16 +31,16 @@
     {
      "published": "2027-01-01T19:05:01Z",
      "source": "Motley Fool",
-     "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
-     "score": 0.511,
-     "url": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/"
+     "title": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
+     "score": 0.202,
+     "url": "https://www.fool.com/investing/2027/01/01/how-to-invest-in-rare-earths-in-2027-3-stocks-to-know/"
     },
     {
      "published": "2027-01-01T19:05:01Z",
      "source": "Motley Fool",
-     "title": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
-     "score": 0.202,
-     "url": "https://www.fool.com/investing/2027/01/01/how-to-invest-in-rare-earths-in-2027-3-stocks-to-know/"
+     "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
+     "score": 0.511,
+     "url": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/"
     },
     {
      "published": "2027-01-01T19:00:08Z",
