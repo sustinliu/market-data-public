@@ -1,12 +1,19 @@
 {
- "scored_at_vancouver": "2027-01-01 00:41",
+ "scored_at_vancouver": "2027-01-01 01:03",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.025,
+   "avg_score": -0.015,
    "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2027-01-01T07:53:01Z",
+     "source": "Motley Fool",
+     "title": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027.",
+     "score": -0.625,
+     "url": "https://www.fool.com/investing/2027/01/01/bitcoin-fell-44-in-2026-here-s-what-a-crypto-winter-means-for-coinbase-in-2027/"
+    },
     {
      "published": "2027-01-01T06:00:00Z",
      "source": "The Telegraph",
@@ -69,19 +76,12 @@
      "title": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
      "score": 0.751,
      "url": "https://www.barchart.com/story/news/9500241/this-mag-7-dividend-stock-whipsawed-in-2026-how-to-play-it-in-2027"
-    },
-    {
-     "published": "2027-01-01T00:24:21Z",
-     "source": "Motley Fool",
-     "title": "Why Savara Stock Flatlined on Thursday",
-     "score": -0.226,
-     "url": "https://www.fool.com/investing/2026/12/31/why-savara-stock-flatlined-on-thursday/"
     }
    ]
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": 0.554,
+   "avg_score": 0.473,
    "label": "positive",
    "items": [
     {
@@ -120,13 +120,6 @@
      "url": "https://finance.yahoo.com/markets/article/anthropic-stock-is-off-to-the-best-start-of-any-giant-us-ipo-since-1999-150812910.html"
     },
     {
-     "published": "2026-12-31T15:51:17Z",
-     "source": "Yahoo Finance",
-     "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
-     "score": 0.557,
-     "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html"
-    },
-    {
      "published": "2027-01-01T02:30:05Z",
      "source": "Benzinga",
      "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia\u2019s Fall",
@@ -153,6 +146,13 @@
      "title": "Musk on Google\u2019s Gemini: \u201cWe Probably Need the 3.6T to Match Neon 2.\u201d That\u2019s a Win for Alphabet",
      "score": 0.34,
      "url": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8"
+    },
+    {
+     "published": "2027-01-01T00:05:01Z",
+     "source": "Motley Fool",
+     "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+     "score": -0.25,
+     "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/"
     }
    ]
   },
@@ -466,8 +466,8 @@
   },
   "AMD": {
    "headlines": 10,
-   "avg_score": 0.159,
-   "label": "positive",
+   "avg_score": 0.125,
+   "label": "mixed/neutral",
    "items": [
     {
      "published": "2027-01-01T00:56:02Z",
@@ -519,13 +519,6 @@
      "url": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg"
     },
     {
-     "published": "2026-12-31T18:30:02Z",
-     "source": "Barchart",
-     "title": "KHC, PINS, AMD: Checking In on November's Unusual Options Bets",
-     "score": 0.0,
-     "url": "https://www.barchart.com/story/news/9497476/khc-pins-amd-checking-in-on-november-s-unusual-options-bets"
-    },
-    {
      "published": "2026-12-31T17:45:46Z",
      "source": "24/7 Wall St.",
      "title": "Hedge Funds Bought AMD\u2019s Dip While Retail Fled\u2014Why 2027 Forces a Re-Rating",
@@ -538,13 +531,20 @@
      "title": "Converting $1 Million Of QQQ? Spread It, Save $89,000",
      "score": 0.307,
      "url": "https://www.trefis.com/stock/qqq/articles/640825/converting-1-million-of-qqq-five-years-can-save-89-000/2026-12-31"
+    },
+    {
+     "published": "2026-12-31T15:55:36Z",
+     "source": "Yahoo Finance",
+     "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
+     "score": -0.34,
+     "url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html"
     }
    ]
   },
   "MU": {
    "headlines": 10,
-   "avg_score": 0.165,
-   "label": "positive",
+   "avg_score": 0.084,
+   "label": "mixed/neutral",
    "items": [
     {
      "published": "2027-01-01T05:09:00Z",
@@ -589,13 +589,6 @@
      "url": "https://www.tikr.com/blog/sk-hynix-orders-another-7-billion-of-asml-machines-15-billion-this-year-microns-tight-supply-story-just-got-harder?ref=yahoofinance&tlnk=yf-261231-q498j9hg"
     },
     {
-     "published": "2026-12-31T18:32:01Z",
-     "source": "Motley Fool",
-     "title": "Micron's Next Growth Opportunity May Have Nothing to Do With Data Centers",
-     "score": 0.802,
-     "url": "https://www.fool.com/investing/2026/12/31/micron-s-next-growth-opportunity-may-have-nothing-to-do-with-data-centers/"
-    },
-    {
      "published": "2026-12-31T16:58:53Z",
      "source": "TIKR",
      "title": "SK hynix\u2019s $15 Billion of ASML Orders This Year Says Korea Isn\u2019t Planning for a Memory Peak",
@@ -615,6 +608,13 @@
      "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
      "score": -0.34,
      "url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html"
+    },
+    {
+     "published": "2026-12-31T15:36:49Z",
+     "source": "TIKR",
+     "title": "Chip Stocks Trade as if Earnings Will \u201cActually Go Negative,\u201d per Cameron Dawson. Nvidia\u2019s Estimates Say They\u2019ll More Than Double",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/chip-stocks-trade-as-if-earnings-will-actually-go-negative-per-cameron-dawson-nvidias-estimates-say-theyll-more-than-double?ref=yahoofinance&tlnk=yf-261231-7hj9v247"
     }
    ]
   },
@@ -928,16 +928,9 @@
   },
   "CRWV": {
    "headlines": 10,
-   "avg_score": 0.265,
+   "avg_score": 0.252,
    "label": "positive",
    "items": [
-    {
-     "published": "2026-12-31T18:07:48Z",
-     "source": "Simply Wall St.",
-     "title": "CoreWeave (CRWV) Stock Looks Like A Bargain Despite Its 32% Slump",
-     "score": 0.827,
-     "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-crwv-stock-looks-bargain-180748477.html"
-    },
     {
      "published": "2026-12-31T17:54:08Z",
      "source": "24/7 Wall St.",
@@ -1000,6 +993,13 @@
      "title": "CRWV Stock Heads For December Win \u2014 CoreWeave Credit Spread Sinks Into Year-End After $7.3B Liquidity Push",
      "score": 0.727,
      "url": "https://stocktwits.com/news-articles/markets/equity/crwv-stock-december-win-coreweave-credit-spread-sinks-year-end-liquidity-push/cN3GrbiRaXB"
+    },
+    {
+     "published": "2026-12-31T01:30:04Z",
+     "source": "Benzinga",
+     "title": "Americans Are Spending Billions on AI Subscriptions \u2014 But Most Still Aren't Paying for ChatGPT, Gemini or Claude",
+     "score": 0.696,
+     "url": "https://finance.yahoo.com/technology/ai/articles/americans-spending-billions-ai-subscriptions-013004631.html"
     }
    ]
   },
@@ -1082,7 +1082,7 @@
   },
   "AVGO": {
    "headlines": 10,
-   "avg_score": 0.281,
+   "avg_score": 0.163,
    "label": "positive",
    "items": [
     {
@@ -1128,20 +1128,6 @@
      "url": "https://www.trefis.com/stock/spy/articles/640824/roth-conversion-sweet-spot-medicare-costs-more-above-218-000/2026-12-31"
     },
     {
-     "published": "2026-12-31T18:36:36Z",
-     "source": "TIKR",
-     "title": "Arista Is Up 74% in 2026 at Record Highs: Take Profits, or Buy More?",
-     "score": 0.7,
-     "url": "https://www.tikr.com/blog/arista-is-up-74-in-2026-at-record-highs-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261231-pc9mqv48"
-    },
-    {
-     "published": "2026-12-31T18:26:59Z",
-     "source": "TIKR",
-     "title": "In 2028, Anthropic \u201cWill Be Broadcom\u2019s Largest Customer,\u201d per Gil Luria. Broadcom\u2019s Growth Now Rides on Two AI Labs",
-     "score": 0.649,
-     "url": "https://www.tikr.com/blog/in-2028-anthropic-will-be-broadcoms-largest-customer-per-gil-luria-broadcoms-growth-now-rides-on-two-ai-labs?ref=yahoofinance&tlnk=yf-261231-75hrr8wq"
-    },
-    {
      "published": "2026-12-31T17:55:08Z",
      "source": "24/7 Wall St.",
      "title": "Broadcom\u2019s Reported $15.7B Oracle Deal Locks Out Nvidia\u2014Buy the Custom Silicon Breakout",
@@ -1154,6 +1140,20 @@
      "title": "Why Samsung Could Be the Next Big Catalyst for Broadcom Stock",
      "score": 0.625,
      "url": "https://www.barchart.com/story/news/9496388/why-samsung-could-be-the-next-big-catalyst-for-broadcom-stock"
+    },
+    {
+     "published": "2026-12-31T16:12:30Z",
+     "source": "TIKR",
+     "title": "OpenAI Is Getting Its Own Chips. CoreWeave Holds Up to $22.4 Billion of Its Contracts",
+     "score": 0.0,
+     "url": "https://www.tikr.com/blog/openai-is-getting-its-own-chips-coreweave-holds-up-to-22-4-billion-of-its-contracts?ref=yahoofinance&tlnk=yf-261231-prqg257c"
+    },
+    {
+     "published": "2026-12-31T15:54:56Z",
+     "source": "24/7 Wall St.",
+     "title": "How Much Does a Couple Need Invested to Live on $7,000 a Month? After Social Security, About $800,000 Split Between a Vanguard Dividend Fund and Goldman\u2019s GPIX",
+     "score": 0.166,
+     "url": "https://247wallst.com/personal-finance/2026/12/31/how-much-does-a-couple-need-invested-to-live-on-7000-a-month-after-social-security-about-800000-split-between-a-vanguard-dividend-fund-and-goldmans-gpix/"
     }
    ]
   },
@@ -1390,7 +1390,7 @@
   },
   "ORCL": {
    "headlines": 10,
-   "avg_score": 0.317,
+   "avg_score": 0.229,
    "label": "positive",
    "items": [
     {
@@ -1406,13 +1406,6 @@
      "title": "Big Tech\u2019s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
      "score": 0.511,
      "url": "https://247wallst.com/investing/2026/12/31/big-techs-1-2-trillion-spending-bill-for-2027-beats-the-rest-of-the-sp-500-put-together/"
-    },
-    {
-     "published": "2026-12-31T18:26:59Z",
-     "source": "TIKR",
-     "title": "In 2028, Anthropic \u201cWill Be Broadcom\u2019s Largest Customer,\u201d per Gil Luria. Broadcom\u2019s Growth Now Rides on Two AI Labs",
-     "score": 0.649,
-     "url": "https://www.tikr.com/blog/in-2028-anthropic-will-be-broadcoms-largest-customer-per-gil-luria-broadcoms-growth-now-rides-on-two-ai-labs?ref=yahoofinance&tlnk=yf-261231-75hrr8wq"
     },
     {
      "published": "2026-12-31T17:55:08Z",
@@ -1462,6 +1455,13 @@
      "title": "Broadcom Is Reportedly Lending Oracle Up to $15.7 Billion",
      "score": -0.421,
      "url": "https://247wallst.com/investing/2026/12/31/broadcom-is-reportedly-lending-oracle-up-to-15-7-billion/"
+    },
+    {
+     "published": "2026-12-31T14:20:49Z",
+     "source": "TIKR",
+     "title": "Not Good: OpenAI\u2019s Lenders Turn Tougher and Project Jupiter\u2019s Pipeline Slips. That\u2019s a Double Hit for Oracle",
+     "score": -0.228,
+     "url": "https://www.tikr.com/blog/oracle-openai-lenders-project-jupiter-pipeline-delay?ref=yahoofinance&tlnk=yf-261231-3frq69rx"
     }
    ]
   },
@@ -1852,9 +1852,16 @@
   },
   "COIN": {
    "headlines": 10,
-   "avg_score": 0.221,
-   "label": "positive",
+   "avg_score": 0.126,
+   "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2027-01-01T07:53:01Z",
+     "source": "Motley Fool",
+     "title": "Bitcoin Fell 44% in 2026. Here's What a Crypto Winter Means for Coinbase in 2027.",
+     "score": -0.625,
+     "url": "https://www.fool.com/investing/2027/01/01/bitcoin-fell-44-in-2026-here-s-what-a-crypto-winter-means-for-coinbase-in-2027/"
+    },
     {
      "published": "2027-01-01T04:00:00Z",
      "source": "BeInCrypto",
@@ -1917,13 +1924,6 @@
      "title": "How Much More Could You Lose In Coinbase Stock?",
      "score": -0.31,
      "url": "https://www.trefis.com/stock/coin/articles/640641/how-much-more-could-you-lose-in-coinbase-stock/2026-12-31"
-    },
-    {
-     "published": "2026-12-31T11:22:02Z",
-     "source": "Motley Fool",
-     "title": "Better Buy in 2027: XRP, Solana, or Bitcoin?",
-     "score": 0.325,
-     "url": "https://www.fool.com/investing/2026/12/31/better-buy-in-2027-xrp-solana-or-bitcoin/"
     }
    ]
   },
