@@ -1,7 +1,7 @@
 {
  "symbol": "IREN",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-31 18:56",
+ "pulled_at_vancouver": "2027-01-01 19:00",
  "dates": [
   {
    "Earnings Date": "2027-02-04T21:00:00.000Z",
@@ -145,22 +145,22 @@
   },
   {
    "period": "0y",
-   "avg": 2324560950,
+   "avg": 2328153290,
    "low": 1667400000,
    "high": 2831000000,
-   "numberOfAnalysts": 20,
+   "numberOfAnalysts": 21,
    "yearAgoRevenue": 707000000,
-   "growth": 2.2879,
+   "growth": 2.293,
    "currency": "USD"
   },
   {
    "period": "+1y",
-   "avg": 7236234780,
+   "avg": 7274423050,
    "low": 4000000000,
    "high": 10867900000,
-   "numberOfAnalysts": 19,
-   "yearAgoRevenue": 2324560950,
-   "growth": 2.1129,
+   "numberOfAnalysts": 20,
+   "yearAgoRevenue": 2328153290,
+   "growth": 2.1245,
    "currency": "USD"
   }
  ],

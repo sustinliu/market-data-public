@@ -1,7 +1,7 @@
 {
  "symbol": "CEG",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-31 18:56",
+ "pulled_at_vancouver": "2027-01-01 19:00",
  "dates": [
   {
    "Earnings Date": "2027-02-24T13:00:00.000Z",
@@ -112,12 +112,12 @@
   },
   {
    "period": "+1y",
-   "avg": 13.38232,
+   "avg": 13.37329,
    "low": 12.61,
    "high": 14.294,
    "yearAgoEps": 12.64491,
-   "numberOfAnalysts": 24,
-   "growth": 0.0583,
+   "numberOfAnalysts": 23,
+   "growth": 0.057600003,
    "currency": "USD",
    "methodology": "normalized"
   }
@@ -197,8 +197,8 @@
   },
   {
    "period": "+1y",
-   "current": 13.38232,
-   "7daysAgo": 13.38039,
+   "current": 13.37329,
+   "7daysAgo": 13.3704,
    "30daysAgo": 13.38236,
    "60daysAgo": 13.3527,
    "90daysAgo": 13.28664,

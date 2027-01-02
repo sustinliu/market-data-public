@@ -1,10 +1,10 @@
 {
- "pulled_at_vancouver": "2026-12-31 18:56",
+ "pulled_at_vancouver": "2027-01-01 19:00",
  "source": "Yahoo (yfinance)",
  "notes": "Averages of what analysts say, often slow to change. Estimates are in the currency shown; for TSM and SKHY, revenue is in the home currency.",
  "stocks": {
   "NVDA": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 135.0,
     "median": 230.0,
@@ -33,63 +33,83 @@
      "hold": 2,
      "sell": 1,
      "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 10,
-     "buy": 49,
-     "hold": 2,
-     "sell": 1,
-     "strongSell": 0
     }
    },
    "rating_changes_90_days": [
     {
-     "date": "2026-11-12",
-     "firm": "Melius Research",
-     "action": "downgrade",
-     "from": "Buy",
-     "to": "Hold",
-     "target": 185.0,
-     "target_before": 315.0
-    },
-    {
-     "date": "2026-11-12",
-     "firm": "DA Davidson",
-     "action": "kept rating",
-     "from": "Buy",
+     "date": "2026-12-09",
+     "firm": "Canaccord Genuity",
+     "action": "started coverage",
+     "from": null,
      "to": "Buy",
-     "target": 200.0,
-     "target_before": 300.0
-    },
-    {
-     "date": "2026-11-12",
-     "firm": "Craig-Hallum",
-     "action": "downgrade",
-     "from": "Buy",
-     "to": "Hold",
      "target": 180.0,
      "target_before": null
     },
     {
-     "date": "2026-11-12",
-     "firm": "B of A Securities",
+     "date": "2026-12-08",
+     "firm": "Argus Research",
      "action": "kept rating",
      "from": "Buy",
      "to": "Buy",
-     "target": 280.0,
-     "target_before": 350.0
+     "target": 175.0,
+     "target_before": 220.0
     },
     {
-     "date": "2026-11-12",
-     "firm": "BMO Capital",
+     "date": "2026-12-07",
+     "firm": "UBS",
      "action": "kept rating",
-     "from": "Outperform",
-     "to": "Outperform",
-     "target": 240.0,
-     "target_before": 340.0
+     "from": "Buy",
+     "to": "Buy",
+     "target": 170.0,
+     "target_before": 220.0
     },
     {
-     "date": "2026-11-12",
+     "date": "2026-12-07",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 190.0,
+     "target_before": 240.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Baird",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 154.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "StoneX",
+     "action": "upgrade",
+     "from": "Hold",
+     "to": "Buy",
+     "target": 270.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 300.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Needham",
+     "action": "repeated rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 200.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-11-23",
      "firm": "Baird",
      "action": "repeated rating",
      "from": "Neutral",
@@ -98,85 +118,58 @@
      "target_before": 200.0
     },
     {
-     "date": "2026-11-12",
-     "firm": "Goldman Sachs",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 220.0,
-     "target_before": 300.0
-    },
-    {
-     "date": "2026-11-12",
+     "date": "2026-11-23",
      "firm": "Citigroup",
      "action": "kept rating",
      "from": "Buy",
      "to": "Buy",
-     "target": 225.0,
-     "target_before": 285.0
+     "target": 240.0,
+     "target_before": 225.0
     },
     {
-     "date": "2026-11-12",
-     "firm": "Needham",
+     "date": "2026-11-23",
+     "firm": "Bernstein",
+     "action": "upgrade",
+     "from": "Market Perform",
+     "to": "Outperform",
+     "target": 200.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-11-18",
+     "firm": "Freedom Broker",
      "action": "kept rating",
      "from": "Buy",
      "to": "Buy",
-     "target": 200.0,
+     "target": 230.0,
+     "target_before": 305.0
+    },
+    {
+     "date": "2026-11-18",
+     "firm": "Jefferies",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 250.0,
      "target_before": 300.0
     },
     {
-     "date": "2026-11-12",
-     "firm": "StoneX",
-     "action": "downgrade",
-     "from": "Buy",
-     "to": "Hold",
-     "target": null,
-     "target_before": null
+     "date": "2026-11-18",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 230.0,
+     "target_before": 215.0
     },
     {
-     "date": "2026-11-12",
-     "firm": "Stifel",
+     "date": "2026-11-18",
+     "firm": "UBS",
      "action": "kept rating",
      "from": "Buy",
      "to": "Buy",
-     "target": 205.0,
-     "target_before": 315.0
-    },
-    {
-     "date": "2026-11-12",
-     "firm": "RBC Capital",
-     "action": "kept rating",
-     "from": "Outperform",
-     "to": "Outperform",
-     "target": 230.0,
-     "target_before": 330.0
-    },
-    {
-     "date": "2026-11-12",
-     "firm": "William Blair",
-     "action": "downgrade",
-     "from": "Outperform",
-     "to": "Market Perform",
-     "target": null,
-     "target_before": null
-    },
-    {
-     "date": "2026-11-12",
-     "firm": "Keybanc",
-     "action": "downgrade",
-     "from": "Overweight",
-     "to": "Sector Weight",
-     "target": null,
-     "target_before": null
-    },
-    {
-     "date": "2026-11-12",
-     "firm": "Bernstein",
-     "action": "downgrade",
-     "from": "Outperform",
-     "to": "Market Perform",
-     "target": 200.0,
-     "target_before": 400.0
+     "target": 220.0,
+     "target_before": 240.0
     }
    ],
    "estimates": {
@@ -279,7 +272,7 @@
    }
   },
   "ANT": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 90.0,
     "median": 150.0,
@@ -310,6 +303,116 @@
      "strongSell": 0
     }
    },
+   "rating_changes_90_days": [
+    {
+     "date": "2026-12-01",
+     "firm": "CLSA",
+     "action": "started coverage",
+     "from": null,
+     "to": "Hold",
+     "target": 105.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "Wedbush",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 120.0,
+     "target_before": 120.0
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "Baird",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 125.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "HSBC",
+     "action": "started coverage",
+     "from": null,
+     "to": "Hold",
+     "target": 90.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Canaccord Genuity",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 135.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Oppenheimer",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 150.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Wedbush",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 120.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "William Blair",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": null,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "Seaport Global",
+     "action": "started coverage",
+     "from": null,
+     "to": "Neutral",
+     "target": null,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Citizens",
+     "action": "started coverage",
+     "from": null,
+     "to": "Market Outperform",
+     "target": 125.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Wolfe Research",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 135.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-19",
+     "firm": "Needham",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 150.0,
+     "target_before": null
+    }
+   ],
    "estimates": {
     "this_quarter": {
      "eps": {
@@ -410,7 +513,7 @@
    }
   },
   "NBIS": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 84.0,
     "median": 219.0,
@@ -442,6 +545,78 @@
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "Canaccord Genuity",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 190.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 304.0,
+     "target_before": 304.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Freedom Capital Markets",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 314.0,
+     "target_before": 314.0
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 215.0,
+     "target_before": 265.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "DA Davidson",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 125.0,
+     "target_before": 250.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Baird",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 200.0,
+     "target_before": 340.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Truist Securities",
+     "action": "repeated rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 245.0,
+     "target_before": 355.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 304.0,
+     "target_before": 304.0
+    },
     {
      "date": "2026-11-04",
      "firm": "Citigroup",
@@ -570,13 +745,13 @@
    }
   },
   "IREN": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
-    "low": 20.0,
-    "median": 50.0,
-    "mean": 47.67,
+    "low": 18.0,
+    "median": 47.5,
+    "mean": 46.32,
     "high": 80.0,
-    "mean_vs_price_pct": 277.4
+    "mean_vs_price_pct": 266.8
    },
    "ratings": {
     "now": {
@@ -602,6 +777,24 @@
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-01",
+     "firm": "B. Riley Securities",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 50.0,
+     "target_before": 64.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Freedom Capital Markets",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 58.0,
+     "target_before": 58.0
+    },
     {
      "date": "2026-11-09",
      "firm": "JP Morgan",
@@ -664,6 +857,15 @@
      "to": "Buy",
      "target": 64.0,
      "target_before": 91.0
+    },
+    {
+     "date": "2026-10-27",
+     "firm": "HC Wainwright & Co.",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 74.0,
+     "target_before": 90.0
     }
    ],
    "estimates": {
@@ -726,12 +928,12 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 2324560950.0,
+      "mean": 2328153290.0,
       "low": 1667400000.0,
       "high": 2831000000.0,
       "year_ago": 707000000.0,
-      "growth_pct": 228.8,
-      "analysts": 20.0,
+      "growth_pct": 229.3,
+      "analysts": 21.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -750,12 +952,12 @@
       "currency": "USD"
      },
      "revenue": {
-      "mean": 7236234780.0,
+      "mean": 7274423050.0,
       "low": 4000000000.0,
       "high": 10867900000.0,
-      "year_ago": 2324560950.0,
-      "growth_pct": 211.3,
-      "analysts": 19.0,
+      "year_ago": 2328153290.0,
+      "growth_pct": 212.4,
+      "analysts": 20.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -766,7 +968,7 @@
    }
   },
   "BE": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 102.0,
     "median": 289.0,
@@ -798,6 +1000,15 @@
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-01",
+     "firm": "Jefferies",
+     "action": "kept rating",
+     "from": "Hold",
+     "to": "Hold",
+     "target": 227.0,
+     "target_before": 242.0
+    },
     {
      "date": "2026-11-09",
      "firm": "RBC Capital",
@@ -923,15 +1134,6 @@
      "to": "Buy",
      "target": 350.0,
      "target_before": 325.0
-    },
-    {
-     "date": "2026-10-07",
-     "firm": "Bernstein",
-     "action": "repeated rating",
-     "from": "Market Perform",
-     "to": "Market Perform",
-     "target": 282.0,
-     "target_before": 282.0
     }
    ],
    "estimates": {
@@ -1034,7 +1236,7 @@
    }
   },
   "EOSE": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 2.0,
     "median": 4.0,
@@ -1187,7 +1389,7 @@
    }
   },
   "AMD": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 500.0,
     "median": 650.0,
@@ -1213,13 +1415,6 @@
     "2_months_ago": {
      "strongBuy": 5,
      "buy": 39,
-     "hold": 11,
-     "sell": 0,
-     "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 5,
-     "buy": 40,
      "hold": 11,
      "sell": 0,
      "strongSell": 0
@@ -1462,7 +1657,7 @@
    }
   },
   "MU": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 361.0,
     "median": 1150.0,
@@ -1491,16 +1686,63 @@
      "hold": 3,
      "sell": 0,
      "strongSell": 1
-    },
-    "3_months_ago": {
-     "strongBuy": 9,
-     "buy": 36,
-     "hold": 3,
-     "sell": 0,
-     "strongSell": 1
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "RBC Capital",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 1000.0,
+     "target_before": 1500.0
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "Stifel",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 1000.0,
+     "target_before": 1500.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Mizuho",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 1100.0,
+     "target_before": 1400.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Bernstein",
+     "action": "downgrade",
+     "from": "Outperform",
+     "to": "Market Perform",
+     "target": 760.0,
+     "target_before": 1300.0
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Goldman Sachs",
+     "action": "upgrade",
+     "from": "Neutral",
+     "to": "Buy",
+     "target": 1100.0,
+     "target_before": 1250.0
+    },
+    {
+     "date": "2026-11-18",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 1500.0,
+     "target_before": 1500.0
+    },
     {
      "date": "2026-10-22",
      "firm": "Rosenblatt",
@@ -1638,18 +1880,18 @@
    }
   },
   "SNDK": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 85.0,
-    "median": 228.12,
-    "mean": 220.45,
+    "median": 218.75,
+    "mean": 215.83,
     "high": 375.0,
-    "mean_vs_price_pct": 163.2
+    "mean_vs_price_pct": 157.6
    },
    "ratings": {
     "now": {
      "strongBuy": 4,
-     "buy": 17,
+     "buy": 18,
      "hold": 4,
      "sell": 0,
      "strongSell": 0
@@ -1670,6 +1912,42 @@
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-08",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 281.0,
+     "target_before": 2250.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 300.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 300.0,
+     "target_before": 2400.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Evercore ISI Group",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 175.0,
+     "target_before": 200.0
+    },
     {
      "date": "2026-11-02",
      "firm": "Fox Advisors",
@@ -1794,21 +2072,21 @@
     },
     "this_year": {
      "eps": {
-      "mean": 28.2693,
+      "mean": 28.2771,
       "low": 26.39,
       "high": 30.154,
       "year_ago": 8.86,
-      "growth_pct": 219.1,
-      "analysts": 21.0,
+      "growth_pct": 219.2,
+      "analysts": 22.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 49099042220.0,
+      "mean": 49115358610.0,
       "low": 47203000000.0,
       "high": 51421800000.0,
       "year_ago": 20248000000.0,
-      "growth_pct": 142.5,
-      "analysts": 19.0,
+      "growth_pct": 142.6,
+      "analysts": 20.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -1818,21 +2096,21 @@
     },
     "next_year": {
      "eps": {
-      "mean": 35.3175,
+      "mean": 35.349,
       "low": 26.31,
       "high": 44.6063,
-      "year_ago": 28.2693,
-      "growth_pct": 24.9,
-      "analysts": 20.0,
+      "year_ago": 28.2771,
+      "growth_pct": 25.0,
+      "analysts": 21.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 60201136180.0,
+      "mean": 60252733870.0,
       "low": 47888400000.0,
       "high": 80249200000.0,
-      "year_ago": 49099042220.0,
-      "growth_pct": 22.6,
-      "analysts": 19.0,
+      "year_ago": 49115358610.0,
+      "growth_pct": 22.7,
+      "analysts": 20.0,
       "currency": "USD"
      },
      "eps_changes_30_days": {
@@ -1843,7 +2121,7 @@
    }
   },
   "TSLA": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 128.11,
     "median": 430.0,
@@ -1872,16 +2150,99 @@
      "hold": 22,
      "sell": 2,
      "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 4,
-     "buy": 15,
-     "hold": 21,
-     "sell": 2,
-     "strongSell": 2
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-08",
+     "firm": "BNP Paribas",
+     "action": "downgrade",
+     "from": "Neutral",
+     "to": "Underperform",
+     "target": 268.0,
+     "target_before": 420.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "JP Morgan",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 380.0,
+     "target_before": 430.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Jefferies",
+     "action": "kept rating",
+     "from": "Hold",
+     "to": "Hold",
+     "target": 435.0,
+     "target_before": 375.0
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 440.0,
+     "target_before": 410.0
+    },
+    {
+     "date": "2026-12-01",
+     "firm": "GLJ Research",
+     "action": "repeated rating",
+     "from": "Sell",
+     "to": "Sell",
+     "target": 24.86,
+     "target_before": 24.86
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "CLSA",
+     "action": "upgrade",
+     "from": "Hold",
+     "to": "Outperform",
+     "target": 520.0,
+     "target_before": 400.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "UBS",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 430.0,
+     "target_before": 425.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Seaport Global",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 475.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "HSBC",
+     "action": "upgrade",
+     "from": "Reduce",
+     "to": "Hold",
+     "target": 359.0,
+     "target_before": 157.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "GLJ Research",
+     "action": "repeated rating",
+     "from": "Sell",
+     "to": "Sell",
+     "target": 24.86,
+     "target_before": 24.86
+    },
     {
      "date": "2026-11-05",
      "firm": "GLJ Research",
@@ -1926,96 +2287,6 @@
      "to": "Buy",
      "target": 442.0,
      "target_before": 410.0
-    },
-    {
-     "date": "2026-10-22",
-     "firm": "Morgan Stanley",
-     "action": "kept rating",
-     "from": "Equal-Weight",
-     "to": "Equal-Weight",
-     "target": 410.0,
-     "target_before": 400.0
-    },
-    {
-     "date": "2026-10-22",
-     "firm": "BNP Paribas",
-     "action": "upgrade",
-     "from": "Underperform",
-     "to": "Neutral",
-     "target": 420.0,
-     "target_before": 266.0
-    },
-    {
-     "date": "2026-10-22",
-     "firm": "RBC Capital",
-     "action": "repeated rating",
-     "from": "Outperform",
-     "to": "Outperform",
-     "target": 480.0,
-     "target_before": 480.0
-    },
-    {
-     "date": "2026-10-22",
-     "firm": "JP Morgan",
-     "action": "kept rating",
-     "from": "Neutral",
-     "to": "Neutral",
-     "target": 430.0,
-     "target_before": 415.0
-    },
-    {
-     "date": "2026-10-22",
-     "firm": "TD Cowen",
-     "action": "repeated rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 460.0,
-     "target_before": 460.0
-    },
-    {
-     "date": "2026-10-22",
-     "firm": "Piper Sandler",
-     "action": "kept rating",
-     "from": "Overweight",
-     "to": "Overweight",
-     "target": 475.0,
-     "target_before": 450.0
-    },
-    {
-     "date": "2026-10-22",
-     "firm": "StoneX",
-     "action": "repeated rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 475.0,
-     "target_before": 475.0
-    },
-    {
-     "date": "2026-10-22",
-     "firm": "GLJ Research",
-     "action": "repeated rating",
-     "from": "Sell",
-     "to": "Sell",
-     "target": 24.86,
-     "target_before": 24.86
-    },
-    {
-     "date": "2026-10-22",
-     "firm": "Mizuho",
-     "action": "kept rating",
-     "from": "Outperform",
-     "to": "Outperform",
-     "target": 460.0,
-     "target_before": 450.0
-    },
-    {
-     "date": "2026-10-22",
-     "firm": "Cantor Fitzgerald",
-     "action": "repeated rating",
-     "from": "Overweight",
-     "to": "Overweight",
-     "target": 485.0,
-     "target_before": 485.0
     }
    ],
    "estimates": {
@@ -2118,7 +2389,7 @@
    }
   },
   "SPCX": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 70.0,
     "median": 235.0,
@@ -2136,12 +2407,19 @@
     },
     "1_month_ago": {
      "strongBuy": 8,
+     "buy": 26,
+     "hold": 6,
+     "sell": 2,
+     "strongSell": 1
+    },
+    "2_months_ago": {
+     "strongBuy": 8,
      "buy": 25,
      "hold": 6,
      "sell": 2,
      "strongSell": 0
     },
-    "2_months_ago": {
+    "3_months_ago": {
      "strongBuy": 8,
      "buy": 23,
      "hold": 6,
@@ -2150,6 +2428,51 @@
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-07",
+     "firm": "Macquarie",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 265.0,
+     "target_before": 265.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Jefferies",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 210.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "HSBC",
+     "action": "repeated rating",
+     "from": "Hold",
+     "to": "Hold",
+     "target": 150.0,
+     "target_before": 150.0
+    },
+    {
+     "date": "2026-11-17",
+     "firm": "Cantor Fitzgerald",
+     "action": "repeated rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 345.0,
+     "target_before": 345.0
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 225.0,
+     "target_before": 225.0
+    },
     {
      "date": "2026-11-05",
      "firm": "China Renaissance",
@@ -2239,51 +2562,6 @@
      "to": "Overweight",
      "target": 274.0,
      "target_before": 214.0
-    },
-    {
-     "date": "2026-10-21",
-     "firm": "Keybanc",
-     "action": "repeated rating",
-     "from": "Sector Weight",
-     "to": "Sector Weight",
-     "target": null,
-     "target_before": null
-    },
-    {
-     "date": "2026-10-21",
-     "firm": "Susquehanna",
-     "action": "kept rating",
-     "from": "Neutral",
-     "to": "Neutral",
-     "target": 176.0,
-     "target_before": 173.0
-    },
-    {
-     "date": "2026-10-21",
-     "firm": "TD Cowen",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 224.0,
-     "target_before": 200.0
-    },
-    {
-     "date": "2026-10-21",
-     "firm": "Cantor Fitzgerald",
-     "action": "kept rating",
-     "from": "Overweight",
-     "to": "Overweight",
-     "target": 345.0,
-     "target_before": 246.0
-    },
-    {
-     "date": "2026-10-21",
-     "firm": "Needham",
-     "action": "repeated rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 250.0,
-     "target_before": 250.0
     }
    ],
    "estimates": {
@@ -2386,7 +2664,7 @@
    }
   },
   "PLTR": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 80.0,
     "median": 235.0,
@@ -2418,6 +2696,24 @@
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-01",
+     "firm": "Stifel",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 205.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Bernstein",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 274.0,
+     "target_before": null
+    },
     {
      "date": "2026-11-04",
      "firm": "Barclays",
@@ -2534,24 +2830,6 @@
      "to": "Buy",
      "target": 260.0,
      "target_before": 225.0
-    },
-    {
-     "date": "2026-10-23",
-     "firm": "Piper Sandler",
-     "action": "kept rating",
-     "from": "Overweight",
-     "to": "Overweight",
-     "target": 231.0,
-     "target_before": 230.0
-    },
-    {
-     "date": "2026-10-22",
-     "firm": "Citigroup",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 250.0,
-     "target_before": 245.0
     }
    ],
    "estimates": {
@@ -2654,7 +2932,7 @@
    }
   },
   "CRWV": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 39.0,
     "median": 104.0,
@@ -2664,35 +2942,89 @@
    },
    "ratings": {
     "now": {
+     "strongBuy": 9,
+     "buy": 24,
+     "hold": 8,
+     "sell": 2,
+     "strongSell": 1
+    },
+    "1_month_ago": {
      "strongBuy": 8,
      "buy": 24,
      "hold": 9,
      "sell": 2,
      "strongSell": 1
     },
-    "1_month_ago": {
+    "2_months_ago": {
      "strongBuy": 7,
      "buy": 24,
      "hold": 8,
      "sell": 2,
      "strongSell": 1
     },
-    "2_months_ago": {
+    "3_months_ago": {
      "strongBuy": 8,
      "buy": 24,
      "hold": 7,
      "sell": 2,
      "strongSell": 1
-    },
-    "3_months_ago": {
-     "strongBuy": 8,
-     "buy": 23,
-     "hold": 8,
-     "sell": 2,
-     "strongSell": 1
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "Canaccord Genuity",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 80.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 130.0,
+     "target_before": 160.0
+    },
+    {
+     "date": "2026-12-03",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 160.0,
+     "target_before": 160.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Evercore ISI Group",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 80.0,
+     "target_before": 100.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Freedom Capital Markets",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 151.0,
+     "target_before": 151.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Citizens",
+     "action": "repeated rating",
+     "from": "Market Outperform",
+     "to": "Market Outperform",
+     "target": 180.0,
+     "target_before": 180.0
+    },
     {
      "date": "2026-11-12",
      "firm": "Barclays",
@@ -2773,60 +3105,6 @@
      "to": "Hold",
      "target": 60.0,
      "target_before": 120.0
-    },
-    {
-     "date": "2026-11-11",
-     "firm": "Cantor Fitzgerald",
-     "action": "kept rating",
-     "from": "Overweight",
-     "to": "Overweight",
-     "target": 100.0,
-     "target_before": 176.0
-    },
-    {
-     "date": "2026-11-09",
-     "firm": "Rosenblatt",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 160.0,
-     "target_before": 250.0
-    },
-    {
-     "date": "2026-11-09",
-     "firm": "Wells Fargo",
-     "action": "kept rating",
-     "from": "Overweight",
-     "to": "Overweight",
-     "target": 115.0,
-     "target_before": 160.0
-    },
-    {
-     "date": "2026-11-04",
-     "firm": "Citigroup",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 128.0,
-     "target_before": 159.0
-    },
-    {
-     "date": "2026-10-23",
-     "firm": "UBS",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 105.0,
-     "target_before": 120.0
-    },
-    {
-     "date": "2026-10-23",
-     "firm": "Morgan Stanley",
-     "action": "kept rating",
-     "from": "Equal-Weight",
-     "to": "Equal-Weight",
-     "target": 70.0,
-     "target_before": 99.0
     }
    ],
    "estimates": {
@@ -2929,7 +3207,7 @@
    }
   },
   "MSTR": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 75.0,
     "median": 180.0,
@@ -3107,7 +3385,7 @@
    }
   },
   "AVGO": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 350.0,
     "median": 490.0,
@@ -3139,6 +3417,24 @@
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-02",
+     "firm": "Mizuho",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 475.0,
+     "target_before": 530.0
+    },
+    {
+     "date": "2026-11-13",
+     "firm": "Rothschild & Co",
+     "action": "downgrade",
+     "from": "Buy",
+     "to": "Neutral",
+     "target": 398.0,
+     "target_before": 595.0
+    },
     {
      "date": "2026-10-27",
      "firm": "Rosenblatt",
@@ -3267,18 +3563,18 @@
    }
   },
   "TSM": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 440.0,
     "median": 560.0,
-    "mean": 592.09,
+    "mean": 596.94,
     "high": 1000.0,
-    "mean_vs_price_pct": 74.6
+    "mean_vs_price_pct": 76.0
    },
    "ratings": {
     "now": {
      "strongBuy": 6,
-     "buy": 14,
+     "buy": 13,
      "hold": 1,
      "sell": 0,
      "strongSell": 0
@@ -3291,13 +3587,6 @@
      "strongSell": 0
     },
     "2_months_ago": {
-     "strongBuy": 6,
-     "buy": 14,
-     "hold": 1,
-     "sell": 0,
-     "strongSell": 0
-    },
-    "3_months_ago": {
      "strongBuy": 6,
      "buy": 14,
      "hold": 1,
@@ -3355,21 +3644,21 @@
    "estimates": {
     "this_quarter": {
      "eps": {
-      "mean": 5.1641,
+      "mean": 5.1675,
       "low": 5.102,
       "high": 5.28,
       "year_ago": 3.14,
-      "growth_pct": 64.5,
-      "analysts": 8.0,
+      "growth_pct": 64.6,
+      "analysts": 7.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 1711868195920.0,
+      "mean": 1710430617840.0,
       "low": 1647305000000.0,
       "high": 1778198000000.0,
       "year_ago": 1046090000000.0,
-      "growth_pct": 63.6,
-      "analysts": 26.0,
+      "growth_pct": 63.5,
+      "analysts": 25.0,
       "currency": "TWD"
      },
      "eps_changes_30_days": {
@@ -3379,21 +3668,21 @@
     },
     "next_quarter": {
      "eps": {
-      "mean": 5.216,
-      "low": 4.95,
+      "mean": 5.2456,
+      "low": 5.027,
       "high": 5.4,
       "year_ago": 3.49,
-      "growth_pct": 49.5,
-      "analysts": 10.0,
+      "growth_pct": 50.3,
+      "analysts": 9.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 1737828979600.0,
+      "mean": 1741464119080.0,
       "low": 1623355000000.0,
       "high": 1862039143700.0,
       "year_ago": 1134103000000.0,
-      "growth_pct": 53.2,
-      "analysts": 21.0,
+      "growth_pct": 53.5,
+      "analysts": 20.0,
       "currency": "TWD"
      },
      "eps_changes_30_days": {
@@ -3403,21 +3692,21 @@
     },
     "this_year": {
      "eps": {
-      "mean": 17.5043,
+      "mean": 17.4987,
       "low": 17.182,
       "high": 17.95,
       "year_ago": 10.65,
-      "growth_pct": 64.4,
-      "analysts": 11.0,
+      "growth_pct": 64.3,
+      "analysts": 10.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 5589903689440.0,
+      "mean": 5586350756710.0,
       "low": 5157000000000.0,
       "high": 5771003463000.0,
       "year_ago": 3809054000000.0,
-      "growth_pct": 46.8,
-      "analysts": 40.0,
+      "growth_pct": 46.7,
+      "analysts": 39.0,
       "currency": "TWD"
      },
      "eps_changes_30_days": {
@@ -3427,21 +3716,21 @@
     },
     "next_year": {
      "eps": {
-      "mean": 23.4245,
+      "mean": 23.3966,
       "low": 21.45,
       "high": 25.87,
-      "year_ago": 17.5043,
-      "growth_pct": 33.8,
-      "analysts": 13.0,
+      "year_ago": 17.4987,
+      "growth_pct": 33.7,
+      "analysts": 12.0,
       "currency": "USD"
      },
      "revenue": {
-      "mean": 7720999411120.0,
+      "mean": 7716073804180.0,
       "low": 6879000000000.0,
       "high": 8534416432000.0,
-      "year_ago": 5589903689440.0,
+      "year_ago": 5586350756710.0,
       "growth_pct": 38.1,
-      "analysts": 40.0,
+      "analysts": 39.0,
       "currency": "TWD"
      },
      "eps_changes_30_days": {
@@ -3452,7 +3741,7 @@
    }
   },
   "MRVL": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 145.0,
     "median": 250.0,
@@ -3485,139 +3774,139 @@
    },
    "rating_changes_90_days": [
     {
-     "date": "2026-11-09",
-     "firm": "B. Riley Securities",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 250.0,
-     "target_before": 275.0
-    },
-    {
-     "date": "2026-11-03",
-     "firm": "B. Riley Securities",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 275.0,
-     "target_before": 365.0
-    },
-    {
-     "date": "2026-11-03",
-     "firm": "Wells Fargo",
-     "action": "kept rating",
-     "from": "Overweight",
-     "to": "Overweight",
-     "target": 285.0,
-     "target_before": 365.0
-    },
-    {
-     "date": "2026-11-03",
-     "firm": "TD Cowen",
-     "action": "downgrade",
-     "from": "Buy",
-     "to": "Hold",
-     "target": 175.0,
-     "target_before": 350.0
-    },
-    {
-     "date": "2026-11-03",
-     "firm": "RBC Capital",
-     "action": "kept rating",
-     "from": "Outperform",
-     "to": "Outperform",
-     "target": 250.0,
-     "target_before": 425.0
-    },
-    {
-     "date": "2026-11-03",
-     "firm": "Susquehanna",
-     "action": "kept rating",
-     "from": "Positive",
-     "to": "Positive",
-     "target": 300.0,
-     "target_before": 340.0
-    },
-    {
-     "date": "2026-11-03",
-     "firm": "Rosenblatt",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 300.0,
-     "target_before": 300.0
-    },
-    {
-     "date": "2026-11-03",
-     "firm": "Cantor Fitzgerald",
-     "action": "kept rating",
-     "from": "Neutral",
-     "to": "Neutral",
-     "target": 225.0,
-     "target_before": 350.0
-    },
-    {
-     "date": "2026-11-03",
-     "firm": "Needham",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 300.0,
-     "target_before": 400.0
-    },
-    {
-     "date": "2026-11-03",
-     "firm": "B of A Securities",
-     "action": "downgrade",
-     "from": "Buy",
-     "to": "Neutral",
-     "target": 225.0,
-     "target_before": 400.0
-    },
-    {
-     "date": "2026-10-07",
-     "firm": "UBS",
-     "action": "kept rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 350.0,
-     "target_before": 335.0
-    },
-    {
-     "date": "2026-10-07",
+     "date": "2026-12-02",
      "firm": "Jefferies",
      "action": "kept rating",
      "from": "Buy",
      "to": "Buy",
-     "target": 450.0,
-     "target_before": 325.0
+     "target": 250.0,
+     "target_before": 450.0
     },
     {
-     "date": "2026-10-07",
-     "firm": "JP Morgan",
+     "date": "2026-12-02",
+     "firm": "Raymond James",
+     "action": "kept rating",
+     "from": "Strong Buy",
+     "to": "Strong Buy",
+     "target": 280.0,
+     "target_before": 295.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 210.0,
+     "target_before": 196.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Stifel",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 240.0,
+     "target_before": 280.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Piper Sandler",
      "action": "kept rating",
      "from": "Overweight",
      "to": "Overweight",
-     "target": 360.0,
-     "target_before": 305.0
+     "target": 245.0,
+     "target_before": 400.0
     },
     {
-     "date": "2026-10-07",
+     "date": "2026-12-02",
+     "firm": "UBS",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 210.0,
+     "target_before": 200.0
+    },
+    {
+     "date": "2026-12-02",
      "firm": "Wells Fargo",
      "action": "kept rating",
      "from": "Overweight",
      "to": "Overweight",
-     "target": 365.0,
-     "target_before": 310.0
+     "target": 220.0,
+     "target_before": 285.0
     },
     {
-     "date": "2026-10-07",
-     "firm": "Wolfe Research",
+     "date": "2026-12-02",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 250.0,
+     "target_before": 250.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "B of A Securities",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 180.0,
+     "target_before": 225.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Keybanc",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 350.0,
+     "target_before": 400.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Rosenblatt",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 250.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-12-02",
+     "firm": "Needham",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 215.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 196.0,
+     "target_before": 300.0
+    },
+    {
+     "date": "2026-11-30",
+     "firm": "Cantor Fitzgerald",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 200.0,
+     "target_before": 225.0
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Oppenheimer",
      "action": "kept rating",
      "from": "Outperform",
      "to": "Outperform",
-     "target": 375.0,
-     "target_before": 280.0
+     "target": 325.0,
+     "target_before": 425.0
     }
    ],
    "estimates": {
@@ -3720,7 +4009,7 @@
    }
   },
   "SKHY": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 129.0,
     "median": 233.5,
@@ -3752,6 +4041,15 @@
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "RBC Capital",
+     "action": "repeated rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 200.0,
+     "target_before": 200.0
+    },
     {
      "date": "2026-10-28",
      "firm": "RBC Capital",
@@ -3898,7 +4196,7 @@
    }
   },
   "ORCL": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 100.0,
     "median": 200.0,
@@ -3927,16 +4225,63 @@
      "hold": 7,
      "sell": 1,
      "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 7,
-     "buy": 28,
-     "hold": 7,
-     "sell": 1,
-     "strongSell": 0
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "Oppenheimer",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 225.0,
+     "target_before": 275.0
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Truist Securities",
+     "action": "started coverage",
+     "from": null,
+     "to": "Buy",
+     "target": 150.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-12-09",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Equal-Weight",
+     "to": "Equal-Weight",
+     "target": 180.0,
+     "target_before": 210.0
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "Citigroup",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 270.0,
+     "target_before": 330.0
+    },
+    {
+     "date": "2026-12-08",
+     "firm": "RBC Capital",
+     "action": "kept rating",
+     "from": "Sector Perform",
+     "to": "Sector Perform",
+     "target": 100.0,
+     "target_before": 165.0
+    },
+    {
+     "date": "2026-12-07",
+     "firm": "Cantor Fitzgerald",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 207.0,
+     "target_before": 284.0
+    },
     {
      "date": "2026-11-02",
      "firm": "Stephens & Co.",
@@ -4101,7 +4446,7 @@
    }
   },
   "LITE": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 638.0,
     "median": 1132.0,
@@ -4133,6 +4478,15 @@
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-11-17",
+     "firm": "B. Riley Securities",
+     "action": "kept rating",
+     "from": "Neutral",
+     "to": "Neutral",
+     "target": 659.0,
+     "target_before": 770.0
+    },
     {
      "date": "2026-11-10",
      "firm": "UBS",
@@ -4333,7 +4687,7 @@
    }
   },
   "COHR": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 228.0,
     "median": 350.0,
@@ -4360,13 +4714,6 @@
      "strongBuy": 4,
      "buy": 16,
      "hold": 6,
-     "sell": 0,
-     "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 4,
-     "buy": 15,
-     "hold": 5,
      "sell": 0,
      "strongSell": 0
     }
@@ -4572,7 +4919,7 @@
    }
   },
   "GEV": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 498.0,
     "median": 1100.0,
@@ -4601,16 +4948,27 @@
      "hold": 6,
      "sell": 0,
      "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 6,
-     "buy": 24,
-     "hold": 7,
-     "sell": 0,
-     "strongSell": 0
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-07",
+     "firm": "JP Morgan",
+     "action": "downgrade",
+     "from": "Overweight",
+     "to": "Neutral",
+     "target": 950.0,
+     "target_before": 1000.0
+    },
+    {
+     "date": "2026-12-04",
+     "firm": "Rothschild & Co",
+     "action": "downgrade",
+     "from": "Buy",
+     "to": "Neutral",
+     "target": 590.0,
+     "target_before": 1200.0
+    },
     {
      "date": "2026-11-11",
      "firm": "JP Morgan",
@@ -4727,24 +5085,6 @@
      "to": "Positive",
      "target": 1270.0,
      "target_before": 1300.0
-    },
-    {
-     "date": "2026-10-13",
-     "firm": "Guggenheim",
-     "action": "repeated rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 1450.0,
-     "target_before": 1450.0
-    },
-    {
-     "date": "2026-10-09",
-     "firm": "JP Morgan",
-     "action": "kept rating",
-     "from": "Overweight",
-     "to": "Overweight",
-     "target": 1150.0,
-     "target_before": 1330.0
     }
    ],
    "estimates": {
@@ -4847,7 +5187,7 @@
    }
   },
   "CEG": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 238.0,
     "median": 345.0,
@@ -4876,16 +5216,54 @@
      "hold": 5,
      "sell": 0,
      "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 6,
-     "buy": 12,
-     "hold": 4,
-     "sell": 0,
-     "strongSell": 0
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-09",
+     "firm": "Keybanc",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 308.0,
+     "target_before": 321.0
+    },
+    {
+     "date": "2026-11-23",
+     "firm": "Morgan Stanley",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 393.0,
+     "target_before": 391.0
+    },
+    {
+     "date": "2026-11-20",
+     "firm": "Barclays",
+     "action": "kept rating",
+     "from": "Overweight",
+     "to": "Overweight",
+     "target": 371.0,
+     "target_before": 345.0
+    },
+    {
+     "date": "2026-11-17",
+     "firm": "Bernstein",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 293.0,
+     "target_before": 296.0
+    },
+    {
+     "date": "2026-11-16",
+     "firm": "BMO Capital",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 335.0,
+     "target_before": 316.0
+    },
     {
      "date": "2026-10-30",
      "firm": "Morgan Stanley",
@@ -5043,12 +5421,12 @@
     },
     "next_year": {
      "eps": {
-      "mean": 13.3823,
+      "mean": 13.3733,
       "low": 12.61,
       "high": 14.294,
       "year_ago": 12.6449,
       "growth_pct": 5.8,
-      "analysts": 24.0,
+      "analysts": 23.0,
       "currency": "USD"
      },
      "revenue": {
@@ -5068,7 +5446,7 @@
    }
   },
   "VST": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 109.0,
     "median": 198.0,
@@ -5100,6 +5478,33 @@
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-12-04",
+     "firm": "BMO Capital",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 190.0,
+     "target_before": 196.0
+    },
+    {
+     "date": "2026-11-17",
+     "firm": "Bernstein",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 182.0,
+     "target_before": 181.0
+    },
+    {
+     "date": "2026-11-17",
+     "firm": "BMO Capital",
+     "action": "kept rating",
+     "from": "Outperform",
+     "to": "Outperform",
+     "target": 196.0,
+     "target_before": 188.0
+    },
     {
      "date": "2026-11-09",
      "firm": "Scotiabank",
@@ -5300,7 +5705,7 @@
    }
   },
   "COIN": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 85.0,
     "median": 151.0,
@@ -5329,16 +5734,27 @@
      "hold": 13,
      "sell": 1,
      "strongSell": 1
-    },
-    "3_months_ago": {
-     "strongBuy": 4,
-     "buy": 19,
-     "hold": 12,
-     "sell": 1,
-     "strongSell": 1
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-11-25",
+     "firm": "Wedbush",
+     "action": "started coverage",
+     "from": null,
+     "to": "Outperform",
+     "target": 127.0,
+     "target_before": null
+    },
+    {
+     "date": "2026-11-24",
+     "firm": "Goldman Sachs",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 181.0,
+     "target_before": 210.0
+    },
     {
      "date": "2026-11-12",
      "firm": "B. Riley Securities",
@@ -5455,24 +5871,6 @@
      "to": "Neutral",
      "target": 145.0,
      "target_before": 155.0
-    },
-    {
-     "date": "2026-10-30",
-     "firm": "Cantor Fitzgerald",
-     "action": "repeated rating",
-     "from": "Overweight",
-     "to": "Overweight",
-     "target": 212.0,
-     "target_before": 212.0
-    },
-    {
-     "date": "2026-10-30",
-     "firm": "HC Wainwright & Co.",
-     "action": "repeated rating",
-     "from": "Buy",
-     "to": "Buy",
-     "target": 240.0,
-     "target_before": 240.0
     }
    ],
    "estimates": {
@@ -5575,7 +5973,7 @@
    }
   },
   "APLD": {
-   "as_of_vancouver": "2026-12-31 18:56",
+   "as_of_vancouver": "2027-01-01 19:00",
    "price_target": {
     "low": 17.0,
     "median": 50.0,
@@ -5604,16 +6002,18 @@
      "hold": 2,
      "sell": 0,
      "strongSell": 0
-    },
-    "3_months_ago": {
-     "strongBuy": 2,
-     "buy": 11,
-     "hold": 2,
-     "sell": 0,
-     "strongSell": 0
     }
    },
    "rating_changes_90_days": [
+    {
+     "date": "2026-11-25",
+     "firm": "Freedom Capital Markets",
+     "action": "kept rating",
+     "from": "Buy",
+     "to": "Buy",
+     "target": 48.0,
+     "target_before": 48.0
+    },
     {
      "date": "2026-11-09",
      "firm": "Morgan Stanley",

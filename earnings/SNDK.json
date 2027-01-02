@@ -1,7 +1,7 @@
 {
  "symbol": "SNDK",
  "source": "Yahoo (yfinance)",
- "pulled_at_vancouver": "2026-12-31 18:56",
+ "pulled_at_vancouver": "2027-01-01 19:00",
  "dates": [
   {
    "Earnings Date": "2027-01-28T21:00:00.000Z",
@@ -77,23 +77,23 @@
   },
   {
    "period": "0y",
-   "avg": 28.26931,
+   "avg": 28.27707,
    "low": 26.39,
    "high": 30.154,
    "yearAgoEps": 8.86,
-   "numberOfAnalysts": 21,
-   "growth": 2.1907,
+   "numberOfAnalysts": 22,
+   "growth": 2.1915,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1y",
-   "avg": 35.31745,
+   "avg": 35.349,
    "low": 26.31,
    "high": 44.60625,
-   "yearAgoEps": 28.26931,
-   "numberOfAnalysts": 20,
-   "growth": 0.2493,
+   "yearAgoEps": 28.27707,
+   "numberOfAnalysts": 21,
+   "growth": 0.25010002,
    "currency": "USD",
    "methodology": "normalized"
   }
@@ -121,22 +121,22 @@
   },
   {
    "period": "0y",
-   "avg": 49099042220,
+   "avg": 49115358610,
    "low": 47203000000,
    "high": 51421800000,
-   "numberOfAnalysts": 19,
+   "numberOfAnalysts": 20,
    "yearAgoRevenue": 20248000000,
-   "growth": 1.4249,
+   "growth": 1.4257001,
    "currency": "USD"
   },
   {
    "period": "+1y",
-   "avg": 60201136180,
+   "avg": 60252733870,
    "low": 47888400000,
    "high": 80249200000,
-   "numberOfAnalysts": 19,
-   "yearAgoRevenue": 49099042220,
-   "growth": 0.22610001,
+   "numberOfAnalysts": 20,
+   "yearAgoRevenue": 49115358610,
+   "growth": 0.22680001,
    "currency": "USD"
   }
  ],
@@ -163,21 +163,21 @@
   },
   {
    "period": "0y",
-   "current": 28.26931,
-   "7daysAgo": 28.39752,
-   "30daysAgo": 28.4351,
-   "60daysAgo": 26.85291,
-   "90daysAgo": 26.76227,
+   "current": 28.27707,
+   "7daysAgo": 28.26931,
+   "30daysAgo": 28.46824,
+   "60daysAgo": 26.92735,
+   "90daysAgo": 26.73788,
    "currency": "USD",
    "methodology": "normalized"
   },
   {
    "period": "+1y",
-   "current": 35.31745,
-   "7daysAgo": 35.47951,
-   "30daysAgo": 36.13174,
+   "current": 35.349,
+   "7daysAgo": 35.31745,
+   "30daysAgo": 35.79245,
    "60daysAgo": 33.28714,
-   "90daysAgo": 33.0902,
+   "90daysAgo": 32.93569,
    "currency": "USD",
    "methodology": "normalized"
   }

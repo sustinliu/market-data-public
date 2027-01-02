@@ -1,11 +1,11 @@
 {
- "scored_at_vancouver": "2027-01-01 14:43",
+ "scored_at_vancouver": "2027-01-01 19:00",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.446,
-   "label": "positive",
+   "avg_score": -0.102,
+   "label": "mixed/neutral",
    "items": [
     {
      "published": "2027-01-01T13:00:00Z",
@@ -15,73 +15,73 @@
      "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html"
     },
     {
-     "published": "2027-01-01T19:50:02Z",
+     "published": "2027-01-02T01:41:01Z",
      "source": "Motley Fool",
-     "title": "2 Quantum Computing Stocks That Could Help Make You a Fortune",
-     "score": 0.765,
-     "url": "https://www.fool.com/investing/2027/01/01/2-quantum-computing-stocks-that-could-help-make-you-a-fortune/"
+     "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+     "score": 0.636,
+     "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/"
     },
     {
-     "published": "2027-01-01T19:15:01Z",
+     "published": "2027-01-02T00:28:02Z",
      "source": "Motley Fool",
-     "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
-     "score": 0.519,
-     "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/"
+     "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
+     "score": 0.382,
+     "url": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/"
     },
     {
-     "published": "2027-01-01T19:05:01Z",
+     "published": "2027-01-02T00:12:31Z",
+     "source": "Simply Wall St.",
+     "title": "NVIDIA Stock And California Tech Shares After The Tax Fight \u0c2e\u0c41\u0c17",
+     "score": -0.338,
+     "url": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html"
+    },
+    {
+     "published": "2027-01-01T23:07:49Z",
+     "source": "24/7 Wall St.",
+     "title": "AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became",
+     "score": -0.273,
+     "url": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/"
+    },
+    {
+     "published": "2027-01-01T22:53:02Z",
      "source": "Motley Fool",
-     "title": "How to Invest in Rare Earths in 2027: 3 Stocks to Know",
-     "score": 0.202,
-     "url": "https://www.fool.com/investing/2027/01/01/how-to-invest-in-rare-earths-in-2027-3-stocks-to-know/"
+     "title": "Prediction: Nvidia Will Cut Forward Guidance Within the First Few Months of 2027",
+     "score": -0.67,
+     "url": "https://www.fool.com/investing/2027/01/01/prediction-nvidia-will-cut-forward-guidance-within-the-first-few-months-of-2027/"
     },
     {
-     "published": "2027-01-01T19:05:01Z",
-     "source": "Motley Fool",
-     "title": "Uranium Fell From $136 a Pound to $18 After Its Last Boom. Here's What Happened to Cameco Shareholders.",
-     "score": 0.511,
-     "url": "https://www.fool.com/investing/2027/01/01/uranium-fell-from-136-a-pound-to-18-after-its-last-boom-heres-what-happened-to-cameco-shareholders/"
-    },
-    {
-     "published": "2027-01-01T19:00:08Z",
-     "source": "Benzinga",
-     "title": "EXCLUSIVE: \u2018It\u2019s Been All Nvidia\u2019 \u2014 but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-     "score": 0.574,
-     "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-ai-customers-starting-190008788.html"
-    },
-    {
-     "published": "2027-01-01T18:50:02Z",
-     "source": "Motley Fool",
-     "title": "The Best Growth Stocks to Buy in 2027 With $1,000",
-     "score": 0.881,
-     "url": "https://www.fool.com/investing/2027/01/01/the-best-growth-stocks-to-buy-in-2027-with-usd1-000/"
-    },
-    {
-     "published": "2027-01-01T18:36:24Z",
+     "published": "2027-01-01T22:50:16Z",
      "source": "TIKR",
-     "title": "Opinion: Broadcom, Micron and Nvidia \u201cShould Do Very Well Next Year,\u201d per Bryn Talkington. The Market\u2019s Earnings Growth Lives There",
-     "score": 0.84,
-     "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq"
+     "title": "Warning for Nvidia Investors: \u201cNot a Single Analyst\u201d Has Cut Its 2028 Revenue Forecast, per Cameron Dawson",
+     "score": -0.542,
+     "url": "https://www.tikr.com/blog/warning-for-nvidia-investors-not-a-single-analyst-has-cut-its-2028-revenue-forecast-per-cameron-dawson?ref=yahoofinance&tlnk=yf-270101-5h2mh6hg"
     },
     {
-     "published": "2027-01-01T18:05:02Z",
+     "published": "2027-01-01T22:32:56Z",
+     "source": "Reuters",
+     "title": "US chip curbs on China set to become law, risking renewed trade tensions",
+     "score": -0.612,
+     "url": "https://finance.yahoo.com/news/us-chip-curbs-china-set-143115081.html"
+    },
+    {
+     "published": "2027-01-01T21:35:01Z",
      "source": "Motley Fool",
-     "title": "Worried That the Market Is Overvalued? History Says This Is the Smartest Long-Term Move.",
-     "score": 0.664,
-     "url": "https://www.fool.com/investing/2027/01/01/worried-that-the-market-is-overvalued-history-says-this-is-the-smartest-long-term-move/"
+     "title": "Prediction: A $1,000 Investment in IonQ Today Will Be Worth This Much by the End of 2027 (In a Best-Case Scenario)",
+     "score": 0.402,
+     "url": "https://www.fool.com/investing/2027/01/01/prediction-a-usd1-000-investment-in-ionq-today-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/"
     },
     {
-     "published": "2027-01-01T18:00:00Z",
-     "source": "Kiplinger",
-     "title": "How Much Risk is AI Market Concentration Posing?",
-     "score": -0.494,
-     "url": "https://www.kiplinger.com/investing/tech-stocks/how-much-risk-is-ai-market-concentration-posing"
+     "published": "2027-01-01T21:35:01Z",
+     "source": "Motley Fool",
+     "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
+     "score": 0.0,
+     "url": "https://www.fool.com/investing/2027/01/01/what-warren-buffett-s-investing-philosophy-can-teach-stock-buyers-in-2027/"
     }
    ]
   },
   "ANT": {
    "headlines": 10,
-   "avg_score": 0.386,
+   "avg_score": 0.227,
    "label": "positive",
    "items": [
     {
@@ -97,6 +97,20 @@
      "title": "8 bold AI predictions for 2027",
      "score": 0.226,
      "url": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html"
+    },
+    {
+     "published": "2027-01-01T22:37:00Z",
+     "source": "Fortune",
+     "title": "Hochul gives OpenAI, Google and Musk\u2019s SpaceX 72 hours to report AI disasters\u2014but most of the law\u2019s triggers require the damage to be done first",
+     "score": -0.494,
+     "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
+    },
+    {
+     "published": "2027-01-01T21:51:06Z",
+     "source": "TIKR",
+     "title": "Cipher Digital Is the Real Loser in Anthropic\u2019s 6% Slide. Here\u2019s the $5.2 Billion Reason",
+     "score": -0.527,
+     "url": "https://www.tikr.com/blog/cipher-digital-is-the-real-loser-in-anthropics-6-slide-heres-the-5-2-billion-reason?ref=yahoofinance&tlnk=yf-270101-636qmcr3"
     },
     {
      "published": "2027-01-01T21:07:22Z",
@@ -139,20 +153,6 @@
      "title": "The \u201cMemory Chip Oligopoly\u201d Was 2026\u2019s Biggest Winner, per Chamath Palihapitiya. Can Micron Keep It?",
      "score": 0.586,
      "url": "https://www.tikr.com/blog/the-memory-chip-oligopoly-was-2026s-biggest-winner-per-chamath-palihapitiya-can-micron-keep-it?ref=yahoofinance&tlnk=yf-270101-427cmmg2"
-    },
-    {
-     "published": "2027-01-01T14:10:09Z",
-     "source": "TIKR",
-     "title": "Bill Ackman Says Dario Amodei \u201cNeeds to Come Clean.\u201d Banks Could Think Twice About Anthropic\u2019s Tracking Tool",
-     "score": 0.0,
-     "url": "https://www.tikr.com/blog/bill-ackman-says-dario-amodei-needs-to-come-clean-banks-could-think-twice-about-anthropics-tracking-tool?ref=yahoofinance&tlnk=yf-270101-vq98cv4r"
-    },
-    {
-     "published": "2027-01-01T13:31:45Z",
-     "source": "Trefis",
-     "title": "Nvidia Or Anthropic? Being Right Can Still Cost You",
-     "score": 0.572,
-     "url": "https://www.trefis.com/stock/nvda/articles/638798/nvidia-or-anthropic-being-right-can-still-cost-you/2027-01-01"
     }
    ]
   },
@@ -466,9 +466,16 @@
   },
   "AMD": {
    "headlines": 10,
-   "avg_score": 0.192,
-   "label": "positive",
+   "avg_score": 0.119,
+   "label": "mixed/neutral",
    "items": [
+    {
+     "published": "2027-01-01T23:07:49Z",
+     "source": "24/7 Wall St.",
+     "title": "AMD Was an $11 Stock 10 Years Ago. Here\u2019s What a $1,000 Investment Became",
+     "score": -0.273,
+     "url": "https://247wallst.com/investing/2027/01/01/amd-was-an-11-stock-10-years-ago-heres-what-a-1000-investment-became/"
+    },
     {
      "published": "2027-01-01T19:00:08Z",
      "source": "Benzinga",
@@ -531,21 +538,21 @@
      "title": "Own Nvidia? Its Recovery Waits On Trust, Not Rates",
      "score": 0.726,
      "url": "https://www.trefis.com/stock/nvda/articles/640688/own-nvidia-its-recovery-waits-on-trust-not-rates/2026-12-31"
-    },
-    {
-     "published": "2027-01-01T12:49:12Z",
-     "source": "24/7 Wall St.",
-     "title": "AMD\u2019s 2027 Bull Case Starts at $466\u2014With Wall Street\u2019s Top Target Sitting Much Higher",
-     "score": 0.459,
-     "url": "https://247wallst.com/investing/2027/01/01/amds-2027-bull-case-starts-at-466-with-wall-streets-top-target-sitting-much-higher/"
     }
    ]
   },
   "MU": {
    "headlines": 10,
-   "avg_score": 0.664,
+   "avg_score": 0.648,
    "label": "positive",
    "items": [
+    {
+     "published": "2027-01-02T01:41:01Z",
+     "source": "Motley Fool",
+     "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+     "score": 0.636,
+     "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/"
+    },
     {
      "published": "2027-01-01T18:50:20Z",
      "source": "TIKR",
@@ -608,13 +615,6 @@
      "title": "Micron Dropped \u201cOn Track\u201d for Its Second Idaho Fab, per SemiAnalysis. That\u2019s Good News for Micron\u2019s Margins",
      "score": 0.904,
      "url": "https://www.tikr.com/blog/micron-dropped-on-track-for-its-second-idaho-fab-per-semianalysis-thats-good-news-for-microns-margins?ref=yahoofinance&tlnk=yf-270101-8hfx4rq6"
-    },
-    {
-     "published": "2027-01-01T14:42:33Z",
-     "source": "TIKR",
-     "title": "Opinion: Nvidia and Micron Are \u201cGrossly Under Appreciated\u201d While Carrying Half of 2027 Profit Growth, per Daniel Newman",
-     "score": 0.796,
-     "url": "https://www.tikr.com/blog/opinion-nvidia-and-micron-are-grossly-under-appreciated-while-carrying-half-of-2027-profit-growth-per-daniel-newman?ref=yahoofinance&tlnk=yf-270101-h9g9ggf8"
     }
    ]
   },
@@ -774,7 +774,7 @@
   },
   "SPCX": {
    "headlines": 10,
-   "avg_score": 0.498,
+   "avg_score": 0.355,
    "label": "positive",
    "items": [
     {
@@ -783,6 +783,13 @@
      "title": "8 bold AI predictions for 2027",
      "score": 0.226,
      "url": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html"
+    },
+    {
+     "published": "2027-01-01T22:37:00Z",
+     "source": "Fortune",
+     "title": "Hochul gives OpenAI, Google and Musk\u2019s SpaceX 72 hours to report AI disasters\u2014but most of the law\u2019s triggers require the damage to be done first",
+     "score": -0.494,
+     "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
     },
     {
      "published": "2027-01-01T20:16:32Z",
@@ -839,13 +846,6 @@
      "title": "Grok 5 \u201cFeels Underappreciated by the Market,\u201d per Gavin Baker. That\u2019s Great News for Nvidia",
      "score": 0.791,
      "url": "https://www.tikr.com/blog/grok-5-feels-underappreciated-by-the-market-per-gavin-baker-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-234c7v8m"
-    },
-    {
-     "published": "2027-01-01T15:20:02Z",
-     "source": "Motley Fool",
-     "title": "Your Child Now Owns 2 Shares of SpaceX. Should You Buy More for Them?",
-     "score": 0.942,
-     "url": "https://www.fool.com/investing/2027/01/01/your-child-now-owns-2-shares-of-spacex-should-you-buy-more-for-them/"
     }
    ]
   },
@@ -1313,9 +1313,16 @@
   },
   "SKHY": {
    "headlines": 10,
-   "avg_score": 0.514,
+   "avg_score": 0.471,
    "label": "positive",
    "items": [
+    {
+     "published": "2027-01-01T23:13:29Z",
+     "source": "Simply Wall St.",
+     "title": "SK hynix (KOSE:A000660) Stock Sees Modest Fair Value Cut As Analyst Views Diverge",
+     "score": 0.477,
+     "url": "https://finance.yahoo.com/markets/stocks/articles/sk-hynix-kose-a000660-stock-231329923.html"
+    },
     {
      "published": "2027-01-01T18:06:24Z",
      "source": "TIKR",
@@ -1378,21 +1385,21 @@
      "title": "Gary Gensler on IPO Market Outlook for 2027",
      "score": -0.44,
      "url": "https://finance.yahoo.com/video/gary-gensler-ipo-market-outlook-205319926.html"
-    },
-    {
-     "published": "2026-12-31T19:41:44Z",
-     "source": "Barchart",
-     "title": "SK hynix Just Agreed to Buy $7 Billion of ASML Equipment to Boost AI Chip Output. Why I See This as a Major Sign of Confidence.",
-     "score": 0.903,
-     "url": "https://www.barchart.com/story/news/9497970/sk-hynix-just-agreed-to-buy-7-billion-of-asml-equipment-to-boost-ai-chip-output-why-i-see-this-as-a-major-sign-of-confidence"
     }
    ]
   },
   "ORCL": {
    "headlines": 10,
-   "avg_score": 0.248,
+   "avg_score": 0.261,
    "label": "positive",
    "items": [
+    {
+     "published": "2027-01-01T22:33:29Z",
+     "source": "24/7 Wall St.",
+     "title": "PFF Charges 0.45% and Yields About 6.4%. Global X\u2019s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+     "score": -0.361,
+     "url": "https://247wallst.com/investing/etf/2027/01/01/pff-charges-0-45-and-yields-about-6-4-global-xs-preferred-stock-etf-charges-0-23-and-yields-about-7-3/"
+    },
     {
      "published": "2027-01-01T19:20:03Z",
      "source": "Motley Fool",
@@ -1455,13 +1462,6 @@
      "title": "Sugar Water Beat AI Again as Coca-Cola Is Now Worth More Than Oracle",
      "score": 0.421,
      "url": "https://247wallst.com/investing/2027/01/01/sugar-water-beat-ai-again-as-coca-cola-is-now-worth-more-than-oracle/"
-    },
-    {
-     "published": "2027-01-01T10:34:54Z",
-     "source": "TIKR",
-     "title": "Cerebras Is Down 71% From Its May High. What Will It Take to Get Back to $380?",
-     "score": -0.494,
-     "url": "https://www.tikr.com/blog/cerebras-is-down-71-from-its-may-high-what-will-it-take-to-get-back-to-380?ref=yahoofinance&tlnk=yf-270101-578m24jf"
     }
    ]
   },
@@ -1698,9 +1698,16 @@
   },
   "CEG": {
    "headlines": 10,
-   "avg_score": 0.325,
+   "avg_score": 0.267,
    "label": "positive",
    "items": [
+    {
+     "published": "2027-01-02T01:12:01Z",
+     "source": "Simply Wall St.",
+     "title": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure",
+     "score": 0.361,
+     "url": "https://finance.yahoo.com/energy/articles/3-u-utility-stocks-ai-011201850.html"
+    },
     {
      "published": "2027-01-01T13:31:45Z",
      "source": "Trefis",
@@ -1763,21 +1770,21 @@
      "title": "CEG vs. VST: Which Nuclear Power Stock Has More Room to Run in 2027?",
      "score": 0.153,
      "url": "https://finance.yahoo.com/energy/articles/ceg-vs-vst-nuclear-power-142300923.html"
-    },
-    {
-     "published": "2026-12-30T14:20:18Z",
-     "source": "Trefis",
-     "title": "Constellation Energy's Best Case Is Power It Already Makes",
-     "score": 0.944,
-     "url": "https://www.trefis.com/stock/ceg/articles/640174/constellation-energy-s-best-case-is-power-it-already-makes/2026-12-30"
     }
    ]
   },
   "VST": {
    "headlines": 10,
-   "avg_score": 0.316,
+   "avg_score": 0.337,
    "label": "positive",
    "items": [
+    {
+     "published": "2027-01-02T01:12:01Z",
+     "source": "Simply Wall St.",
+     "title": "3 U.S. Utility Stocks With AI Data Center Power Demand Exposure",
+     "score": 0.361,
+     "url": "https://finance.yahoo.com/energy/articles/3-u-utility-stocks-ai-011201850.html"
+    },
     {
      "published": "2027-01-01T13:31:45Z",
      "source": "Trefis",
@@ -1840,13 +1847,6 @@
      "title": "GE Vernova vs. Vistra: Which Power Stock Should You Buy for 2027?",
      "score": 0.141,
      "url": "https://www.fool.com/investing/2026/12/30/ge-vernova-vs-vistra-which-power-stock-should-you-buy-for-2027/"
-    },
-    {
-     "published": "2026-12-30T14:23:00Z",
-     "source": "Zacks",
-     "title": "CEG vs. VST: Which Nuclear Power Stock Has More Room to Run in 2027?",
-     "score": 0.153,
-     "url": "https://finance.yahoo.com/energy/articles/ceg-vs-vst-nuclear-power-142300923.html"
     }
    ]
   },
