@@ -1,12 +1,12 @@
 {
- "pulled_at_utc": "2027-01-02T02:08:13+00:00",
- "pulled_at_vancouver": "2027-01-01 19:08",
+ "pulled_at_utc": "2027-01-02T07:12:27+00:00",
+ "pulled_at_vancouver": "2027-01-02 00:12",
  "market": {
   "session_today": false,
   "open_now": false,
   "next_session": "2027-01-04",
   "next_session_half_day": false,
-  "closed_today": "New Year's Day"
+  "closed_today": "Saturday"
  },
  "quotes": {
   "NVDA": {
@@ -1174,16 +1174,15 @@
    "last": 1.4464,
    "prev_close": 1.4424,
    "open": 1.4464,
-   "high": 1.4466,
-   "low": 1.4462,
+   "high": 1.4464,
+   "low": 1.4464,
    "source": "yahoo",
-   "last_time_utc": "2027-01-02T00:00:00+00:00",
+   "last_time_utc": "2027-01-02T05:20:23+00:00",
    "bid": 1.434,
    "ask": 1.4345,
    "regularMarketPrice": 1.4464,
    "check_source": "cnbc",
    "check_last": 1.4464,
-   "sources_gap_pct": 0.0,
    "name": "US dollar / Canadian dollar"
   },
   "USDJPY=X": {
@@ -1218,31 +1217,31 @@
    "name": "US dollar index"
   },
   "BTC-USD": {
-   "last": 47229.89,
-   "prev_close": 49323.1875,
+   "last": 46885.38,
+   "prev_close": 47345.8477,
    "open": 47337.44,
    "high": 47337.44,
    "low": 46574.406,
    "source": "yahoo",
-   "last_time_utc": "2027-01-02T02:08:58+00:00",
-   "regularMarketPrice": 47229.89,
+   "last_time_utc": "2027-01-02T07:13:27+00:00",
+   "regularMarketPrice": 46885.38,
    "check_source": "cnbc",
-   "check_last": 47224.0,
-   "sources_gap_pct": 0.01,
+   "check_last": 46885.38,
+   "sources_gap_pct": 0.0,
    "name": "Bitcoin"
   },
   "ETH-USD": {
-   "last": 1548.53,
-   "prev_close": 1597.6094,
+   "last": 1523.84,
+   "prev_close": 1548.7594,
    "open": 1548.7233,
    "high": 1550.0525,
-   "low": 1528.4559,
+   "low": 1519.6234,
    "source": "yahoo",
-   "last_time_utc": "2027-01-02T02:08:59+00:00",
-   "regularMarketPrice": 1548.53,
+   "last_time_utc": "2027-01-02T07:13:19+00:00",
+   "regularMarketPrice": 1523.84,
    "check_source": "cnbc",
-   "check_last": 1547.74,
-   "sources_gap_pct": 0.05,
+   "check_last": 1523.84,
+   "sources_gap_pct": 0.0,
    "name": "Ether"
   },
   "CL=F": {
