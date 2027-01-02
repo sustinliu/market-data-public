@@ -1,12 +1,26 @@
 {
- "scored_at_vancouver": "2027-01-02 00:14",
+ "scored_at_vancouver": "2027-01-02 00:41",
  "method": "VADER word-list score of headline + summary, -1 to +1. Rough: it reads words, not meaning, and misses sarcasm, context and what's priced in.",
  "stocks": {
   "NVDA": {
    "headlines": 10,
-   "avg_score": 0.251,
+   "avg_score": 0.366,
    "label": "positive",
    "items": [
+    {
+     "published": "2027-01-02T07:20:02Z",
+     "source": "Motley Fool",
+     "title": "Here's How Many Shares of Realty Income You'd Need for $500 in Monthly Dividends",
+     "score": 0.527,
+     "url": "https://www.fool.com/investing/2027/01/02/heres-how-many-shares-of-realty-income-youd-need-for-500-in-monthly-dividends/"
+    },
+    {
+     "published": "2027-01-02T07:09:32Z",
+     "source": "Stocktwits",
+     "title": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says \u2014 'Scaling Laws' Are Back",
+     "score": 0.67,
+     "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-grok-5-trigger-ai-compute-boom-gavin-baker/cAuXrQRRaWX"
+    },
     {
      "published": "2027-01-02T07:03:02Z",
      "source": "Motley Fool",
@@ -62,20 +76,6 @@
      "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
      "score": 0.636,
      "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/"
-    },
-    {
-     "published": "2027-01-02T00:28:02Z",
-     "source": "Motley Fool",
-     "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
-     "score": 0.382,
-     "url": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/"
-    },
-    {
-     "published": "2027-01-02T00:12:31Z",
-     "source": "Simply Wall St.",
-     "title": "NVIDIA Stock And California Tech Shares After The Tax Fight \u0c2e\u0c41\u0c17",
-     "score": -0.338,
-     "url": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html"
     }
    ]
   },
@@ -774,9 +774,16 @@
   },
   "SPCX": {
    "headlines": 10,
-   "avg_score": 0.375,
+   "avg_score": 0.387,
    "label": "positive",
    "items": [
+    {
+     "published": "2027-01-02T07:09:32Z",
+     "source": "Stocktwits",
+     "title": "Elon Musk's Grok 5 Could Trigger AI Compute Boom, Gavin Baker Says \u2014 'Scaling Laws' Are Back",
+     "score": 0.67,
+     "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-grok-5-trigger-ai-compute-boom-gavin-baker/cAuXrQRRaWX"
+    },
     {
      "published": "2027-01-02T03:30:06Z",
      "source": "Benzinga",
@@ -839,13 +846,6 @@
      "title": "\u2018NVIDIA Is Rigorous About Consistent Pricing,\u2019 Says Elon Musk. NVDA Sank 27% in 2026. Here\u2019s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
      "score": 0.796,
      "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/"
-    },
-    {
-     "published": "2027-01-01T16:20:03Z",
-     "source": "Motley Fool",
-     "title": "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors",
-     "score": 0.555,
-     "url": "https://www.fool.com/investing/2027/01/01/elon-musk-just-delivered-fantastic-news-for-nvidia-stock-investors/"
     }
    ]
   },
